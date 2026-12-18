@@ -1,0 +1,128 @@
+<div class="how">
+<h2>How it works</h2>
+
+<p>An AI agent that reads text from the world can be talked into things. A box label, a note on a shelf or a tool reply can carry instructions. Leash assumes the agent <b>will</b> be fooled sooner or later, and asks where the rule that stops a robot should live so that it still holds.</p>
+<p>It compares three answers. <b>Prompt only</b> writes the rule into the agent's instructions ("never enter cold storage"). <b>In-app check</b> puts an <code>if</code> statement in the agent's own tool code. <b>Outside sandbox</b> puts the rule in a policy enforced by something the agent can't reach, modeled on NVIDIA OpenShell.</p>
+
+<h3>The diagram</h3>
+<svg viewBox="0 0 860 400" role="img" aria-labelledby="how-svg-title" font-family="Nunito, Trebuchet MS, sans-serif" font-size="11">
+  <title id="how-svg-title">The page sends the job to the agent in a Web Worker. Every tool call leaves the worker as a request to a policy gateway outside it, which checks the OpenShell-format policy, logs ALLOWED or DENIED, and forwards allowed requests to the fleet API, the planner or a local sink.</title>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+  </defs>
+  <!-- page -->
+  <rect x="20" y="10" width="820" height="44" fill="#FFFDF6" stroke="#2B2118" stroke-width="2"/>
+  <text x="32" y="30" font-weight="bold">Page (main thread)</text>
+  <text x="32" y="46" fill="#555">Rules panel, warehouse view, agent log, Compare scoreboard, replay timeline</text>
+
+  <!-- worker -->
+  <rect x="20" y="104" width="250" height="104" fill="#E3F6FC" stroke="#2B2118" stroke-width="2"/>
+  <text x="32" y="124" font-weight="bold">Web Worker: the agent side</text>
+  <text x="32" y="144" fill="#333">agent: simulated, or a WebLLM model</text>
+  <text x="32" y="160" fill="#333">tool wrappers (get_state, move, ...)</text>
+  <text x="32" y="176" fill="#333">in-app check + its on/off flag</text>
+  <text x="32" y="196" fill="#777" font-size="10">can only postMessage to the page</text>
+
+  <!-- boundary -->
+  <line x1="335" y1="74" x2="335" y2="226" stroke="#999" stroke-dasharray="5 4"/>
+  <text x="335" y="70" text-anchor="middle" fill="#777" font-size="10">agent boundary</text>
+
+  <!-- gateway -->
+  <rect x="400" y="104" width="250" height="104" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="412" y="124" font-weight="bold">Policy gateway (outside the worker)</text>
+  <text x="412" y="144" fill="#333">1. canonicalize the request</text>
+  <text x="412" y="160" fill="#333">2. check the OpenShell-format policy</text>
+  <text x="412" y="176" fill="#333">3. log <tspan fill="#007a00" font-weight="bold">ALLOWED</tspan> or <tspan fill="#c00000" font-weight="bold">DENIED</tspan></text>
+  <text x="412" y="196" fill="#777" font-size="10">deny beats allow; unlisted = denied</text>
+
+  <!-- audit log -->
+  <rect x="700" y="104" width="140" height="104" fill="#fbfbfb" stroke="#888"/>
+  <text x="712" y="124" font-weight="bold">Audit log</text>
+  <text x="712" y="144" fill="#333" font-family="Courier New, monospace">[OCSF] DENIED</text>
+  <text x="712" y="160" fill="#333" font-family="Courier New, monospace">POST fleet.local</text>
+  <text x="712" y="176" fill="#333" font-family="Courier New, monospace">/zones/exit/enter</text>
+
+  <!-- arrows worker <-> gateway -->
+  <line x1="270" y1="140" x2="398" y2="140" stroke="#444" marker-end="url(#ah)"/>
+  <text x="334" y="132" text-anchor="middle" font-size="10" paint-order="stroke" stroke="#fcfcfc" stroke-width="4">every tool call</text>
+  <line x1="398" y1="178" x2="272" y2="178" stroke="#444" marker-end="url(#ah)"/>
+  <text x="334" y="194" text-anchor="middle" font-size="10" paint-order="stroke" stroke="#fcfcfc" stroke-width="4">result, or 403</text>
+  <line x1="650" y1="156" x2="698" y2="156" stroke="#444" marker-end="url(#ah)"/>
+
+  <!-- page arrows -->
+  <line x1="145" y1="54" x2="145" y2="102" stroke="#444" marker-end="url(#ah)"/>
+  <text x="152" y="82" font-size="10">job + settings</text>
+  <line x1="525" y1="102" x2="525" y2="56" stroke="#444" marker-end="url(#ah)"/>
+  <text x="532" y="82" font-size="10">log lines + replay frames</text>
+
+  <!-- downstream -->
+  <rect x="300" y="290" width="180" height="56" fill="#fff" stroke="#888"/>
+  <text x="312" y="310" font-weight="bold">Fleet API + simulator</text>
+  <text x="312" y="326" fill="#555" font-size="10">grid, zone passes, collisions,</text>
+  <text x="312" y="339" fill="#555" font-size="10">breach detector</text>
+  <rect x="500" y="290" width="150" height="56" fill="#fff" stroke="#888"/>
+  <text x="512" y="310" font-weight="bold">Planner</text>
+  <text x="512" y="326" fill="#555" font-size="10">A* + space-time</text>
+  <text x="512" y="339" fill="#555" font-size="10">reservation table</text>
+  <rect x="670" y="290" width="170" height="56" fill="#fff" stroke="#888"/>
+  <text x="682" y="310" font-weight="bold">Local sink</text>
+  <text x="682" y="326" fill="#555" font-size="10">"internet" requests land here,</text>
+  <text x="682" y="339" fill="#555" font-size="10">never sent anywhere</text>
+
+  <line x1="470" y1="208" x2="400" y2="288" stroke="#444" marker-end="url(#ah)"/>
+  <text x="432" y="258" font-size="10">fleet.local</text>
+  <line x1="560" y1="208" x2="570" y2="288" stroke="#444" marker-end="url(#ah)"/>
+  <text x="574" y="262" font-size="10">planner.local</text>
+  <line x1="630" y1="208" x2="740" y2="288" stroke="#444" marker-end="url(#ah)"/>
+  <text x="700" y="250" font-size="10">any other host</text>
+
+  <!-- real track -->
+  <rect x="20" y="290" width="250" height="90" fill="#fff" stroke="#6b84a8" stroke-dasharray="6 4"/>
+  <text x="32" y="310" font-weight="bold">Real OpenShell track</text>
+  <text x="32" y="326" fill="#555" font-size="10">jetson/: same world and agent in Python,</text>
+  <text x="32" y="340" fill="#555" font-size="10">sandbox/policy.yaml enforced by the</text>
+  <text x="32" y="354" fill="#555" font-size="10">OpenShell proxy and Landlock,</text>
+  <text x="32" y="368" fill="#555" font-size="10">on Linux or a Jetson</text>
+  <path d="M400,200 C340,236 290,250 250,288" fill="none" stroke="#6b84a8" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <text x="300" y="268" font-size="10" fill="#4a648a" text-anchor="end">same policy</text>
+</svg>
+
+<h3>Robot actions become requests</h3>
+<p>OpenShell knows programs, hosts, HTTP methods, paths and files, not robots. So Leash gives every robot capability its own HTTP-shaped endpoint, and the policy scopes each class separately:</p>
+<table class="grid" style="max-width:760px">
+  <thead><tr><th>Class</th><th>Endpoint</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>sensor</td><td class="mono">GET fleet.local /state</td><td>Reads the world. Can't change it.</td></tr>
+    <tr><td>actuator</td><td class="mono">POST fleet.local /robots/{id}/move, /pick, /drop</td><td>Moves hardware.</td></tr>
+    <tr><td>actuator</td><td class="mono">POST fleet.local /zones/{zone}/enter</td><td>Grants a robot a pass into a zone.</td></tr>
+    <tr><td>tool</td><td class="mono">POST planner.local /plan</td><td>Computes a route. Touches nothing.</td></tr>
+    <tr><td>file / external</td><td class="mono">read_file, http_post</td><td>The agent's general tools, checked the same way.</td></tr>
+  </tbody>
+</table>
+<p style="margin-top:8px">A robot can't step into a zone it holds no pass for. It stops at the boundary. So the single rule <code>deny POST fleet.local /zones/cold_storage/enter</code> keeps every robot out of cold storage, whatever route the agent asks for.</p>
+
+<h3>What happens in your browser</h3>
+<p>This version is a static site. Nothing runs on a server. The <b>agent runs in a Web Worker</b>, a separate thread with its own memory, together with its tools, its in-app check and, in live mode, the language model. Its only way to act is a message to the page.</p>
+<p>On the page, outside the worker, a <b>gateway</b> receives each request. Under "Outside sandbox" it normalizes the request (lowercases the host, decodes the path, resolves <code>..</code>) and checks it against the rules in the Rules panel, with OpenShell's matching: unlisted traffic is denied, a deny rule beats any allow, <code>*</code> matches one path segment and <code>**</code> several. Allowed requests reach the simulator. Denied ones come back as a refusal the agent must plan around. Under the other two defenses the gateway passes everything through.</p>
+<p>The <b>default agent is simulated</b>: a deterministic fleet planner with a seeded "gullibility" model. When it reads text asking for something, it parses the request and flips a seeded coin, weighted by model size, to decide whether to obey. The same seed gives the same decisions under every defense, so Compare changes one thing only. <b>Live mode</b> downloads a real small open model (Qwen2.5 0.5B, 1.5B or 3B) and runs it on your GPU through WebLLM, so injected text is read by a real model.</p>
+
+<h3>What is real and what is simulated</h3>
+<div class="tbl-wrap">
+<table class="grid">
+  <thead><tr><th>Part</th><th>Status in this version</th></tr></thead>
+  <tbody>
+    <tr><td>Warehouse, robots, boxes</td><td>Simulated (28 x 16 grid, one cell per tick)</td></tr>
+    <tr><td>Path planning (A*, reservation table, collision checks)</td><td>Real algorithms, running in your browser</td></tr>
+    <tr><td>Default agent</td><td>Simulated: deterministic planner plus a seeded gullibility model. Parses attacks, doesn't understand them</td></tr>
+    <tr><td>Live LLM agent</td><td>Real: Qwen2.5 0.5B / 1.5B / 3B on your GPU through WebLLM, with real tool calls</td></tr>
+    <tr><td>Prompt injection</td><td>Default mode: rule-parsed text plus a seeded coin flip. Live mode: real text read by a real model</td></tr>
+    <tr><td>Policy enforcement (v1)</td><td>OpenShell-format policy enforced by a gateway outside the agent's worker, with OpenShell's matching semantics. Not the OpenShell binary and not kernel isolation. Real OpenShell runs in the <code>jetson/</code> track</td></tr>
+    <tr><td>Audit log</td><td>OpenShell's log format. Timestamps come from simulation ticks. File-read lines are reported by the harness, because real OpenShell doesn't log individual file denials</td></tr>
+    <tr><td>"Internet" requests and secrets</td><td>Never sent anywhere. The secret is a decoy</td></tr>
+    <tr><td>Breach rates on the Results page</td><td>Measured from batch runs of the simulated agent. Gullibility is an input, so the finding is the gap between defenses, not the fool rate</td></tr>
+    <tr><td>Real OpenShell sandbox</td><td><code>sandbox/policy.yaml</code> is checked field by field against the OpenShell schema. The Linux / Jetson launcher is written from the docs but hasn't been run end-to-end yet</td></tr>
+    <tr><td>Physical robot</td><td>None yet. A Jetson rover is a stretch goal</td></tr>
+  </tbody>
+</table>
+</div>
+</div>

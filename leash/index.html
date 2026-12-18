@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leash: trick the robot, the fence holds</title>
+<meta name="description" content="A warehouse game about prompt injection. Write a fake label or a sticky note, try to trick an AI agent into breaking the rules, and watch a policy enforced outside the agent stop the robot.">
+<meta name="theme-color" content="#263B4A">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nesu.dev/leash/">
+<meta property="og:title" content="Leash: trick the robot, the fence holds">
+<meta property="og:description" content="A browser game about AI agents in robotics. Trick the agent with a fake shipping label; a policy enforced outside the agent still stops the robot. 7 levels, no install.">
+<meta property="og:image" content="https://nesu.dev/leash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nesu.dev/leash/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800;900&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar" hidden>
+    <a id="logo" href="#title" aria-label="Leash, back to the title screen">LEASH</a>
+    <nav id="mainnav" aria-label="Main">
+      <a href="#play" data-section="play">Play</a>
+      <a href="#run" data-section="sandbox">Sandbox</a>
+      <a href="#results" data-section="lab">Lab</a>
+    </nav>
+    <span id="sound-slot"></span>
+  </header>
+  <nav id="subnav" aria-label="Section" hidden></nav>
+  <main id="content">
+    <div id="notice" class="notice" hidden></div>
+    <section id="view-title" class="view" hidden></section>
+    <section id="view-play" class="view" hidden></section>
+    <section id="view-level" class="view" hidden></section>
+    <section id="view-final" class="view" hidden></section>
+    <section id="view-run" class="view" hidden></section>
+    <section id="view-attack" class="view" hidden></section>
+    <section id="view-compare" class="view" hidden></section>
+    <section id="view-results" class="view" hidden></section>
+    <section id="view-hall" class="view" hidden></section>
+    <section id="view-how" class="view" hidden></section>
+  </main>
+  <footer id="footer">
+    Leash, by Nathaniel Esubonteng &middot; <a href="https://nesu.dev/">nesu.dev</a> &middot; <a href="#how">how it works</a>
+  </footer>
+</div>
+<div id="modal" hidden>
+  <div class="panel modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="panel-head"><span id="modal-title">Dialog</span><button type="button" class="close" id="modal-close" aria-label="Close">x</button></div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
