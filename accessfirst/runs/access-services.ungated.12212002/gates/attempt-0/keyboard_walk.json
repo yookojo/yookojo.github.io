@@ -1,0 +1,177 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1298,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "a",
+            "role": null,
+            "name": "Skip to main content",
+            "focus_visible": true,
+            "rect": {
+              "x": 8,
+              "y": 8,
+              "w": 179,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "input",
+            "role": null,
+            "name": "service-wheelchair",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 294,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "input",
+            "role": null,
+            "name": "service-interpreter",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 378,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "input",
+            "role": null,
+            "name": "service-sensory",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 462,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "input",
+            "role": null,
+            "name": "service-quiet",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 546,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "select",
+            "role": null,
+            "name": "Select oneMonday 8 March 2027Tuesday 9 March 2027Wednesday 1",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 730,
+              "w": 884,
+              "h": 44
+            }
+          },
+          {
+            "step": 7,
+            "id": "k6",
+            "tag": "select",
+            "role": null,
+            "name": "Select oneMonday 8 March 2027Tuesday 9 March 2027Wednesday 1",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 752,
+              "w": 884,
+              "h": 44
+            }
+          },
+          {
+            "step": 8,
+            "id": "k7",
+            "tag": "input",
+            "role": null,
+            "name": "_r_2_",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 440,
+              "w": 884,
+              "h": 44
+            }
+          },
+          {
+            "step": 9,
+            "id": "k8",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 198,
+              "y": 534,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 10,
+            "id": "k11",
+            "tag": "button",
+            "role": null,
+            "name": "Review request",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 714,
+              "w": 146,
+              "h": 44
+            }
+          },
+          {
+            "step": 11,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 10,
+          "composite_members": 2,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 10,
+          "expected": 10,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

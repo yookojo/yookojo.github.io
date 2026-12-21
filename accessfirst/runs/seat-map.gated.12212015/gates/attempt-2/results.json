@@ -1,0 +1,451 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 14,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 828,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2109,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 10,
+   "passed": 10,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "seat picker starts with 40 seats, 7 sold, and an empty status",
+     "status": "passed",
+     "duration_ms": 69
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "seat picker adds seats in order and refuses sold and seventh seats",
+     "status": "passed",
+     "duration_ms": 473
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "seat picker moves a single tab stop with grid keys without wrapping",
+     "status": "passed",
+     "duration_ms": 202
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "seat picker shows and removes the Continue error, then clears the selection",
+     "status": "passed",
+     "duration_ms": 158
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "seat picker reviews the booking and returns focus to Continue",
+     "status": "passed",
+     "duration_ms": 180
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 93
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 274
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 47
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 6
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 55
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3750,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC1: shows the heading, 40-seat map with 7 sold seats and an empty summary on load",
+     "status": "passed",
+     "duration_ms": 92
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC2: keeps the selected list ordered and announces additions and removals",
+     "status": "passed",
+     "duration_ms": 251
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC3: supports grid navigation and selection with the keyboard only",
+     "status": "passed",
+     "duration_ms": 741
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC4: a sold seat is focusable but cannot be selected",
+     "status": "passed",
+     "duration_ms": 215
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC5: refuses a seventh seat with a message and allows it after one is removed",
+     "status": "passed",
+     "duration_ms": 525
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC6: Clear selection empties the selection from the keyboard and keeps focus",
+     "status": "passed",
+     "duration_ms": 263
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC7: Continue with no seats shows an error that describes the button",
+     "status": "passed",
+     "duration_ms": 274
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC8: Continue opens the review dialog and Back to seats returns focus and keeps seats",
+     "status": "passed",
+     "duration_ms": 267
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 232176,
+   "js_bytes": 226357
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "duration_ms": 2160,
+  "findings": [
+   {
+    "id": "AXE-label-content-name-mismatch",
+    "rule": "label-content-name-mismatch",
+    "severity": "HIGH",
+    "impact": "serious",
+    "wcag": [
+     "2.5.3"
+    ],
+    "route": "/",
+    "state": "initial",
+    "selector": "button[data-seat=\"A1\"]",
+    "nodes": 33,
+    "message": "Elements must have their visible text as part of their accessible name",
+    "evidence": {
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "targets": [
+      "button[data-seat=\"A1\"]",
+      "button[data-seat=\"A2\"]",
+      "button[data-seat=\"A3\"]",
+      "button[data-seat=\"A6\"]",
+      "button[data-seat=\"A7\"]"
+     ],
+     "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 2711,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 1, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 321,
+        "w": 56,
+        "h": 48
+       }
+      },
+      {
+       "step": 3,
+       "id": "k41",
+       "tag": "button",
+       "role": null,
+       "name": "Clear selection",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 816,
+        "w": 142,
+        "h": 44
+       }
+      },
+      {
+       "step": 4,
+       "id": "k42",
+       "tag": "button",
+       "role": null,
+       "name": "Continue",
+       "focus_visible": true,
+       "rect": {
+        "x": 334,
+        "y": 816,
+        "w": 102,
+        "h": 44
+       }
+      },
+      {
+       "step": 5,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "composites": [
+      {
+       "role": "grid",
+       "name": "Seat map",
+       "arrows_move_focus": true
+      }
+     ],
+     "stats": {
+      "route": "/",
+      "tabbable": 4,
+      "composite_members": 39,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 4,
+      "expected": 4,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 799,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Choose your seats"
+      },
+      {
+       "level": 2,
+       "name": "Your seats"
+      }
+     ],
+     "nodes": 113
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "LOW",
+    "wcag": [
+     "2.4.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The page title names only the resort, not the seat-selection task or the show. Screen-reader users, and anyone switching tabs, can't tell this page apart from other Harborlight Resort pages by its title.",
+    "evidence": {
+     "quote": "RootWebArea \"Harborlight Resort\"",
+     "grounded": true,
+     "suggestion": "Use a descriptive title with the task first, for example \"Choose your seats \u2013 The Lantern Voyage, 19:30 \u2013 Harborlight Resort\"."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 1
+  },
+  "meta": {
+   "summary": "The initial page state reads well and has no HIGH or MEDIUM semantic problems. Seat names give row, seat, tier, price and sold-out state. Sold seats have a text mark as well as their disabled state, the legend explains the symbols, and the AC1 text and controls are present. The one LOW finding is a generic page title. Only the root state was provided, so selection, error, status-message and review-dialog behaviour (AC2 to AC8) were not judged. The tree also shows no pressed state on available seats, probably because false values are left out, so aria-pressed=\"false\" could not be confirmed from it."
+  }
+ }
+]

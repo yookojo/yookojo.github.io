@@ -1,0 +1,114 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 2762,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "input",
+            "role": null,
+            "name": "checkin",
+            "focus_visible": true,
+            "rect": {
+              "x": 372,
+              "y": 106,
+              "w": 262,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "input",
+            "role": null,
+            "name": "checkout",
+            "focus_visible": true,
+            "rect": {
+              "x": 646,
+              "y": 106,
+              "w": 262,
+              "h": 40
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "button",
+            "role": null,
+            "name": "Previous month",
+            "focus_visible": true,
+            "rect": {
+              "x": 372,
+              "y": 181,
+              "w": 120,
+              "h": 44
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "button",
+            "role": null,
+            "name": "Next month",
+            "focus_visible": true,
+            "rect": {
+              "x": 814,
+              "y": 181,
+              "w": 94,
+              "h": 44
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "td",
+            "role": "gridcell",
+            "name": "Monday, March 1, 2027",
+            "focus_visible": true,
+            "rect": {
+              "x": 449,
+              "y": 302,
+              "w": 76,
+              "h": 56
+            }
+          },
+          {
+            "step": 6,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "composites": [
+          {
+            "role": "grid",
+            "name": "",
+            "arrows_move_focus": true
+          }
+        ],
+        "stats": {
+          "route": "/",
+          "tabbable": 5,
+          "composite_members": 30,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 5,
+          "expected": 5,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

@@ -1,0 +1,365 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 655,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1141,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 5,
+   "passed": 5,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "WaitTimes.test.tsx",
+     "name": "wait times board refreshes every 30 seconds and announces how many changed",
+     "status": "passed",
+     "duration_ms": 55
+    },
+    {
+     "file": "WaitTimes.test.tsx",
+     "name": "wait times board keeps the old times after a failed update, then recovers",
+     "status": "passed",
+     "duration_ms": 11
+    },
+    {
+     "file": "WaitTimes.test.tsx",
+     "name": "wait times board filters to step-free attractions",
+     "status": "passed",
+     "duration_ms": 17
+    },
+    {
+     "file": "WaitTimes.test.tsx",
+     "name": "wait times board sorts by shortest wait with closed attractions last",
+     "status": "passed",
+     "duration_ms": 8
+    },
+    {
+     "file": "WaitTimes.test.tsx",
+     "name": "wait times board pauses and resumes updates with the same button",
+     "status": "passed",
+     "duration_ms": 12
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2000,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 6,
+   "passed": 6,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC1: shows the initial heading, time, park order and default control states",
+     "status": "passed",
+     "duration_ms": 62
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC1/AC7: states status, wait and step-free access as text on the items",
+     "status": "passed",
+     "duration_ms": 8
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC3: Space filters to step-free attractions and back, announcing counts and keeping focus",
+     "status": "passed",
+     "duration_ms": 161
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC4: arrow keys switch between shortest wait and park order",
+     "status": "passed",
+     "duration_ms": 201
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC5: Enter pauses and Space resumes on the same focused button without aria-pressed",
+     "status": "passed",
+     "duration_ms": 137
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC8: Tab visits button, checkbox and selected radio in order, reverses, and skips items",
+     "status": "passed",
+     "duration_ms": 386
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 233,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 225324,
+   "js_bytes": 223213
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 1928,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 972,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "button",
+       "role": null,
+       "name": "Pause updates",
+       "focus_visible": true,
+       "rect": {
+        "x": 176,
+        "y": 127,
+        "w": 138,
+        "h": 44
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 176,
+        "y": 197,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 402,
+        "y": 227,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 4,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 3,
+      "composite_members": 1,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 3,
+      "expected": 3,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 808,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Attraction wait times"
+      },
+      {
+       "level": 2,
+       "name": "Tidepool Carousel"
+      },
+      {
+       "level": 2,
+       "name": "Gullwing Gliders"
+      },
+      {
+       "level": 2,
+       "name": "Breakwater Coaster"
+      },
+      {
+       "level": 2,
+       "name": "Lantern Cave Boats"
+      },
+      {
+       "level": 2,
+       "name": "Old Beacon Climb"
+      },
+      {
+       "level": 2,
+       "name": "Driftwood Rapids"
+      }
+     ],
+     "nodes": 37
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3796,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "I found no semantic accessibility problems in the initial state. The control names are clear and distinct, the radios are grouped under \"Sort by\", and the attractions are a named list with a heading for each item. Status, wait time and step-free access are all given in words.\n\nOnly the initial (\"root\") state was provided. The refreshed, filtered, sorted, paused and update-failed states (AC2\u2013AC6 and parts of AC9) were not judged. Keyboard behavior, icon shapes and visual requirements can't be verified from this tree."
+  }
+ }
+]

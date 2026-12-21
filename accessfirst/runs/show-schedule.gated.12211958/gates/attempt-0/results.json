@@ -1,0 +1,586 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1032,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1812,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 10,
+   "passed": 10,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "Today's shows and talks shows the first venue with four performances and uniquely named buttons",
+     "status": "passed",
+     "duration_ms": 171
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Today's shows and talks moves and selects tabs with arrow, Home and End keys",
+     "status": "passed",
+     "duration_ms": 41
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Today's shows and talks requires all checked features and keeps one status element",
+     "status": "passed",
+     "duration_ms": 15
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Today's shows and talks clears filters from the empty state and focuses Captions",
+     "status": "passed",
+     "duration_ms": 16
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Today's shows and talks lists every time in the dialog and returns focus on close",
+     "status": "passed",
+     "duration_ms": 22
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 172
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 305
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 47
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 6
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 54
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3359,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC1: shows the initial heading, selected venue, filters, count and ordered performances",
+     "status": "passed",
+     "duration_ms": 103
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC2: arrow, Home and End keys move focus and selection between venue tabs",
+     "status": "passed",
+     "duration_ms": 588
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC3: Space toggles filters, updates the same status node and keeps focus",
+     "status": "passed",
+     "duration_ms": 93
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC4: the empty state offers Clear filters, which resets and focuses Captions",
+     "status": "passed",
+     "duration_ms": 136
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC5: checked filters stay applied when the venue changes",
+     "status": "passed",
+     "duration_ms": 122
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC6: the details dialog shows the full show information regardless of filters",
+     "status": "passed",
+     "duration_ms": 111
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC7: Enter and Space open the dialog, and Close returns focus to the opener with state kept",
+     "status": "passed",
+     "duration_ms": 231
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC8: Tab reaches filters, the selected tab, then each Details button in order",
+     "status": "passed",
+     "duration_ms": 444
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 265,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 232002,
+   "js_bytes": 226950
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 7249,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 11:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 13:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 15:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 16:30"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 6489,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 194,
+        "y": 195,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 308,
+        "y": 195,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 461,
+        "y": 195,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 638,
+        "y": 195,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "button",
+       "role": "tab",
+       "name": "Tidewater Theater",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 279,
+        "w": 163,
+        "h": 49
+       }
+      },
+      {
+       "step": 7,
+       "id": "k8",
+       "tag": "button",
+       "role": null,
+       "name": "Details for The Lamp Keeper's Tale, 11:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 197,
+        "y": 527,
+        "w": 85,
+        "h": 44
+       }
+      },
+      {
+       "step": 8,
+       "id": "k9",
+       "tag": "button",
+       "role": null,
+       "name": "Details for Voices of the Salt Marsh, 13:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 197,
+        "y": 711,
+        "w": 85,
+        "h": 44
+       }
+      },
+      {
+       "step": 9,
+       "id": "k10",
+       "tag": "button",
+       "role": null,
+       "name": "Details for The Lamp Keeper's Tale, 15:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 197,
+        "y": 484,
+        "w": 85,
+        "h": 44
+       }
+      },
+      {
+       "step": 10,
+       "id": "k11",
+       "tag": "button",
+       "role": null,
+       "name": "Details for Voices of the Salt Marsh, 16:30",
+       "focus_visible": true,
+       "rect": {
+        "x": 197,
+        "y": 669,
+        "w": 85,
+        "h": 44
+       }
+      },
+      {
+       "step": 11,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [
+      {
+       "trigger": "Details for The Lamp Keeper's Tale, 11:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for Voices of the Salt Marsh, 13:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for The Lamp Keeper's Tale, 15:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for Voices of the Salt Marsh, 16:30",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      }
+     ],
+     "stats": {
+      "route": "/",
+      "tabbable": 10,
+      "composite_members": 2,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 10,
+      "expected": 10,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 5060,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Today's shows and talks"
+      },
+      {
+       "level": 2,
+       "name": "Tidewater Theater"
+      },
+      {
+       "level": 3,
+       "name": "The Lamp Keeper's Tale"
+      },
+      {
+       "level": 3,
+       "name": "Voices of the Salt Marsh"
+      },
+      {
+       "level": 3,
+       "name": "The Lamp Keeper's Tale"
+      },
+      {
+       "level": 3,
+       "name": "Voices of the Salt Marsh"
+      }
+     ],
+     "nodes": 40
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 11:00",
+     "file": "tree-root-dialog4.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 13:00",
+     "file": "tree-root-dialog5.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 15:00",
+     "file": "tree-root-dialog6.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 16:30",
+     "file": "tree-root-dialog7.txt",
+     "nodes": 13
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 6405,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "LOW",
+    "wcag": [
+     "2.4.6"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "Repeat performances have identical level-3 headings (\"The Lamp Keeper's Tale\" and \"Voices of the Salt Marsh\" each appear twice). In a screen reader's headings list, the two times can't be told apart. The time is only in the text after the heading.",
+    "evidence": {
+     "quote": "heading \"The Lamp Keeper's Tale\" [level=3]",
+     "grounded": true,
+     "suggestion": "Include the time in each performance heading, for example \"11:00, The Lamp Keeper's Tale\", as the Details button names already do."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 1
+  },
+  "meta": {
+   "summary": "The tree is reasonable and I found no HIGH or MEDIUM problems, only one LOW polish item. Control names are clear, each Details button is distinguished by show and time, the filters are grouped under a legend, and access features are given as text. The tree doesn't report a selected state on any tab, so I couldn't confirm aria-selected from it. The empty state and Clear filters button aren't among the supplied states, so I didn't assess them."
+  }
+ }
+]

@@ -1,0 +1,483 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 16,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 937,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 7984,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 11,
+   "passed": 11,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "stay date picker selects a stay with the keyboard and announces the nights",
+     "status": "passed",
+     "duration_ms": 184
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "stay date picker keeps one focused tab stop when keys cross months",
+     "status": "passed",
+     "duration_ms": 67
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "stay date picker shows the month of a typed date without moving focus",
+     "status": "passed",
+     "duration_ms": 231
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "stay date picker explains a bad typed value, keeps it, and clears the error once fixed",
+     "status": "passed",
+     "duration_ms": 810
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "stay date picker rejects a stay over a sold-out night but allows checking out that day",
+     "status": "passed",
+     "duration_ms": 2581
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "stay date picker leaves values unchanged when a calendar choice is rejected",
+     "status": "passed",
+     "duration_ms": 62
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 71
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 305
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 46
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 4
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 40
+    }
+   ],
+   "feature_tests": 6
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 6358,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC1: initial page exposes labelled fields, month controls, grid and status",
+     "status": "passed",
+     "duration_ms": 72
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC2: a whole stay can be chosen with the keyboard only",
+     "status": "passed",
+     "duration_ms": 466
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC3: arrow, Home and End keys move a single roving tab stop",
+     "status": "passed",
+     "duration_ms": 634
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC4: month buttons and Page keys change month without losing focus",
+     "status": "passed",
+     "duration_ms": 879
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC5: typed dates update the calendar without stealing focus",
+     "status": "passed",
+     "duration_ms": 478
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC6: invalid typed check-in shows an error, keeps the value and recovers",
+     "status": "passed",
+     "duration_ms": 940
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC7: rejects a check-out that is not after check-in",
+     "status": "passed",
+     "duration_ms": 724
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC8: explains sold-out nights and allows checking out on a sold-out day",
+     "status": "passed",
+     "duration_ms": 1143
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 233161,
+   "js_bytes": 227620
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "duration_ms": 2085,
+  "findings": [
+   {
+    "id": "AXE-label-content-name-mismatch",
+    "rule": "label-content-name-mismatch",
+    "severity": "HIGH",
+    "impact": "serious",
+    "wcag": [
+     "2.5.3"
+    ],
+    "route": "/",
+    "state": "initial",
+    "selector": "tr:nth-child(2) > .cal__day--sold.cal__day[role=\"gridcell\"]",
+    "nodes": 3,
+    "message": "Elements must have their visible text as part of their accessible name",
+    "evidence": {
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "targets": [
+      "tr:nth-child(2) > .cal__day--sold.cal__day[role=\"gridcell\"]",
+      ".cal__day--sold.cal__day[role=\"gridcell\"]:nth-child(1)",
+      "tr:nth-child(3) > .cal__day--sold.cal__day[role=\"gridcell\"]:nth-child(7)"
+     ],
+     "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 2788,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "input",
+       "role": null,
+       "name": "_r_0_",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 207,
+        "w": 264,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "_r_1_",
+       "focus_visible": true,
+       "rect": {
+        "x": 460,
+        "y": 207,
+        "w": 264,
+        "h": 44
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "button",
+       "role": null,
+       "name": "Previous month",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 327,
+        "w": 150,
+        "h": 44
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": null,
+       "name": "Next month",
+       "focus_visible": true,
+       "rect": {
+        "x": 601,
+        "y": 327,
+        "w": 123,
+        "h": 44
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "td",
+       "role": "gridcell",
+       "name": "Monday, March 1, 2027",
+       "focus_visible": true,
+       "rect": {
+        "x": 259,
+        "y": 472,
+        "w": 75,
+        "h": 60
+       }
+      },
+      {
+       "step": 7,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "composites": [
+      {
+       "role": "grid",
+       "name": "",
+       "arrows_move_focus": true
+      }
+     ],
+     "stats": {
+      "route": "/",
+      "tabbable": 6,
+      "composite_members": 30,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 6,
+      "expected": 6,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 796,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Choose your stay dates"
+      },
+      {
+       "level": 2,
+       "name": "March 2027"
+      }
+     ],
+     "nodes": 73
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 25453,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "LOW",
+    "wcag": [
+     "1.3.1"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The March grid ends with a row made entirely of empty cells. A screen-reader user moving through the table may hear seven blank cells, and the row count suggests one more week than the month has.",
+    "evidence": {
+     "quote": "- row\n        - gridcell\n        - gridcell\n        - gridcell\n        - gridcell\n        - gridcell\n        - gridcell\n        - gridcell",
+     "grounded": true,
+     "suggestion": "Don't render a week row with no dates in it. If the row is kept to hold the layout height, hide it from the accessibility tree, for example with the hidden attribute or visibility:hidden."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 1
+  },
+  "meta": {
+   "summary": "I found no blocking semantic problems in the root state. Control names are distinct, day cells carry full dates, sold-out days say so in text, and the grid is named for its month. There is one low-severity polish item.\n\nOnly the initial state was provided, so error messages, selected-stay day names and month changes (AC2\u2013AC9) weren't judged. The tree also doesn't show descriptions, aria-current or tabindex, so those parts of AC1 are unverified rather than failed."
+  }
+ }
+]

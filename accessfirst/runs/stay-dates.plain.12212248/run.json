@@ -1,0 +1,1131 @@
+{
+ "schema": 1,
+ "run_id": "stay-dates.plain.12212248",
+ "created_at": "2026-12-21T22:50:49.921+00:00",
+ "intent": {
+  "id": "stay-dates",
+  "title": "Stay date picker",
+  "text": "A date picker for choosing check-in and check-out dates when booking a room at Harborlight Resort. Guests pick dates from a month calendar grid that works fully with the keyboard (arrow keys move between days, Enter selects) and with a screen reader, can also type dates directly, see the number of nights, and get a clear error if check-out is not after check-in or a date is sold out.",
+  "order": 1
+ },
+ "config": {
+  "name": "plain",
+  "label": "Plain prompt, gates off",
+  "description": "Bare React template with no component kit and a plain developer prompt (acceptance criteria and UI contract, no accessibility guidance); accessibility gates measured, not enforced.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 1,
+ "wall_ms": 155719,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 16
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 31
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 31,
+   "end_ms": 118046
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 118046,
+   "end_ms": 120906
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 1,
+   "start_ms": 120906,
+   "end_ms": 128344
+  },
+  {
+   "name": "GATES",
+   "attempt": 1,
+   "start_ms": 128344,
+   "end_ms": 155719
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 53625,
+    "cost_usd": 0.091371,
+    "input_tokens": 2,
+    "output_tokens": 8687,
+    "cache_read_tokens": 1567,
+    "cache_creation_tokens": 1085,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "architect",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 63905,
+    "cost_usd": 0.124066,
+    "input_tokens": 2,
+    "output_tokens": 9640,
+    "cache_read_tokens": 1740,
+    "cache_creation_tokens": 6872,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "test_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 43733,
+    "cost_usd": 0.098845,
+    "input_tokens": 2,
+    "output_tokens": 7671,
+    "cache_read_tokens": 1153,
+    "cache_creation_tokens": 5504,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "coder_plain",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 117969,
+   "cost_usd": 0.266079,
+   "input_tokens": 8,
+   "output_tokens": 18320,
+   "cache_read_tokens": 45547,
+   "cache_creation_tokens": 19577,
+   "num_turns": 10,
+   "tool_calls": 9
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 7421,
+   "cost_usd": 0.048301,
+   "input_tokens": 8,
+   "output_tokens": 919,
+   "cache_read_tokens": 42872,
+   "cache_creation_tokens": 8702,
+   "num_turns": 7,
+   "tool_calls": 6
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 9358,
+   "cost_usd": 0.030379,
+   "input_tokens": 2,
+   "output_tokens": 1155,
+   "cache_read_tokens": 1208,
+   "cache_creation_tokens": 4676,
+   "stop_reason": "tool_use"
+  }
+ ],
+ "budget": {
+  "calls_used": 3,
+  "calls_max": 14,
+  "repairs_used": 1,
+  "repairs_max": 3,
+  "usd_used": 0.344759,
+  "usd_max": 12.0,
+  "elapsed_s": 155.7,
+  "wall_max_s": 3600.0,
+  "input_tokens": 122600,
+  "output_tokens": 20394
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 609
+    },
+    {
+     "gate": "unit_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 5,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1000
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 8,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1000
+    },
+    {
+     "gate": "build",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 219
+    },
+    {
+     "gate": "axe",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": false,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 1,
+    "keyboard_reachability": null,
+    "tree_high": 1,
+    "judge_high": 1,
+    "a11y_passed": false,
+    "functional_passed": false
+   }
+  },
+  {
+   "attempt": 1,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 687
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1265
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 6062
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 219
+    },
+    {
+     "gate": "axe",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2120
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2744
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 797
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0
+     },
+     "duration_ms": 9358
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 1,
+    "axe_serious_critical": 1,
+    "axe_nodes": 3,
+    "axe_rules": [
+     "label-content-name-mismatch"
+    ],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": false,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 609
+   },
+   {
+    "gate": "unit_tests",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 5,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1000
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 8,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1000
+   },
+   {
+    "gate": "build",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 219
+   },
+   {
+    "gate": "axe",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   }
+  ],
+  "enforced_passed": false,
+  "a11y": {
+   "measured": false,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 1,
+   "keyboard_reachability": null,
+   "tree_high": 1,
+   "judge_high": 1,
+   "a11y_passed": false,
+   "functional_passed": false
+  }
+ },
+ "final_attempt": {
+  "attempt": 1,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 687
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1265
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 6062
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 219
+   },
+   {
+    "gate": "axe",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2120
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2744
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 797
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 1,
+     "LOW": 0
+    },
+    "duration_ms": 9358
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 1,
+   "axe_serious_critical": 1,
+   "axe_nodes": 3,
+   "axe_rules": [
+    "label-content-name-mismatch"
+   ],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": false,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Harborlight Resort: accessible check-in and check-out date picker",
+  "problem": "Guests booking a room need to choose check-in and check-out dates, by calendar or by typing, see the number of nights, and understand why a choice is not allowed. This must work with keyboard only and with a screen reader.\n\nSHARED CONTRACT (coder and test writer both follow this; it applies to every acceptance criterion)\n\nScreen: h1 \"Choose your stay dates\". Then two text inputs labelled \"Check-in date\" and \"Check-out date\", each with the visible hint \"MM/DD/YYYY\". Then buttons \"Previous month\" and \"Next month\", a month heading (h2, e.g. \"March 2027\", aria-live=\"polite\") and one always-visible calendar (role=\"grid\", named by that heading, weeks run Sunday to Saturday, column headers expose full weekday names). There is no dialog and no submit button. A visible line reads \"Arrow keys move between days. Home and End go to the start or end of the week. Page Up and Page Down change month. Enter or Space selects.\" It is the grid's accessible description.\n\nDates: the app's \"today\" is hard-coded as March 1, 2027, never the system clock. The bookable range is March 1 to April 30, 2027. Dates are calendar dates with no time-zone shifting. Only the days of the displayed month are shown as day cells; other cells are empty and not focusable.\n\nDay cells: each shows the day number. Its accessible name is the full date (e.g. \"Tuesday, March 9, 2027\"), followed in this order by whichever apply: \", sold out\", then one of \", check-in\", \", check-out\", \", in your stay\". Visible text \"Sold out\", \"Check-in\" or \"Check-out\" appears in the matching cells. Check-in, check-out and the nights between have aria-selected=\"true\". March 1 has aria-current=\"date\". Sold-out days stay focusable and are not aria-disabled.\n\nKeyboard: the grid has exactly one day in the Tab order (roving tabindex), initially March 1. After a selection or typed date, that day is the most recently accepted date. Left/Right move 1 day and Up/Down move 7 days, crossing months and updating the heading. Home/End go to the Sunday/Saturday of the week. Page Up/Page Down go to the same day number in the previous/next month, or its last day if shorter. Home, End and arrows that would leave the bookable range stop at March 1 or April 30 (Home/End), or do not move (arrows). Page keys do nothing if the target month is outside the range. Enter, Space and click select. Focus stays on the day after selection.\n\nMonth buttons: change the displayed month and keep focus on the button. \"Previous month\" in March and \"Next month\" in April have aria-disabled=\"true\", stay focusable and do nothing. After a month change, the grid's Tab-order day is the same day number in the new month, clamped to its length.\n\nGrid selection: if Check-in is empty or invalid, or both fields hold a valid stay, the selected date becomes the new Check-in and Check-out is cleared. Otherwise it becomes Check-out. A rejected grid selection changes no field value and only shows the error. Selected dates are written into the inputs as MM/DD/YYYY.\n\nTyped entry: a value is validated on Enter or on blur, not while typing. An accepted date shows its month in the calendar without moving focus. A rejected typed value stays in the input. Both fields are re-validated together whenever either changes. An emptied field has no error.\n\nA sold-out date means that night is unavailable. It cannot be a check-in date, and a stay cannot include it (check-in <= night < check-out). It can be a check-out date.\n\nErrors (exact visible text; the first matching rule wins):\nE1 bad format or non-existent date: \"Enter a date as MM/DD/YYYY, for example 03/09/2027.\"\nE2 outside range: \"Enter a date from 03/01/2027 to 04/30/2027.\"\nE3 sold-out check-in (on Check-in): \"<Month D, YYYY> is sold out. Choose another check-in date.\"\nE4 check-out not after check-in (on Check-out): \"Check-out must be after check-in.\"\nE5 stay includes a sold-out night (on Check-out; names the first one): \"Your stay includes a sold-out night: <Month D, YYYY>. Choose an earlier check-out date or a different check-in date.\"\nEach error is shown below its input in an element with role=\"alert\", linked by aria-describedby, and the input has aria-invalid=\"true\". It is removed, with aria-invalid, by the next accepted change.\n\nStatus: one role=\"status\" element below the inputs. It reads:\n- no dates: \"Choose a check-in date.\"\n- check-in only: \"Check-in March 9, 2027. Choose a check-out date.\"\n- check-out only: \"Choose a check-in date.\"\n- valid stay: \"3 nights: March 9, 2027 to March 12, 2027\" (\"1 night\" when singular)\n- while any error is shown: empty",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Keyboard-only guest: cannot use a mouse; needs to reach every control with Tab, move around the calendar with arrow keys, never get trapped, and always see where focus is."
+   },
+   {
+    "id": "P2",
+    "description": "Screen-reader user (blind): needs each day announced with its full date and state, a named grid, and errors and night counts announced without hunting for them."
+   },
+   {
+    "id": "P3",
+    "description": "Low-vision guest: zooms to 400% or uses a 320 CSS px wide view; needs no two-dimensional scrolling and no meaning carried by color alone."
+   },
+   {
+    "id": "P4",
+    "description": "Guest with a cognitive disability (memory and attention): prefers typing a known date, needs a visible format hint, plain errors that say how to fix the problem, and input that is not erased."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "keyboard-only guest",
+    "want": "to pick check-in and check-out from a month calendar using only keys",
+    "so_that": "I can choose my stay without a mouse"
+   },
+   {
+    "id": "S2",
+    "as": "screen-reader user",
+    "want": "each date, its availability, my selection and the night count announced",
+    "so_that": "I know exactly what I am choosing"
+   },
+   {
+    "id": "S3",
+    "as": "guest who knows my travel dates",
+    "want": "to type them directly",
+    "so_that": "I don't have to navigate the calendar"
+   },
+   {
+    "id": "S4",
+    "as": "guest making a mistake or hitting a sold-out night",
+    "want": "a clear message saying what is wrong and how to fix it",
+    "so_that": "I can correct my dates without starting over"
+   },
+   {
+    "id": "S5",
+    "as": "low-vision guest",
+    "want": "the picker to reflow and label states in text",
+    "so_that": "I can use it zoomed in without relying on color"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S2",
+    "given": "A freshly loaded page",
+    "when": "The page renders",
+    "then": "The h1 'Choose your stay dates', textboxes named 'Check-in date' and 'Check-out date' (both empty, each described by 'MM/DD/YYYY'), buttons 'Previous month' (aria-disabled='true') and 'Next month', and a grid named 'March 2027' with the keyboard instructions as its description are present. The status reads 'Choose a check-in date.'. No alert has text. The gridcell 'Monday, March 1, 2027' has aria-current='date' and is the only day with tabindex='0'. 'Saturday, March 13, 2027, sold out' exists and shows 'Sold out'. axe reports no violations.",
+    "wcag": [
+     "1.3.1",
+     "3.3.2",
+     "4.1.2"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC2",
+    "story": "S1",
+    "given": "A freshly loaded page with focus on the page body",
+    "when": "The user presses Tab five times, then ArrowDown, ArrowRight, Enter, then ArrowRight three times, Enter",
+    "then": "Tab focus visits, in order, 'Check-in date', 'Check-out date', 'Previous month', 'Next month', March 1. After the first Enter, Check-in holds '03/09/2027', the status reads 'Check-in March 9, 2027. Choose a check-out date.' and focus stays on March 9. After the second Enter, Check-out holds '03/12/2027' and the status reads '3 nights: March 9, 2027 to March 12, 2027'. The day names are 'Tuesday, March 9, 2027, check-in', 'Wednesday, March 10, 2027, in your stay', 'Thursday, March 11, 2027, in your stay' and 'Friday, March 12, 2027, check-out', all with aria-selected='true'. One more Tab moves focus out of the grid.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC3",
+    "story": "S1",
+    "given": "Focus is on 'Monday, March 1, 2027' in the grid",
+    "when": "The user presses, in order: ArrowUp, ArrowDown, ArrowRight, Home, End, ArrowRight, ArrowLeft, ArrowUp",
+    "then": "Focus is, after each key in turn, on March 1, March 8, March 9, March 7, March 13, March 14, March 13, March 6. After every key exactly one day has tabindex='0' and it is the focused day. No input value changes.",
+    "wcag": [
+     "2.1.1",
+     "2.4.3",
+     "2.4.7"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC4",
+    "story": "S1",
+    "given": "A freshly loaded page",
+    "when": "(a) The user activates 'Next month' with Enter, then 'Previous month' with Space. (b) The user then focuses March 1 in the grid and presses PageDown, ArrowUp, End, ArrowDown, PageDown",
+    "then": "(a) The heading and grid name read 'April 2027' with focus still on 'Next month', which now has aria-disabled='true'. Then they read 'March 2027' with focus still on 'Previous month'. (b) Focus is in turn on April 1 (heading 'April 2027'), March 25 (heading 'March 2027'), March 27, April 3 (heading 'April 2027'), and April 3 again (no month after April).",
+    "wcag": [
+     "2.1.1",
+     "2.4.3",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC5",
+    "story": "S3",
+    "given": "A freshly loaded page",
+    "when": "The user types '04/06/2027' in Check-in date and presses Enter, then types '04/07/2027' in Check-out date and presses Tab",
+    "then": "After Enter, the heading reads 'April 2027', focus is still in Check-in date and April 6 is the grid's tabindex='0' day. After Tab, the status reads '1 night: April 6, 2027 to April 7, 2027', the days are named 'Tuesday, April 6, 2027, check-in' and 'Wednesday, April 7, 2027, check-out', and no alert has text.",
+    "wcag": [
+     "2.1.1",
+     "3.2.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S4",
+    "given": "A freshly loaded page",
+    "when": "The user commits each of these in Check-in date in turn with Enter: '3/9', '02/30/2027', '05/01/2027', '03/09/2027'",
+    "then": "For '3/9' and '02/30/2027' an alert reads 'Enter a date as MM/DD/YYYY, for example 03/09/2027.'. For '05/01/2027' it reads 'Enter a date from 03/01/2027 to 04/30/2027.'. Each time the typed value stays in the input, the input has aria-invalid='true' and its accessible description includes the error, and the status is empty. After '03/09/2027' the alert and aria-invalid='true' are gone and the status reads 'Check-in March 9, 2027. Choose a check-out date.'.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "3.3.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC7",
+    "story": "S4",
+    "given": "Check-in date holds '03/09/2027' (accepted) and Check-out date is empty",
+    "when": "(a) The user focuses March 9 in the grid and presses Enter, then ArrowLeft, Enter. (b) The user then types '03/08/2027' in Check-out date and presses Enter. (c) The user replaces it with '03/10/2027' and presses Enter",
+    "then": "(a) After each Enter an alert reads 'Check-out must be after check-in.', Check-out date stays empty with aria-invalid='true', Check-in is unchanged and focus stays on the day. (b) The same alert shows and '03/08/2027' stays in the input. (c) The alert is gone and the status reads '1 night: March 9, 2027 to March 10, 2027'.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC8",
+    "story": "S4",
+    "given": "A freshly loaded page",
+    "when": "(a) The user focuses March 13 in the grid and presses Enter. (b) The user commits '03/12/2027' in Check-in date, then '03/15/2027' in Check-out date. (c) The user replaces Check-out date with '03/13/2027' and commits",
+    "then": "(a) An alert reads 'March 13, 2027 is sold out. Choose another check-in date.' and Check-in date stays empty with aria-invalid='true'. (b) The first alert is gone and an alert reads 'Your stay includes a sold-out night: March 13, 2027. Choose an earlier check-out date or a different check-in date.'; Check-out date has aria-invalid='true' and the status is empty. (c) No alert has text, the status reads '1 night: March 12, 2027 to March 13, 2027' and the day is named 'Saturday, March 13, 2027, sold out, check-out'.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC9",
+    "story": "S5",
+    "given": "A viewport 320 CSS px wide, with a valid stay of March 9 to March 12, 2027 selected",
+    "when": "The page is inspected and the user Tabs through every control",
+    "then": "The document's scrollWidth is no more than 320. Every day cell and button is at least 24 by 24 CSS px. 'Check-in', 'Check-out' and 'Sold out' are visible text in their cells. Every focused control has a visible focus indicator (computed outline or box-shadow differs from its unfocused style) and is fully within the viewport after focusing. axe reports no violations, including color contrast.",
+    "wcag": [
+     "1.4.1",
+     "1.4.3",
+     "1.4.10",
+     "1.4.11",
+     "2.4.7",
+     "2.4.11",
+     "2.5.8"
+    ],
+    "testable_by": "e2e"
+   }
+  ],
+  "out_of_scope": [
+   "Room type selection, guest count, pricing and the booking or payment step",
+   "Live availability, backend, network requests or saving selections across reloads",
+   "Months before March 2027 or after April 2027, and month or year dropdowns",
+   "Pop-up or dialog calendar, two months side by side, drag or hover range selection",
+   "A separate clear or reset button",
+   "Other date formats, locales, languages or right-to-left layout",
+   "Minimum or maximum stay rules",
+   "Manual testing with specific screen reader and browser pairs as a gate for this build (recommended as a follow-up)"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Resort name: Harborlight Resort",
+    "App 'today': Monday, March 1, 2027",
+    "Bookable range: March 1, 2027 to April 30, 2027",
+    "Sold-out night: Saturday, March 13, 2027",
+    "Sold-out night: Sunday, March 14, 2027",
+    "Sold-out night: Saturday, March 20, 2027",
+    "Sold-out night: Saturday, April 10, 2027",
+    "All other nights in the range are available"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "One screen: h1, two typed date fields, Previous and Next month buttons, a live month heading, an always-visible native-table ARIA grid, the instructions line and one status region. Dates are pure calendar values with a hard-coded today (2027-03-01). Errors and status are derived from committed field values.\n\nSpec conflict to resolve before testing: AC2 expects March 1 after five Tabs from the body, but the required AppShell puts a skip link first, so it takes six. Keep the skip link and do not tamper with tab order. The AC2 test should press Tab once for the skip link, then five more times.\n\nThe kit source was not inspected. The coder must check the Field/TextField error markup, the LiveRegion role and the Button prop pass-through before relying on them.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "The single stay date picker screen."
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`. AppShell containing the h1, two TextFields, month buttons, h2, instructions, Calendar and status region. Holds field, activeDate and error-override state, commit and select handlers. Imports ./styles.css."
+   },
+   {
+    "path": "src/Calendar.tsx",
+    "purpose": "Presentational grid: a table with role=grid, weekday headers, day cells, roving tabindex, key handling and focus restoration."
+   },
+   {
+    "path": "src/dates.ts",
+    "purpose": "Pure date helpers: constants (TODAY, MIN, MAX, SOLD_OUT), strict parse, formatting, addDays, clamped addMonth, week start and end, month matrix."
+   },
+   {
+    "path": "src/stay.ts",
+    "purpose": "Pure rules: E1-E5 validation of the two committed values, grid-selection routing, status text and per-day state."
+   },
+   {
+    "path": "src/styles.css",
+    "purpose": "Reflow at 320px, fixed 7-column table, focus indicators, text-plus-border state styling, contrast-safe colors."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Vitest and Testing Library tests for keyboard movement, selection, typed entry, E1-E5, status and roving tabindex."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "TextField",
+   "Field",
+   "Button",
+   "LiveRegion",
+   "VisuallyHidden"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Choose your stay dates",
+    "purpose": "The only h1."
+   },
+   {
+    "role": "textbox",
+    "name": "Check-in date",
+    "purpose": "Typed check-in; described by hint 'MM/DD/YYYY' and by its error when present."
+   },
+   {
+    "role": "textbox",
+    "name": "Check-out date",
+    "purpose": "Typed check-out; described by hint 'MM/DD/YYYY' and by its error when present."
+   },
+   {
+    "role": "button",
+    "name": "Previous month",
+    "purpose": "Shows the previous month; aria-disabled='true' in March 2027."
+   },
+   {
+    "role": "button",
+    "name": "Next month",
+    "purpose": "Shows the next month; aria-disabled='true' in April 2027."
+   },
+   {
+    "role": "heading",
+    "name": "March 2027",
+    "purpose": "h2 month heading, aria-live=polite; reads 'April 2027' in April."
+   },
+   {
+    "role": "grid",
+    "name": "March 2027",
+    "purpose": "Calendar labelled by the h2, described by 'Arrow keys move between days. Home and End go to the start or end of the week. Page Up and Page Down change month. Enter or Space selects.'"
+   },
+   {
+    "role": "columnheader",
+    "name": "Sunday",
+    "purpose": "First of seven full-weekday headers, Sunday through Saturday."
+   },
+   {
+    "role": "gridcell",
+    "name": "Monday, March 1, 2027",
+    "purpose": "Today: aria-current='date' and the initial tabindex=0 day."
+   },
+   {
+    "role": "gridcell",
+    "name": "Saturday, March 13, 2027, sold out",
+    "purpose": "Sold-out day, focusable and not aria-disabled, with visible 'Sold out'."
+   },
+   {
+    "role": "gridcell",
+    "name": "Tuesday, March 9, 2027, check-in",
+    "purpose": "Example selected state after choosing March 9; aria-selected='true' with visible 'Check-in'."
+   },
+   {
+    "role": "status",
+    "name": "",
+    "purpose": "The single status region (no accessible name); initially 'Choose a check-in date.' and empty while any error shows."
+   },
+   {
+    "role": "alert",
+    "name": "",
+    "purpose": "Field error below its input (no accessible name); carries the exact E1-E5 text."
+   }
+  ],
+  "data_model": "**Date type.** `type ISODate = string` ('YYYY-MM-DD'), so string comparison orders dates. Arithmetic uses `Date.UTC` and `getUTC*` only. Never call `new Date()` without arguments. Month and weekday names come from constant arrays.\n\n**Constants.** TODAY = MIN = '2027-03-01', MAX = '2027-04-30', SOLD_OUT = {2027-03-13, 2027-03-14, 2027-03-20, 2027-04-10}.\n\n**State.**\n- `fields: { in: {text, committed}, out: {text, committed} }`\n- `activeDate: ISODate`, initially TODAY. The displayed month is always `activeDate`'s month, so there is no separate month state.\n- `override: {in?: string; out?: string}` holds errors from rejected grid selections.\n- `attempt: number` increments on each rejection.\n\n**evaluate(inCommitted, outCommitted)** returns `{inDate?, outDate?, inError?, outError?}`.\n- Trim the value. An empty value has no error.\n- E1: not `^\\d{2}/\\d{2}/\\d{4}$`, or not a real date (round-trip check).\n- E2: outside MIN to MAX.\n- E3 (check-in only): the date is sold out.\n- E4 and E5 (check-out only) apply only when check-in is valid. E4: out <= in. E5: the first sold-out night with in <= night < out.\n- A check-out with no valid check-in gets only E1 and E2.\n- A field's date counts as accepted only when that field has no error.\n\n**Displayed error** = override[field] ?? evaluated error.\n\n**Typed commit.**\n- On blur, commit only if text !== committed. This stops tabbing through a field from wiping a grid-selection error.\n- On Enter, commit if dirty. If clean and accepted, just set activeDate to that date.\n- A commit sets committed = text and clears that field's override.\n- If the committed field evaluates with no error, clear both overrides. If it holds a date, set activeDate to it, which shows its month without moving focus.\n- A rejected value stays in the input and does not move the calendar.\n\n**Grid selection** (routing uses evaluated values and ignores overrides).\n- If check-in is empty or invalid, or both dates form a valid stay, the target is check-in. Otherwise it is check-out.\n- Validate the candidate. On failure, set override[target], increment attempt and change no field value. E3 applies to check-in; E4 and E5 apply to check-out.\n- On success, write MM/DD/YYYY to both text and committed, clear the overrides and set activeDate. A new check-in also clears check-out.\n- activeDate moves to the focused day during keyboard navigation and clicks. After a rejected selection, focus and the tab stop stay on that day.\n\n**Status.**\n- Any displayed error: ''.\n- No inDate: 'Choose a check-in date.'\n- inDate only: 'Check-in March 9, 2027. Choose a check-out date.'\n- Both: '1 night: …' or 'N nights: <Month D, YYYY> to <Month D, YYYY>'.\n\n**Day state.**\n- Name = 'Tuesday, March 9, 2027' + (sold out ? ', sold out' : '') + one of ', check-in', ', check-out', ', in your stay'.\n- aria-selected is true for the accepted check-in, the accepted check-out and the nights between them when the stay is valid; otherwise false.\n\n**Month buttons.** activeDate = the same day number in the target month, clamped to its length. Do nothing when aria-disabled.\n\n**Kit checks.**\n- The error element must have role=\"alert\" and exactly one alert per field. If the kit's Field already provides it, pass `<span key={attempt}>message</span>` as the error so a repeated message is announced again. If it does not, pass an alert span if `error` accepts a ReactNode, or wire it through Field's render prop while keeping aria-describedby (hint and error) and aria-invalid.\n- Use LiveRegion for the status only if it renders exactly one role=\"status\". Otherwise render `<p role=\"status\">`. It must stay mounted.\n- Do not add ToastProvider, which could create a second status region.",
+  "keyboard_plan": [
+   "Tab order: skip link (from AppShell), Check-in date, Check-out date, Previous month, Next month, the one tabindex=0 day, then out of the grid. Shift+Tab reverses. Nothing traps focus and no positive tabindex is used.",
+   "Inputs: typing does not validate. Enter commits with focus staying in the input. Tab or Shift+Tab commits through blur, and only if the text changed. No form element, so nothing reloads.",
+   "Month buttons: native Button, so Enter and Space activate and focus stays on the button. In the first or last month the button has aria-disabled='true' (not `disabled`), stays focusable and its handler returns early.",
+   "Grid ArrowLeft and ArrowRight move -1 and +1 day; ArrowUp and ArrowDown move -7 and +7 days. They cross months and update the heading. If the target is outside March 1 to April 30, focus does not move.",
+   "Grid Home and End go to the Sunday or Saturday of the current week, even across a month boundary, clamped to March 1 or April 30.",
+   "Grid PageUp and PageDown go to the same day number in the previous or next month, clamped to its length. They do nothing if that month is outside the range.",
+   "Grid Enter, Space and click select the day, with focus staying on it. Rejections show the error and leave focus and field values as they were.",
+   "Handled grid keys call preventDefault so the page does not scroll. Events with Ctrl, Alt or Meta are left to the browser and screen reader.",
+   "Escape does nothing: there is no dialog or popup.",
+   "Roving focus: exactly one day has tabIndex=0 (activeDate) and the others -1. A pending-focus ref is set only by grid key, click or select actions, and a layout effect then focuses that cell. Typed commits and month buttons never set it, so they never steal focus. A cell's onFocus syncs activeDate."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Day cells announce only a number, or state is carried by color alone.",
+    "mitigation": "Each td has an aria-label with the full date and states in the specified order. 'Sold out', 'Check-in' and 'Check-out' are visible text. In-stay days also get a distinct border or pattern, and today gets a non-color marker.",
+    "wcag": [
+     "1.3.1",
+     "1.4.1",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "The grid has no name, instructions or weekday context.",
+    "mitigation": "Native table with role='grid', aria-multiselectable='true', aria-labelledby on the h2 and aria-describedby on the visible instructions. th scope='col' holds an aria-hidden short label plus the full weekday in VisuallyHidden. Day tds have explicit role='gridcell'; empty tds have no tabindex.",
+    "wcag": [
+     "1.3.1",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Focus is lost to the body when a key crosses months and the focused cell is replaced, or there are zero or several tab stops.",
+    "mitigation": "The displayed month is derived from activeDate, so a tab stop always exists in it. A layout effect refocuses the target after render. Cells are keyed by date. Tests assert a single tabindex=0 after each key.",
+    "wcag": [
+     "2.1.1",
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "Month buttons become unfocusable at the range edges and focus drops.",
+    "mitigation": "Use aria-disabled with an early return, never the disabled attribute. Style the inactive state with a dashed border and readable text contrast.",
+    "wcag": [
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Errors are not announced, are unlinked, or a repeated error stays silent.",
+    "mitigation": "One role='alert' per field, linked by aria-describedby with aria-invalid='true', and message content re-keyed on each rejection. Text says how to fix the problem. Focus is never moved to the error.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "Status changes are missed or contradict an error.",
+    "mitigation": "One status region that is always mounted, derived from committed state and emptied while any error shows. The month heading uses aria-live='polite'.",
+    "wcag": [
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "Typing triggers surprising context changes, or input is erased.",
+    "mitigation": "Validate only on Enter or blur, never move focus on commit, and keep rejected text. The only automatic clearing is check-out when the grid sets a new check-in, as the spec requires.",
+    "wcag": [
+     "3.2.2",
+     "3.3.2"
+    ]
+   },
+   {
+    "risk": "The blur commit on a mouse click changes the month or adds an error that shifts the grid, so the click lands on the wrong target.",
+    "mitigation": "Reserve minimum space below each field for a one-line error and keep the grid layout stable (always 6 week rows). Add a test that edits a field and then clicks a day.",
+    "wcag": [
+     "3.2.2"
+    ]
+   },
+   {
+    "risk": "Seven columns overflow at 320px, or state text is clipped.",
+    "mitigation": "table-layout: fixed with width 100%, minimal page and cell padding, cells at least 24x24 (about 40px wide at 320), rem-based small state text that may wrap, no fixed heights or nowrap. Fields stack and buttons wrap.",
+    "wcag": [
+     "1.4.10",
+     "1.4.4",
+     "2.5.8"
+    ]
+   },
+   {
+    "risk": "Focus is invisible, clipped or hidden, especially on selected cells.",
+    "mitigation": "A 3px solid :focus-visible outline with at least 3:1 contrast, inset with a negative offset on cells so it shows against selected backgrounds. No sticky overlays. Selection styling uses borders that differ from the focus outline, and all text is at least 4.5:1.",
+    "wcag": [
+     "2.4.7",
+     "2.4.11",
+     "1.4.11",
+     "1.4.3"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\ntype User = ReturnType<typeof userEvent.setup>;\n\nlet unmountPrevious: (() => void) | undefined;\n\nfunction setup() {\n  unmountPrevious?.();\n  const user = userEvent.setup();\n  unmountPrevious = render(<App />).unmount;\n  return user;\n}\n\nconst checkIn = () => screen.getByRole('textbox', { name: /check-in date/i }) as HTMLInputElement;\nconst checkOut = () => screen.getByRole('textbox', { name: /check-out date/i }) as HTMLInputElement;\nconst previousMonth = () => screen.getByRole('button', { name: /previous month/i });\nconst nextMonth = () => screen.getByRole('button', { name: /next month/i });\nconst grid = (month: RegExp = /(march|april) 2027/i) => screen.getByRole('grid', { name: month });\nconst day = (name: RegExp) => within(grid()).getByRole('gridcell', { name });\nconst statusText = () => (screen.getByRole('status').textContent ?? '').trim();\nconst alertText = () =>\n  screen\n    .queryAllByRole('alert')\n    .map((a) => (a.textContent ?? '').trim())\n    .join(' ')\n    .trim();\nconst tabStops = () =>\n  within(grid())\n    .getAllByRole('gridcell')\n    .filter((c) => c.getAttribute('tabindex') === '0');\nconst descriptionOf = (el: Element) =>\n  (el.getAttribute('aria-describedby') ?? '')\n    .split(/\\s+/)\n    .map((id) => document.getElementById(id)?.textContent ?? '')\n    .join(' ');\n\nfunction expectFocus(el: Element) {\n  expect(document.activeElement).toBe(el);\n}\n\nasync function tabTo(user: User, target: () => Element) {\n  for (let i = 0; i < 10 && document.activeElement !== target(); i += 1) {\n    await user.tab();\n  }\n  expectFocus(target());\n}\n\nasync function replaceAndEnter(user: User, input: HTMLInputElement, value: string) {\n  await user.clear(input);\n  await user.type(input, value);\n  await user.keyboard('{Enter}');\n}\n\ndescribe('accessible check-in and check-out date picker', () => {\n  it('AC1: initial page exposes labelled fields, month controls, grid and status', () => {\n    setup();\n    expect(screen.getByRole('heading', { level: 1, name: /choose your stay dates/i })).toBeTruthy();\n    expect(checkIn().value).toBe('');\n    expect(checkOut().value).toBe('');\n    expect(descriptionOf(checkIn())).toMatch(/MM\\/DD\\/YYYY/i);\n    expect(descriptionOf(checkOut())).toMatch(/MM\\/DD\\/YYYY/i);\n    expect(previousMonth().getAttribute('aria-disabled')).toBe('true');\n    expect(nextMonth().getAttribute('aria-disabled')).not.toBe('true');\n    expect(descriptionOf(grid(/march 2027/i))).toMatch(/arrow keys move between days/i);\n    expect(statusText()).toMatch(/choose a check-in date/i);\n    expect(alertText()).toBe('');\n    const today = day(/march 1, 2027/i);\n    expect(today.getAttribute('aria-current')).toBe('date');\n    expect(tabStops()).toEqual([today]);\n    expect(day(/march 13, 2027, sold out/i).textContent).toMatch(/sold out/i);\n  });\n\n  it('AC2: a whole stay can be chosen with the keyboard only', async () => {\n    const user = setup();\n    // A skip link may precede the first field.\n    await tabTo(user, checkIn);\n    await user.tab();\n    expectFocus(checkOut());\n    await user.tab();\n    expectFocus(previousMonth());\n    await user.tab();\n    expectFocus(nextMonth());\n    await user.tab();\n    expectFocus(day(/march 1, 2027/i));\n\n    await user.keyboard('{ArrowDown}{ArrowRight}{Enter}');\n    expect(checkIn().value).toBe('03/09/2027');\n    expect(statusText()).toMatch(/check-in march 9, 2027.*choose a check-out date/i);\n    expectFocus(day(/march 9, 2027/i));\n\n    await user.keyboard('{ArrowRight}{ArrowRight}{ArrowRight}{Enter}');\n    expect(checkOut().value).toBe('03/12/2027');\n    expect(statusText()).toMatch(/3 nights.*march 9, 2027.*march 12, 2027/i);\n    for (const name of [\n      /march 9, 2027, check-in/i,\n      /march 10, 2027, in your stay/i,\n      /march 11, 2027, in your stay/i,\n      /march 12, 2027, check-out/i,\n    ]) {\n      expect(day(name).getAttribute('aria-selected')).toBe('true');\n    }\n\n    await user.tab();\n    expect(grid().contains(document.activeElement)).toBe(false);\n  });\n\n  it('AC3: arrow, Home and End keys move a single roving tab stop', async () => {\n    const user = setup();\n    await tabTo(user, () => day(/march 1, 2027/i));\n    const steps: Array<[string, RegExp]> = [\n      ['{ArrowUp}', /march 1, 2027/i],\n      ['{ArrowDown}', /march 8, 2027/i],\n      ['{ArrowRight}', /march 9, 2027/i],\n      ['{Home}', /march 7, 2027/i],\n      ['{End}', /march 13, 2027/i],\n      ['{ArrowRight}', /march 14, 2027/i],\n      ['{ArrowLeft}', /march 13, 2027/i],\n      ['{ArrowUp}', /march 6, 2027/i],\n    ];\n    for (const [key, name] of steps) {\n      await user.keyboard(key);\n      expectFocus(day(name));\n      expect(tabStops()).toEqual([day(name)]);\n    }\n    expect(checkIn().value).toBe('');\n    expect(checkOut().value).toBe('');\n  });\n\n  it('AC4: month buttons and Page keys change month without losing focus', async () => {\n    let user = setup();\n    await tabTo(user, nextMonth);\n    await user.keyboard('{Enter}');\n    expect(screen.getByRole('heading', { level: 2, name: /april 2027/i })).toBeTruthy();\n    expect(grid(/april 2027/i)).toBeTruthy();\n    expectFocus(nextMonth());\n    expect(nextMonth().getAttribute('aria-disabled')).toBe('true');\n\n    await user.tab({ shift: true });\n    expectFocus(previousMonth());\n    await user.keyboard(' ');\n    expect(screen.getByRole('heading', { level: 2, name: /march 2027/i })).toBeTruthy();\n    expect(grid(/march 2027/i)).toBeTruthy();\n    expectFocus(previousMonth());\n\n    user = setup();\n    await tabTo(user, () => day(/march 1, 2027/i));\n    const steps: Array<[string, RegExp, RegExp]> = [\n      ['{PageDown}', /april 1, 2027/i, /april 2027/i],\n      ['{ArrowUp}', /march 25, 2027/i, /march 2027/i],\n      ['{End}', /march 27, 2027/i, /march 2027/i],\n      ['{ArrowDown}', /april 3, 2027/i, /april 2027/i],\n      ['{PageDown}', /april 3, 2027/i, /april 2027/i],\n    ];\n    for (const [key, name, month] of steps) {\n      await user.keyboard(key);\n      expect(screen.getByRole('heading', { level: 2, name: month })).toBeTruthy();\n      expectFocus(day(name));\n    }\n  });\n\n  it('AC5: typed dates update the calendar without stealing focus', async () => {\n    const user = setup();\n    await user.type(checkIn(), '04/06/2027');\n    await user.keyboard('{Enter}');\n    expect(screen.getByRole('heading', { level: 2, name: /april 2027/i })).toBeTruthy();\n    expectFocus(checkIn());\n    expect(tabStops()).toEqual([day(/april 6, 2027/i)]);\n\n    await user.type(checkOut(), '04/07/2027');\n    await user.tab();\n    expect(statusText()).toMatch(/\\b1 night\\b.*april 6, 2027.*april 7, 2027/i);\n    expect(day(/april 6, 2027, check-in/i)).toBeTruthy();\n    expect(day(/april 7, 2027, check-out/i)).toBeTruthy();\n    expect(alertText()).toBe('');\n  });\n\n  it('AC6: invalid typed check-in shows an error, keeps the value and recovers', async () => {\n    const user = setup();\n    const format = /enter a date as MM\\/DD\\/YYYY, for example 03\\/09\\/2027/i;\n    const cases: Array<[string, RegExp]> = [\n      ['3/9', format],\n      ['02/30/2027', format],\n      ['05/01/2027', /enter a date from 03\\/01\\/2027 to 04\\/30\\/2027/i],\n    ];\n    for (const [value, message] of cases) {\n      await replaceAndEnter(user, checkIn(), value);\n      expect(alertText()).toMatch(message);\n      expect(checkIn().value).toBe(value);\n      expect(checkIn().getAttribute('aria-invalid')).toBe('true');\n      expect(descriptionOf(checkIn())).toMatch(message);\n      expect(statusText()).toBe('');\n    }\n    await replaceAndEnter(user, checkIn(), '03/09/2027');\n    expect(alertText()).toBe('');\n    expect(checkIn().getAttribute('aria-invalid')).not.toBe('true');\n    expect(statusText()).toMatch(/check-in march 9, 2027.*choose a check-out date/i);\n  });\n\n  it('AC7: rejects a check-out that is not after check-in', async () => {\n    const user = setup();\n    const message = /check-out must be after check-in/i;\n    await user.click(day(/march 9, 2027/i));\n    expect(checkIn().value).toBe('03/09/2027');\n\n    for (const [keys, name] of [\n      ['{Enter}', /march 9, 2027/i],\n      ['{ArrowLeft}{Enter}', /march 8, 2027/i],\n    ] as Array<[string, RegExp]>) {\n      await user.keyboard(keys);\n      expect(alertText()).toMatch(message);\n      expect(checkOut().value).toBe('');\n      expect(checkOut().getAttribute('aria-invalid')).toBe('true');\n      expect(checkIn().value).toBe('03/09/2027');\n      expectFocus(day(name));\n    }\n\n    await replaceAndEnter(user, checkOut(), '03/08/2027');\n    expect(alertText()).toMatch(message);\n    expect(checkOut().value).toBe('03/08/2027');\n\n    await replaceAndEnter(user, checkOut(), '03/10/2027');\n    expect(alertText()).toBe('');\n    expect(statusText()).toMatch(/\\b1 night\\b.*march 9, 2027.*march 10, 2027/i);\n  });\n\n  it('AC8: explains sold-out nights and allows checking out on a sold-out day', async () => {\n    const user = setup();\n    await tabTo(user, () => day(/march 1, 2027/i));\n    await user.keyboard('{ArrowDown}{End}{Enter}');\n    expect(alertText()).toMatch(/march 13, 2027 is sold out.*choose another check-in date/i);\n    expect(checkIn().value).toBe('');\n    expect(checkIn().getAttribute('aria-invalid')).toBe('true');\n\n    await replaceAndEnter(user, checkIn(), '03/12/2027');\n    await replaceAndEnter(user, checkOut(), '03/15/2027');\n    expect(alertText()).not.toMatch(/choose another check-in date/i);\n    expect(alertText()).toMatch(/your stay includes a sold-out night: march 13, 2027/i);\n    expect(checkOut().getAttribute('aria-invalid')).toBe('true');\n    expect(statusText()).toBe('');\n\n    await replaceAndEnter(user, checkOut(), '03/13/2027');\n    expect(alertText()).toBe('');\n    expect(statusText()).toMatch(/\\b1 night\\b.*march 12, 2027.*march 13, 2027/i);\n    expect(day(/march 13, 2027, sold out, check-out/i)).toBeTruthy();\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": "*,\n*::before,\n*::after {\n  box-sizing: border-box;\n}\nbody {\n  margin: 0;\n  background: #f4f6f8;\n  color: #1b2733;\n  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;\n}\n.page {\n  max-width: 34rem;\n  margin: 0 auto;\n  padding: 12px 8px 24px;\n  overflow-wrap: anywhere;\n}\n.eyebrow {\n  margin: 0;\n  font-size: 0.875rem;\n  font-weight: 600;\n  color: #1d4f91;\n}\nh1 {\n  margin: 4px 0 12px;\n  font-size: 1.5rem;\n}\nh2 {\n  margin: 0;\n  font-size: 1.125rem;\n  text-align: center;\n  flex: 1;\n}\n.fields {\n  display: grid;\n  gap: 12px;\n  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));\n}\n.field label {\n  display: block;\n  font-weight: 600;\n  margin-bottom: 4px;\n}\n.field input {\n  width: 100%;\n  min-height: 44px;\n  padding: 6px 10px;\n  font-size: 1rem;\n  border: 2px solid #4a5560;\n  border-radius: 6px;\n  background: #fff;\n  color: #1b2733;\n}\n.field input[aria-invalid='true'] {\n  border-color: #a4152a;\n}\n.hint {\n  display: block;\n  font-size: 0.875rem;\n  color: #3d4954;\n  margin-top: 2px;\n}\n.error {\n  color: #a4152a;\n  font-size: 0.9375rem;\n  font-weight: 600;\n  min-height: 0;\n}\n.status {\n  margin: 12px 0;\n  padding: 8px 10px;\n  background: #e6eef8;\n  border-radius: 6px;\n  min-height: 2.5rem;\n  font-weight: 600;\n  color: #10253d;\n}\n.calendar {\n  background: #fff;\n  border: 1px solid #c5ccd3;\n  border-radius: 8px;\n  padding: 8px 4px;\n}\n.cal-head {\n  display: flex;\n  align-items: center;\n  gap: 4px;\n  margin-bottom: 6px;\n}\n.nav {\n  min-width: 44px;\n  min-height: 44px;\n  padding: 4px 6px;\n  font-size: 0.8125rem;\n  font-weight: 600;\n  color: #fff;\n  background: #1d4f91;\n  border: 2px solid #1d4f91;\n  border-radius: 6px;\n  cursor: pointer;\n  max-width: 5.5rem;\n}\n.nav[aria-disabled='true'] {\n  background: #e3e7eb;\n  color: #3d4954;\n  border-color: #8a949e;\n  cursor: not-allowed;\n}\n.help {\n  margin: 0 4px 8px;\n  font-size: 0.8125rem;\n  color: #3d4954;\n}\n.grid {\n  width: 100%;\n  table-layout: fixed;\n  border-collapse: collapse;\n}\n.grid th {\n  font-size: 0.75rem;\n  padding: 4px 0;\n  color: #3d4954;\n}\n.grid td {\n  padding: 0;\n  height: 52px;\n  border: 1px solid #d5dbe1;\n  text-align: center;\n  vertical-align: middle;\n  font-size: 0.9375rem;\n  color: #1b2733;\n  background: #fff;\n  cursor: pointer;\n}\n.grid td.blank {\n  background: #f4f6f8;\n  cursor: default;\n}\n.grid td.today {\n  box-shadow: inset 0 0 0 2px #6b7680;\n}\n.grid td.sold {\n  background: #f6e3e5;\n  color: #7a1020;\n}\n.grid td.between {\n  background: #dbe8f7;\n  color: #10253d;\n}\n.grid td.selected:not(.between) {\n  background: #1d4f91;\n  color: #fff;\n}\n.grid td:focus {\n  outline: 3px solid #b3410a;\n  outline-offset: -3px;\n  box-shadow: inset 0 0 0 5px #fff;\n}\n.nav:focus,\n.field input:focus {\n  outline: 3px solid #b3410a;\n  outline-offset: 2px;\n}\n.num {\n  display: block;\n  font-weight: 600;\n}\n.tag {\n  display: block;\n  font-size: 0.625rem;\n  line-height: 1.1;\n  font-weight: 600;\n  overflow-wrap: anywhere;\n}\n.sr-only {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  margin: -1px;\n  padding: 0;\n  overflow: hidden;\n  clip: rect(0, 0, 0, 0);\n  white-space: nowrap;\n  border: 0;\n}\n",
+  "src/App.tsx": "import { useEffect, useRef, useState } from 'react';\nimport type { KeyboardEvent } from 'react';\nimport './app.css';\nimport {\n  FIRST_MONTH,\n  LAST_MONTH,\n  MAX_DATE,\n  MIN_DATE,\n  RESORT,\n  SOLD_OUT,\n  TODAY,\n  YEAR,\n} from './data';\nimport {\n  MONTHS,\n  WEEKDAYS,\n  addDays,\n  dayOf,\n  daysInMonth,\n  formatFull,\n  formatInput,\n  formatLong,\n  makeIso,\n  monthOf,\n  nightsBetween,\n  parseInput,\n  weekday,\n} from './dates';\n\nconst E_FORMAT = 'Enter a date as MM/DD/YYYY, for example 03/09/2027.';\nconst E_RANGE = 'Enter a date from 03/01/2027 to 04/30/2027.';\nconst E_ORDER = 'Check-out must be after check-in.';\nconst E_NEED_IN = 'Enter a check-in date first.';\nconst INSTRUCTIONS =\n  'Arrow keys move between days. Home and End go to the start or end of the week. Page Up and Page Down change month. Enter or Space selects.';\n\nfunction eSold(iso: string): string {\n  return `${formatLong(iso)} is sold out. Choose another check-in date.`;\n}\nfunction eStay(iso: string): string {\n  return `Your stay includes a sold-out night: ${formatLong(iso)}. Choose an earlier check-out date or a different check-in date.`;\n}\n\nfunction firstSoldOutNight(checkIn: string, checkOut: string): string | null {\n  for (let d = checkIn; d < checkOut; d = addDays(d, 1)) {\n    if (SOLD_OUT.has(d)) return d;\n  }\n  return null;\n}\n\nfunction clampIso(iso: string): string {\n  if (iso < MIN_DATE) return MIN_DATE;\n  if (iso > MAX_DATE) return MAX_DATE;\n  return iso;\n}\n\nfunction moveTarget(iso: string, key: string): string | null {\n  const wd = weekday(iso);\n  switch (key) {\n    case 'ArrowLeft':\n      return clampIso(addDays(iso, -1));\n    case 'ArrowRight':\n      return clampIso(addDays(iso, 1));\n    case 'ArrowUp':\n      return clampIso(addDays(iso, -7));\n    case 'ArrowDown':\n      return clampIso(addDays(iso, 7));\n    case 'Home':\n      return clampIso(addDays(iso, -wd));\n    case 'End':\n      return clampIso(addDays(iso, 6 - wd));\n    case 'PageUp':\n    case 'PageDown': {\n      const next = monthOf(iso) + (key === 'PageUp' ? -1 : 1);\n      if (next < FIRST_MONTH || next > LAST_MONTH) return iso;\n      return makeIso(YEAR, next, Math.min(dayOf(iso), daysInMonth(YEAR, next)));\n    }\n    default:\n      return null;\n  }\n}\n\nexport function App() {\n  const [checkIn, setCheckIn] = useState<string | null>(null);\n  const [checkOut, setCheckOut] = useState<string | null>(null);\n  const [inText, setInText] = useState('');\n  const [outText, setOutText] = useState('');\n  const [errIn, setErrIn] = useState('');\n  const [errOut, setErrOut] = useState('');\n  const [month, setMonth] = useState(FIRST_MONTH);\n  const [focusDay, setFocusDay] = useState(TODAY);\n  const pendingFocus = useRef(false);\n  const gridRef = useRef<HTMLTableElement>(null);\n\n  useEffect(() => {\n    if (!pendingFocus.current) return;\n    pendingFocus.current = false;\n    gridRef.current\n      ?.querySelector<HTMLElement>(`[data-date=\"${focusDay}\"]`)\n      ?.focus();\n  }, [focusDay, month]);\n\n  function showDate(iso: string) {\n    setMonth(monthOf(iso));\n    setFocusDay(iso);\n  }\n\n  function clearOut() {\n    setCheckOut(null);\n    setOutText('');\n  }\n\n  function commitIn(raw: string) {\n    const text = raw.trim();\n    if (text === '') {\n      setErrIn('');\n      setCheckIn(null);\n      return;\n    }\n    const iso = parseInput(text);\n    if (!iso) return setErrIn(E_FORMAT);\n    if (iso < MIN_DATE || iso > MAX_DATE) return setErrIn(E_RANGE);\n    if (SOLD_OUT.has(iso)) return setErrIn(eSold(iso));\n    setErrIn('');\n    setCheckIn(iso);\n    showDate(iso);\n    if (checkOut && (checkOut <= iso || firstSoldOutNight(iso, checkOut))) {\n      clearOut();\n      setErrOut('');\n    }\n  }\n\n  function commitOut(raw: string) {\n    const text = raw.trim();\n    if (text === '') {\n      setErrOut('');\n      setCheckOut(null);\n      return;\n    }\n    const iso = parseInput(text);\n    if (!iso) return setErrOut(E_FORMAT);\n    if (iso < MIN_DATE || iso > MAX_DATE) return setErrOut(E_RANGE);\n    if (!checkIn) return setErrOut(E_NEED_IN);\n    if (iso <= checkIn) return setErrOut(E_ORDER);\n    const sold = firstSoldOutNight(checkIn, iso);\n    if (sold) return setErrOut(eStay(sold));\n    setErrOut('');\n    setCheckOut(iso);\n    showDate(iso);\n  }\n\n  function selectDay(iso: string) {\n    setErrIn('');\n    setErrOut('');\n    if (!checkIn || checkOut) {\n      if (SOLD_OUT.has(iso)) {\n        if (checkOut) {\n          clearOut();\n        }\n        setCheckIn(null);\n        setInText('');\n        setErrIn(eSold(iso));\n        return;\n      }\n      setCheckIn(iso);\n      setInText(formatInput(iso));\n      clearOut();\n      return;\n    }\n    if (iso <= checkIn) return setErrOut(E_ORDER);\n    const sold = firstSoldOutNight(checkIn, iso);\n    if (sold) return setErrOut(eStay(sold));\n    setCheckOut(iso);\n    setOutText(formatInput(iso));\n  }\n\n  function onCellKeyDown(e: KeyboardEvent<HTMLElement>, iso: string) {\n    if (e.key === 'Enter' || e.key === ' ') {\n      e.preventDefault();\n      selectDay(iso);\n      return;\n    }\n    const target = moveTarget(iso, e.key);\n    if (target === null) return;\n    e.preventDefault();\n    if (target !== iso) {\n      pendingFocus.current = true;\n      setMonth(monthOf(target));\n      setFocusDay(target);\n    }\n  }\n\n  function changeMonth(delta: number) {\n    const next = month + delta;\n    if (next < FIRST_MONTH || next > LAST_MONTH) return;\n    setMonth(next);\n    setFocusDay(makeIso(YEAR, next, 1));\n  }\n\n  const hasError = errIn !== '' || errOut !== '';\n  let status: string;\n  if (hasError) status = '';\n  else if (checkIn && checkOut) {\n    const n = nightsBetween(checkIn, checkOut);\n    status = `${n} ${n === 1 ? 'night' : 'nights'}: ${formatLong(checkIn)} to ${formatLong(checkOut)}`;\n  } else if (checkIn) {\n    status = `Check-in ${formatLong(checkIn)}. Choose a check-out date.`;\n  } else status = 'Choose a check-in date.';\n\n  // Build weeks for the visible month.\n  const first = makeIso(YEAR, month, 1);\n  const lead = weekday(first);\n  const total = daysInMonth(YEAR, month);\n  const cells: (string | null)[] = [];\n  for (let i = 0; i < lead; i++) cells.push(null);\n  for (let d = 1; d <= total; d++) cells.push(makeIso(YEAR, month, d));\n  while (cells.length % 7 !== 0) cells.push(null);\n  const weeks: (string | null)[][] = [];\n  for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));\n\n  const monthTitle = `${MONTHS[month]} ${YEAR}`;\n\n  return (\n    <main className=\"page\">\n      <p className=\"eyebrow\">{RESORT}</p>\n      <h1>Choose your stay dates</h1>\n\n      <div className=\"fields\">\n        <div className=\"field\">\n          <label htmlFor=\"check-in\">Check-in date</label>\n          <input\n            id=\"check-in\"\n            type=\"text\"\n            autoComplete=\"off\"\n            value={inText}\n            aria-invalid={errIn ? 'true' : undefined}\n            aria-describedby={errIn ? 'in-hint in-error' : 'in-hint'}\n            onChange={(e) => setInText(e.target.value)}\n            onKeyDown={(e) => {\n              if (e.key === 'Enter') commitIn(e.currentTarget.value);\n            }}\n            onBlur={(e) => commitIn(e.currentTarget.value)}\n          />\n          <span id=\"in-hint\" className=\"hint\">MM/DD/YYYY</span>\n          <div id=\"in-error\" role=\"alert\" className=\"error\">{errIn}</div>\n        </div>\n        <div className=\"field\">\n          <label htmlFor=\"check-out\">Check-out date</label>\n          <input\n            id=\"check-out\"\n            type=\"text\"\n            autoComplete=\"off\"\n            value={outText}\n            aria-invalid={errOut ? 'true' : undefined}\n            aria-describedby={errOut ? 'out-hint out-error' : 'out-hint'}\n            onChange={(e) => setOutText(e.target.value)}\n            onKeyDown={(e) => {\n              if (e.key === 'Enter') commitOut(e.currentTarget.value);\n            }}\n            onBlur={(e) => commitOut(e.currentTarget.value)}\n          />\n          <span id=\"out-hint\" className=\"hint\">MM/DD/YYYY</span>\n          <div id=\"out-error\" role=\"alert\" className=\"error\">{errOut}</div>\n        </div>\n      </div>\n\n      <div role=\"status\" className=\"status\">{status}</div>\n\n      <section className=\"calendar\">\n        <div className=\"cal-head\">\n          <button\n            type=\"button\"\n            className=\"nav\"\n            aria-disabled={month <= FIRST_MONTH ? 'true' : 'false'}\n            onClick={() => changeMonth(-1)}\n          >\n            Previous month\n          </button>\n          <h2 id=\"month-heading\" aria-live=\"polite\">{monthTitle}</h2>\n          <button\n            type=\"button\"\n            className=\"nav\"\n            aria-disabled={month >= LAST_MONTH ? 'true' : 'false'}\n            onClick={() => changeMonth(1)}\n          >\n            Next month\n          </button>\n        </div>\n        <p id=\"grid-help\" className=\"help\">{INSTRUCTIONS}</p>\n        <table\n          ref={gridRef}\n          role=\"grid\"\n          className=\"grid\"\n          aria-labelledby=\"month-heading\"\n          aria-describedby=\"grid-help\"\n        >\n          <thead>\n            <tr>\n              {WEEKDAYS.map((w) => (\n                <th key={w} scope=\"col\" role=\"columnheader\">\n                  <span aria-hidden=\"true\">{w.slice(0, 3)}</span>\n                  <span className=\"sr-only\">{w}</span>\n                </th>\n              ))}\n            </tr>\n          </thead>\n          <tbody>\n            {weeks.map((week, wi) => (\n              <tr key={wi}>\n                {week.map((iso, di) => {\n                  if (!iso) {\n                    return <td key={di} role=\"gridcell\" aria-hidden=\"true\" className=\"blank\" />;\n                  }\n                  const sold = SOLD_OUT.has(iso);\n                  const isIn = iso === checkIn;\n                  const isOut = iso === checkOut;\n                  const inStay =\n                    !!checkIn && !!checkOut && iso > checkIn && iso < checkOut;\n                  const selected = isIn || isOut || inStay;\n                  let label = formatFull(iso);\n                  if (sold) label += ', sold out';\n                  if (isIn) label += ', check-in';\n                  else if (isOut) label += ', check-out';\n                  else if (inStay) label += ', in your stay';\n                  const cls = [\n                    'day',\n                    sold ? 'sold' : '',\n                    selected ? 'selected' : '',\n                    inStay ? 'between' : '',\n                    iso === TODAY ? 'today' : '',\n                  ].join(' ');\n                  return (\n                    <td\n                      key={di}\n                      role=\"gridcell\"\n                      className={cls}\n                      data-date={iso}\n                      tabIndex={iso === focusDay ? 0 : -1}\n                      aria-label={label}\n                      aria-selected={selected}\n                      aria-current={iso === TODAY ? 'date' : undefined}\n                      onFocus={() => setFocusDay(iso)}\n                      onClick={() => {\n                        setFocusDay(iso);\n                        selectDay(iso);\n                      }}\n                      onKeyDown={(e) => onCellKeyDown(e, iso)}\n                    >\n                      <span className=\"num\" aria-hidden=\"true\">{dayOf(iso)}</span>\n                      {sold && <span className=\"tag\" aria-hidden=\"true\">Sold out</span>}\n                      {isIn && <span className=\"tag\" aria-hidden=\"true\">Check-in</span>}\n                      {isOut && <span className=\"tag\" aria-hidden=\"true\">Check-out</span>}\n                    </td>\n                  );\n                })}\n              </tr>\n            ))}\n          </tbody>\n        </table>\n      </section>\n    </main>\n  );\n}\n",
+  "src/data.ts": "export const RESORT = 'Harborlight Resort';\nexport const TODAY = '2027-03-01';\nexport const MIN_DATE = '2027-03-01';\nexport const MAX_DATE = '2027-04-30';\nexport const SOLD_OUT: ReadonlySet<string> = new Set([\n  '2027-03-13',\n  '2027-03-14',\n  '2027-03-20',\n  '2027-04-10',\n]);\nexport const FIRST_MONTH = 2; // March (0-based)\nexport const LAST_MONTH = 3; // April (0-based)\nexport const YEAR = 2027;\n",
+  "src/DatePicker.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, fireEvent } from '@testing-library/react';\nimport { App } from './App';\n\ndescribe('Stay date picker', () => {\n  it('renders initial state', () => {\n    render(<App />);\n    expect(screen.getByRole('heading', { level: 1, name: 'Choose your stay dates' })).toBeInTheDocument();\n    expect(screen.getByRole('grid', { name: 'March 2027' })).toBeInTheDocument();\n    expect(screen.getByRole('status')).toHaveTextContent('Choose a check-in date.');\n    const today = screen.getByRole('gridcell', { name: 'Monday, March 1, 2027' });\n    expect(today).toHaveAttribute('aria-current', 'date');\n    expect(today).toHaveAttribute('tabindex', '0');\n    expect(screen.getByRole('gridcell', { name: 'Saturday, March 13, 2027, sold out' })).toHaveTextContent('Sold out');\n  });\n\n  it('selects a stay with the keyboard', () => {\n    render(<App />);\n    const start = screen.getByRole('gridcell', { name: 'Monday, March 1, 2027' });\n    start.focus();\n    fireEvent.keyDown(start, { key: 'ArrowDown' });\n    const d8 = screen.getByRole('gridcell', { name: 'Monday, March 8, 2027' });\n    expect(d8).toHaveFocus();\n    fireEvent.keyDown(d8, { key: 'ArrowRight' });\n    const d9 = screen.getByRole('gridcell', { name: 'Tuesday, March 9, 2027' });\n    fireEvent.keyDown(d9, { key: 'Enter' });\n    expect(screen.getByRole('textbox', { name: 'Check-in date' })).toHaveValue('03/09/2027');\n    expect(screen.getByRole('status')).toHaveTextContent('Check-in March 9, 2027. Choose a check-out date.');\n    const d12 = screen.getByRole('gridcell', { name: 'Friday, March 12, 2027' });\n    fireEvent.keyDown(d12, { key: 'Enter' });\n    expect(screen.getByRole('status')).toHaveTextContent('3 nights: March 9, 2027 to March 12, 2027');\n    expect(screen.getByRole('gridcell', { name: 'Friday, March 12, 2027, check-out' })).toHaveAttribute('aria-selected', 'true');\n  });\n\n  it('shows an error for bad typed dates', () => {\n    render(<App />);\n    const input = screen.getByRole('textbox', { name: 'Check-in date' });\n    fireEvent.change(input, { target: { value: '05/01/2027' } });\n    fireEvent.keyDown(input, { key: 'Enter' });\n    expect(screen.getByText('Enter a date from 03/01/2027 to 04/30/2027.')).toBeInTheDocument();\n    expect(input).toHaveAttribute('aria-invalid', 'true');\n    expect(screen.getByRole('status')).toBeEmptyDOMElement();\n  });\n\n  it('rejects a sold-out check-in and a stay over sold-out nights', () => {\n    render(<App />);\n    const sold = screen.getByRole('gridcell', { name: 'Saturday, March 13, 2027, sold out' });\n    fireEvent.keyDown(sold, { key: 'Enter' });\n    expect(screen.getByText('March 13, 2027 is sold out. Choose another check-in date.')).toBeInTheDocument();\n    const inp = screen.getByRole('textbox', { name: 'Check-in date' });\n    fireEvent.change(inp, { target: { value: '03/12/2027' } });\n    fireEvent.keyDown(inp, { key: 'Enter' });\n    const out = screen.getByRole('textbox', { name: 'Check-out date' });\n    fireEvent.change(out, { target: { value: '03/15/2027' } });\n    fireEvent.keyDown(out, { key: 'Enter' });\n    expect(screen.getByText(/Your stay includes a sold-out night: March 13, 2027/)).toBeInTheDocument();\n  });\n\n  it('changes month with PageDown and disables Next in April', () => {\n    render(<App />);\n    const start = screen.getByRole('gridcell', { name: 'Monday, March 1, 2027' });\n    start.focus();\n    fireEvent.keyDown(start, { key: 'PageDown' });\n    expect(screen.getByRole('heading', { name: 'April 2027' })).toBeInTheDocument();\n    expect(screen.getByRole('gridcell', { name: 'Thursday, April 1, 2027' })).toHaveFocus();\n    expect(screen.getByRole('button', { name: 'Next month' })).toHaveAttribute('aria-disabled', 'true');\n  });\n});\n",
+  "src/dates.ts": "export const MONTHS = [\n  'January', 'February', 'March', 'April', 'May', 'June',\n  'July', 'August', 'September', 'October', 'November', 'December',\n];\nexport const WEEKDAYS = [\n  'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday',\n];\n\nconst DAY = 86400000;\n\nfunction utc(iso: string): number {\n  const [y, m, d] = iso.split('-').map(Number);\n  return Date.UTC(y, m - 1, d);\n}\n\nexport function fromUtc(ms: number): string {\n  return new Date(ms).toISOString().slice(0, 10);\n}\n\nexport function addDays(iso: string, n: number): string {\n  return fromUtc(utc(iso) + n * DAY);\n}\n\nexport function weekday(iso: string): number {\n  return new Date(utc(iso)).getUTCDay();\n}\n\nexport function monthOf(iso: string): number {\n  return Number(iso.slice(5, 7)) - 1;\n}\n\nexport function dayOf(iso: string): number {\n  return Number(iso.slice(8, 10));\n}\n\nexport function daysInMonth(year: number, month: number): number {\n  return new Date(Date.UTC(year, month + 1, 0)).getUTCDate();\n}\n\nexport function makeIso(year: number, month: number, day: number): string {\n  return fromUtc(Date.UTC(year, month, day));\n}\n\nexport function nightsBetween(a: string, b: string): number {\n  return Math.round((utc(b) - utc(a)) / DAY);\n}\n\nexport function formatLong(iso: string): string {\n  return `${MONTHS[monthOf(iso)]} ${dayOf(iso)}, ${iso.slice(0, 4)}`;\n}\n\nexport function formatFull(iso: string): string {\n  return `${WEEKDAYS[weekday(iso)]}, ${formatLong(iso)}`;\n}\n\nexport function formatInput(iso: string): string {\n  return `${iso.slice(5, 7)}/${iso.slice(8, 10)}/${iso.slice(0, 4)}`;\n}\n\n/** Strict MM/DD/YYYY parse; returns ISO or null when malformed or not a real date. */\nexport function parseInput(text: string): string | null {\n  const m = /^(\\d{2})\\/(\\d{2})\\/(\\d{4})$/.exec(text.trim());\n  if (!m) return null;\n  const month = Number(m[1]);\n  const day = Number(m[2]);\n  const year = Number(m[3]);\n  if (month < 1 || month > 12 || day < 1) return null;\n  if (day > daysInMonth(year, month - 1)) return null;\n  return makeIso(year, month - 1, day);\n}\n",
+  "src/index.css": "body { margin: 0; font-family: system-ui, sans-serif; }\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './index.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 93,
+  "verified": true,
+  "head": "142169a2dc30b76564deb9015201394bad2b64e49888b043c3f1c22233a81ead",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

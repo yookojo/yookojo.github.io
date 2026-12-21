@@ -1,0 +1,22 @@
+- dialog "The Lamp Keeper's Tale"
+  - button "Close"
+    - text "Close"
+  - heading "The Lamp Keeper's Tale" [level=2]
+    - text "The Lamp Keeper's Tale"
+  - paragraph
+    - text "Show"
+  - paragraph
+    - text "Venue: Tidewater Theater"
+  - paragraph
+    - text "Length: 35 minutes"
+  - paragraph
+    - text "A storyteller and two musicians recall a stormy night at the old harbor light."
+  - heading "Times and access features" [level=3]
+    - text "Times and access features"
+  - list
+    - listitem [level=1]
+      - ListMarker "•"
+      - text "11:00: Captions, Sign language"
+    - listitem [level=1]
+      - ListMarker "•"
+      - text "15:00: Captions, Audio description"

@@ -1,0 +1,15 @@
+- dialog "Fullscreen photo viewer"
+  - heading "Fullscreen photo viewer" [level=2]
+    - text "Fullscreen photo viewer"
+  - button "Close fullscreen"
+  - image "Illustration of a room with a king bed and a balcony door opening onto a blue lagoon"
+  - paragraph
+    - text "Lagoon View King"
+  - paragraph
+    - text "One king bed and a private balcony over the lagoon. Sleeps 2."
+  - paragraph
+    - text "Photo 1 of 5"
+  - button "Previous photo"
+    - text "Previous photo"
+  - button "Next photo"
+    - text "Next photo"

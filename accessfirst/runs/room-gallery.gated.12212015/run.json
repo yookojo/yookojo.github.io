@@ -1,0 +1,1472 @@
+{
+ "schema": 1,
+ "run_id": "room-gallery.gated.12212015",
+ "created_at": "2026-12-21T20:22:33.121+00:00",
+ "intent": {
+  "id": "room-gallery",
+  "title": "Room photo gallery",
+  "text": "A photo gallery of Harborlight Resort's room types for the booking page. A large slideshow advances automatically every 5 seconds with a caption for each room, a row of thumbnails underneath lets guests jump to any photo, and a fullscreen view opens when they click the large photo. Use simple illustrated placeholder images drawn in SVG (no external images).",
+  "order": 8
+ },
+ "config": {
+  "name": "gated",
+  "label": "Golden path + gates",
+  "description": "Golden-path template + accessible kit, accessibility-aware spec and plan, every gate enforced, repair loop on any failure.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build",
+   "axe",
+   "keyboard_walk",
+   "a11y_tree",
+   "a11y_judge"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 3,
+ "wall_ms": 398827,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 14,
+   "end_ms": 36514
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 36530,
+   "end_ms": 99014
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 99014,
+   "end_ms": 174639
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 174639,
+   "end_ms": 207217
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 1,
+   "start_ms": 207217,
+   "end_ms": 224358
+  },
+  {
+   "name": "GATES",
+   "attempt": 1,
+   "start_ms": 224358,
+   "end_ms": 259671
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 2,
+   "start_ms": 259671,
+   "end_ms": 329967
+  },
+  {
+   "name": "GATES",
+   "attempt": 2,
+   "start_ms": 329983,
+   "end_ms": 363296
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 3,
+   "start_ms": 363296,
+   "end_ms": 374780
+  },
+  {
+   "name": "GATES",
+   "attempt": 3,
+   "start_ms": 374780,
+   "end_ms": 398796
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 36500,
+   "cost_usd": 0.063931,
+   "input_tokens": 2,
+   "output_tokens": 5945,
+   "cache_read_tokens": 1567,
+   "cache_creation_tokens": 1080,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "architect",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 62483,
+   "cost_usd": 0.124478,
+   "input_tokens": 2,
+   "output_tokens": 10068,
+   "cache_read_tokens": 1740,
+   "cache_creation_tokens": 5905,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "test_writer",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 31967,
+   "cost_usd": 0.076203,
+   "input_tokens": 2,
+   "output_tokens": 5510,
+   "cache_read_tokens": 1153,
+   "cache_creation_tokens": 5246,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "coder",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 74594,
+   "cost_usd": 0.267658,
+   "input_tokens": 8,
+   "output_tokens": 13611,
+   "cache_read_tokens": 66444,
+   "cache_creation_tokens": 31222,
+   "num_turns": 17,
+   "tool_calls": 16
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 7375,
+   "cost_usd": 0.023831,
+   "input_tokens": 2,
+   "output_tokens": 915,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 3639,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 17093,
+   "cost_usd": 0.077112,
+   "input_tokens": 10,
+   "output_tokens": 2474,
+   "cache_read_tokens": 45480,
+   "cache_creation_tokens": 11951,
+   "num_turns": 10,
+   "tool_calls": 9
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 9109,
+   "cost_usd": 0.027259,
+   "input_tokens": 2,
+   "output_tokens": 1253,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 3651,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 70265,
+   "cost_usd": 0.212367,
+   "input_tokens": 16,
+   "output_tokens": 10265,
+   "cache_read_tokens": 135093,
+   "cache_creation_tokens": 24044,
+   "num_turns": 20,
+   "tool_calls": 19
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 7937,
+   "cost_usd": 0.024851,
+   "input_tokens": 2,
+   "output_tokens": 1009,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 3659,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 11422,
+   "cost_usd": 0.061542,
+   "input_tokens": 8,
+   "output_tokens": 1414,
+   "cache_read_tokens": 36020,
+   "cache_creation_tokens": 10946,
+   "num_turns": 9,
+   "tool_calls": 8
+  },
+  {
+   "agent": "a11y_judge",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 7937,
+    "cost_usd": 0.024851,
+    "input_tokens": 2,
+    "output_tokens": 1009,
+    "cache_read_tokens": 1207,
+    "cache_creation_tokens": 3659,
+    "stop_reason": "tool_use"
+   }
+  }
+ ],
+ "budget": {
+  "calls_used": 10,
+  "calls_max": 14,
+  "repairs_used": 3,
+  "repairs_max": 3,
+  "usd_used": 0.959232,
+  "usd_max": 12.0,
+  "elapsed_s": 398.8,
+  "wall_max_s": 3600.0,
+  "input_tokens": 392515,
+  "output_tokens": 52464
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 703
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1453
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3141
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 375
+    },
+    {
+     "gate": "axe",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3236
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3280
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1852
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 7375
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 1,
+    "axe_serious_critical": 1,
+    "axe_nodes": 1,
+    "axe_rules": [
+     "label-content-name-mismatch"
+    ],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": false,
+    "functional_passed": true
+   }
+  },
+  {
+   "attempt": 1,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 16
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 733
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1655
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2969
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 233
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3244
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3277
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1870
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0
+     },
+     "duration_ms": 9109
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": false
+   }
+  },
+  {
+   "attempt": 2,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 796
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1546
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3032
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 312
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3211
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3275
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1855
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 7937
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": false
+   }
+  },
+  {
+   "attempt": 3,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 16
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 750
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1453
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3108
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 202
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3202
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3261
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1865
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 703
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1453
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3141
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 375
+   },
+   {
+    "gate": "axe",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3236
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3280
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1852
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 7375
+   }
+  ],
+  "enforced_passed": false,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 1,
+   "axe_serious_critical": 1,
+   "axe_nodes": 1,
+   "axe_rules": [
+    "label-content-name-mismatch"
+   ],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": false,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 3,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 16
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 750
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1453
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3108
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 202
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3202
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3261
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1865
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Harborlight Resort room gallery: pausable slideshow, thumbnails and fullscreen viewer",
+  "problem": "Guests on the booking page want to compare Harborlight Resort room types visually before choosing one. The product owner asked for a large slideshow that advances every 5 seconds with captions, a thumbnail row to jump to any photo, and a fullscreen view opened from the large photo.\n\nAccessibility is a release gate, so the spec adds these requirements to the intent. (1) A visible Pause/Play button comes before the other gallery controls. (2) Rotation stops when focus moves to the large photo or a thumbnail, and when a guest picks a photo. It does not restart until the guest presses Play. (3) Rotation is suspended while the pointer is over the large photo. (4) With reduced motion preferred, the slideshow starts paused. (5) \"Fullscreen\" is an in-page modal dialog that fills the viewport, not the browser Fullscreen API.\n\nShared definitions for coder and test writer:\n- The page has an h1 \"Our rooms\" and a region named \"Room photo gallery\" with aria-roledescription=\"carousel\".\n- DOM and Tab order: rotation button, large photo button, then the 5 thumbnail buttons in fixture order.\n- The rotation button is named \"Pause slideshow\" while rotation is on and \"Play slideshow\" while it is off. Its visible text equals its name. It has no aria-pressed. Focusing it does not change the rotation state.\n- The large photo button is named \"View {room name} fullscreen\". The illustration inside it has role=\"img\" and the fixture's alt text, exposed as the button's accessible description.\n- Below the large photo: the room name, the caption and the counter \"Photo {n} of 5\". They sit in one container with data-testid=\"slide-info\", which has aria-live=\"off\" while rotation is on and aria-live=\"polite\" while it is off.\n- Thumbnail buttons are named \"Show {room name}\". Only the current one has aria-current=\"true\". Thumbnail SVGs are aria-hidden.\n- The slideshow wraps from photo 5 to photo 1. The 5-second interval restarts in full after any photo change, resume or end of suspension.\n- Transitions are instant or a fade of at most 300 ms, and there is no transition under reduced motion.",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Kofi, keyboard-only user. Uses Tab, Shift+Tab, Enter, Space, arrow keys and Escape. Needs every control reachable, a visible focus indicator, and focus that returns where he left it."
+   },
+   {
+    "id": "P2",
+    "description": "Marisol, screen-reader user. Needs named controls, meaningful descriptions of each room illustration, to know which photo is current, and no announcements that interrupt her every 5 seconds."
+   },
+   {
+    "id": "P3",
+    "description": "Devon, has attention and reading-speed difficulties (cognitive needs). Auto-moving content distracts him and changes before he finishes reading, so he needs to stop it and keep it stopped."
+   },
+   {
+    "id": "P4",
+    "description": "Ingrid, low vision, browses at 400% zoom (320 CSS px wide). Needs reflow without horizontal scrolling, strong contrast and a current-photo marker that does not rely on color."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "guest choosing a room",
+    "want": "to see each room type in a slideshow with a caption",
+    "so_that": "I can compare rooms before booking"
+   },
+   {
+    "id": "S2",
+    "as": "guest who needs time to read or is distracted by motion",
+    "want": "to pause the slideshow and have it stay paused",
+    "so_that": "the content does not change while I am using it"
+   },
+   {
+    "id": "S3",
+    "as": "guest interested in a particular room",
+    "want": "to jump straight to its photo from a thumbnail",
+    "so_that": "I do not have to wait for the slideshow"
+   },
+   {
+    "id": "S4",
+    "as": "guest who wants a closer look",
+    "want": "to open the photo fullscreen, move between rooms and close it",
+    "so_that": "I can see details and return to where I was"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "The page has just loaded with no reduced-motion preference, the pointer is not over the large photo and nothing is focused",
+    "when": "5 seconds pass, then 20 more seconds pass in 5-second steps",
+    "then": "Initially the page shows 'Lagoon View King', its caption, 'Photo 1 of 5', a button 'Pause slideshow', and slide-info has aria-live='off'. After 5 s it shows 'Garden Patio Double', its caption and 'Photo 2 of 5', and the 'Show Garden Patio Double' thumbnail alone has aria-current='true'. After 25 s total it has wrapped to 'Lagoon View King' and 'Photo 1 of 5'. No change occurs before each full 5-second interval ends.",
+    "wcag": [
+     "1.1.1",
+     "1.3.1",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC2",
+    "story": "S2",
+    "given": "The slideshow is rotating on 'Photo 1 of 5'",
+    "when": "The user activates 'Pause slideshow' by mouse click, Enter or Space, waits 15 seconds, then activates 'Play slideshow' and waits 5 seconds with focus still on that button and the pointer away from the large photo",
+    "then": "After pausing, the button is named 'Play slideshow', slide-info has aria-live='polite' and the page still shows 'Photo 1 of 5' after 15 s. After Play, the button is named 'Pause slideshow' and the page shows 'Photo 2 of 5' after 5 s. A single mouse click on 'Pause slideshow' leaves it paused.",
+    "wcag": [
+     "2.2.2",
+     "2.1.1",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC3",
+    "story": "S2",
+    "given": "The slideshow is rotating",
+    "when": "(a) the pointer rests on the large photo for 15 seconds and then leaves; or (b) keyboard focus moves from the rotation button to the large photo button or any thumbnail, and later leaves the gallery",
+    "then": "(a) The photo does not change while hovered, the button stays 'Pause slideshow', and the next change occurs 5 s after the pointer leaves. (b) Rotation turns off at once, the button reads 'Play slideshow', and the photo does not change, including after focus leaves, until 'Play slideshow' is activated.",
+    "wcag": [
+     "2.2.2",
+     "3.2.1"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC4",
+    "story": "S2",
+    "given": "The browser reports prefers-reduced-motion: reduce",
+    "when": "The page loads and 15 seconds pass",
+    "then": "The page still shows 'Lagoon View King' and 'Photo 1 of 5', the button is named 'Play slideshow', and no slide transition or animation is applied when the photo is changed. Activating 'Play slideshow' starts 5-second rotation.",
+    "wcag": [
+     "2.2.2",
+     "2.3.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC5",
+    "story": "S3",
+    "given": "The slideshow is rotating on 'Photo 1 of 5'",
+    "when": "A keyboard user tabs to 'Show Lighthouse Loft Suite' and presses Enter or Space (or a mouse user clicks it), then 15 seconds pass",
+    "then": "The page shows 'Lighthouse Loft Suite', its caption and 'Photo 4 of 5'. The large button is named 'View Lighthouse Loft Suite fullscreen'. Only that thumbnail has aria-current='true' and shows a visible border of at least 3 CSS px that the others lack. Focus stays on the thumbnail, the rotation button reads 'Play slideshow', and the photo does not change.",
+    "wcag": [
+     "2.1.1",
+     "1.4.1",
+     "2.4.3",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S4",
+    "given": "The current photo is 'Lagoon View King'",
+    "when": "The user activates 'View Lagoon View King fullscreen' by click, Enter or Space, uses 'Next photo', 'Previous photo', Right Arrow and Left Arrow, presses Tab and Shift+Tab repeatedly, then presses Escape or activates 'Close fullscreen'",
+    "then": "A modal dialog named 'Fullscreen photo viewer' fills the viewport with focus on 'Close fullscreen'. It shows the illustration with its alt text, room name, caption and 'Photo 1 of 5' in a polite live region. 'Next photo' and Right Arrow go forward one photo, 'Previous photo' and Left Arrow go back one, wrapping both ways. Tab and Shift+Tab stay within 'Close fullscreen', 'Previous photo' and 'Next photo'. Nothing auto-advances while it is open. On close, the dialog is removed, the gallery shows the photo last viewed, rotation is off, and focus is on the large photo button.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC7",
+    "story": "S1",
+    "given": "The 'Boardwalk Family Bunk Room' record has no illustration",
+    "when": "The user selects 'Show Boardwalk Family Bunk Room' and then opens it fullscreen",
+    "then": "In place of the illustration, both the gallery and the dialog show the visible text 'Illustration not available for Boardwalk Family Bunk Room'. The room name, caption and 'Photo 5 of 5' still appear. The thumbnail shows the text 'No image' and keeps the name 'Show Boardwalk Family Bunk Room'. The large button keeps the name 'View Boardwalk Family Bunk Room fullscreen', and all controls still work.",
+    "wcag": [
+     "1.1.1",
+     "1.3.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC8",
+    "story": "S4",
+    "given": "The gallery in its initial, paused and dialog-open states",
+    "when": "An axe scan, an accessibility-tree check and a keyboard walk are run",
+    "then": "There are zero axe violations. The region 'Room photo gallery', the named controls and image descriptions match this spec. Tab order is rotation button, large photo button, then thumbnails 1 to 5. Every focused control has a visible focus indicator of at least 2 CSS px that is not covered by other content. With the dialog open, background content is inert.",
+    "wcag": [
+     "1.1.1",
+     "1.3.1",
+     "2.1.1",
+     "2.4.3",
+     "2.4.7",
+     "2.4.11",
+     "4.1.2"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC9",
+    "story": "S3",
+    "given": "A 320 by 640 CSS px viewport",
+    "when": "The user views the gallery and then the fullscreen dialog",
+    "then": "Neither has horizontal scrolling, and thumbnails wrap onto more rows. All controls and captions remain reachable and unclipped, by vertical scrolling if needed. Every control is at least 24 by 24 CSS px. Text contrast is at least 4.5:1, and control borders, focus indicators and the current-thumbnail border are at least 3:1.",
+    "wcag": [
+     "1.4.10",
+     "1.4.3",
+     "1.4.11",
+     "2.5.8"
+    ],
+    "testable_by": "e2e"
+   }
+  ],
+  "out_of_scope": [
+   "Booking, pricing, availability or a 'Book this room' action",
+   "Real photography, external images, image upload or lazy loading",
+   "The browser Fullscreen API",
+   "Swipe or drag gestures, pinch-zoom or zoom controls inside the viewer",
+   "Previous/Next buttons on the inline slideshow (thumbnails cover direct navigation)",
+   "Adjustable slideshow speed, or remembering the pause preference between visits",
+   "Room filtering or comparison, multiple photos per room, video or audio",
+   "Routing, deep links to a photo, backend, network requests or localisation"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "1. Lagoon View King | caption: 'One king bed and a private balcony over the lagoon. Sleeps 2.' | alt: 'Illustration of a room with a king bed and a balcony door opening onto a blue lagoon'",
+    "2. Garden Patio Double | caption: 'Two double beds with a ground-floor patio in the herb garden. Sleeps 4.' | alt: 'Illustration of a room with two double beds and a patio door facing potted herbs and shrubs'",
+    "3. Tidepool Accessible Queen | caption: 'One queen bed, step-free entry and a roll-in shower. Sleeps 2.' | alt: 'Illustration of a room with a queen bed, wide clear floor space and an open roll-in shower with a grab bar'",
+    "4. Lighthouse Loft Suite | caption: 'King bed in an upstairs loft above a lounge with a sofa bed. Stairs required. Sleeps 4.' | alt: 'Illustration of a two-level suite with stairs up to a loft bed and a sofa below a round window'",
+    "5. Boardwalk Family Bunk Room | caption: 'One queen bed and a set of bunk beds near the boardwalk. Sleeps 4.' | illustration: none (deliberate, to show the unavailable state)"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "Single page with h1 \"Our rooms\" and a carousel region, built on AppShell, Button and Dialog.\n\n**State (all in RoomGallery)**\n- `index` (0-4), shared by the gallery and the viewer.\n- `rotating`: starts false if reduced motion is preferred, otherwise true.\n- `hovered`: pointer is over the large photo.\n- `viewerOpen`.\n\n**Timer**\n- One `useEffect` with `setTimeout(5000)`, run only when `rotating && !hovered && !viewerOpen`.\n- Dependencies are `[rotating, hovered, viewerOpen, index]`, so the full interval restarts after any photo change, resume or suspension. Do not use `setInterval`.\n- The next index is `(index + 1) % 5`.\n\n**What changes rotation**\n- The rotation button toggles `rotating`. It has no focus or hover handlers, so a single click on Pause stays paused.\n- `onFocus` and `onClick` on the large photo button and on every thumbnail set `rotating` to false. `onClick` is needed because some browsers do not focus buttons on mouse click.\n- `onMouseEnter` and `onMouseLeave` on the large photo button set `hovered`. They never change `rotating` or the button name.\n- Reduced motion: guard `window.matchMedia` in case it is missing. If the preference changes to reduce at runtime, set `rotating` to false.\n\n**Opening and closing the viewer**\n- Open: call `event.currentTarget.focus()`, then set `rotating=false`, `hovered=false` and `viewerOpen=true`.\n- Close: set `viewerOpen=false`. A parent effect then focuses the large photo button through a ref, after any `inert` attributes are removed. Do not rely only on the Dialog's own focus return.\n\n**Before coding, read src/kit (this plan was written without seeing its source)**\n- Confirm that Button forwards `aria-*`, `onFocus` and `ref`.\n- Check whether Dialog renders its own close button. The spec allows exactly three dialog controls, so do not end up with two close buttons. If the built-in one cannot be named \"Close fullscreen\" or removed, report the conflict rather than editing the kit.\n- Check which element and class Dialog renders, so it can be sized to the viewport.\n- Check whether Dialog makes the background inert.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "\"Our rooms\" page: pausable slideshow, thumbnail picker and fullscreen viewer dialog."
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`: AppShell containing exactly one h1 \"Our rooms\" and <RoomGallery />."
+   },
+   {
+    "path": "src/gallery/RoomGallery.tsx",
+    "purpose": "Gallery state, timer, reduced-motion handling and hover/focus rules. Renders, in DOM order, the rotation button, large photo button, slide-info and thumbnail list, then FullscreenViewer. Owns the large-button ref, focus restore and background inert fallback."
+   },
+   {
+    "path": "src/gallery/FullscreenViewer.tsx",
+    "purpose": "Kit Dialog titled \"Fullscreen photo viewer\" with Close fullscreen (first), the illustration, a polite live region for name, caption and counter, then Previous photo and Next photo. Handles Left and Right Arrow and initial focus on Close."
+   },
+   {
+    "path": "src/gallery/rooms.tsx",
+    "purpose": "Typed fixtures, four inline SVG illustrations and a RoomIllustration component with 'large' (role=img), 'thumbnail' (aria-hidden) and unavailable states."
+   },
+   {
+    "path": "src/gallery/gallery.css",
+    "purpose": "Reflow, thumbnail grid, current-thumbnail border, focus indicators, full-viewport dialog, contrast and reduced-motion-safe fade. Imported by RoomGallery."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Vitest and Testing Library tests with fake timers and a stubbed matchMedia: 5 s rotation and wrap, pause/play, hover suspension, focus and pick stopping rotation, reduced motion, missing illustration, and dialog open, navigate and close with focus return."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Button",
+   "Dialog"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Our rooms",
+    "purpose": "The only h1 on the page."
+   },
+   {
+    "role": "region",
+    "name": "Room photo gallery",
+    "purpose": "<section> with aria-roledescription=\"carousel\". Contains the rotation button, large photo, slide-info (data-testid=\"slide-info\") and thumbnails."
+   },
+   {
+    "role": "button",
+    "name": "Pause slideshow",
+    "purpose": "Rotation button while rotation is on. Visible text equals the name; no aria-pressed."
+   },
+   {
+    "role": "button",
+    "name": "Play slideshow",
+    "purpose": "The same button while rotation is off."
+   },
+   {
+    "role": "button",
+    "name": "View Lagoon View King fullscreen",
+    "purpose": "Large photo button, named \"View {room name} fullscreen\" for the current room. Its accessible description is the alt text of the role=img illustration inside it, or the unavailable text."
+   },
+   {
+    "role": "button",
+    "name": "Show Lagoon View King",
+    "purpose": "Thumbnail 1. aria-current=\"true\" only when current."
+   },
+   {
+    "role": "button",
+    "name": "Show Garden Patio Double",
+    "purpose": "Thumbnail 2."
+   },
+   {
+    "role": "button",
+    "name": "Show Tidepool Accessible Queen",
+    "purpose": "Thumbnail 3."
+   },
+   {
+    "role": "button",
+    "name": "Show Lighthouse Loft Suite",
+    "purpose": "Thumbnail 4."
+   },
+   {
+    "role": "button",
+    "name": "Show Boardwalk Family Bunk Room",
+    "purpose": "Thumbnail 5. Shows the visible text \"No image\"."
+   },
+   {
+    "role": "dialog",
+    "name": "Fullscreen photo viewer",
+    "purpose": "Modal that fills the viewport, showing the illustration (role=img named by the alt text, or the unavailable text), room name, caption and \"Photo n of 5\" in a polite live region."
+   },
+   {
+    "role": "button",
+    "name": "Close fullscreen",
+    "purpose": "In the dialog; receives initial focus. Closes and returns focus to the large photo button."
+   },
+   {
+    "role": "button",
+    "name": "Previous photo",
+    "purpose": "In the dialog; goes back one photo, wrapping from 1 to 5."
+   },
+   {
+    "role": "button",
+    "name": "Next photo",
+    "purpose": "In the dialog; goes forward one photo, wrapping from 5 to 1."
+   }
+  ],
+  "data_model": "```ts\ntype Room = {\n  id: string;\n  name: string;\n  caption: string;\n  illustration: { alt: string; Art: () => JSX.Element } | null;\n};\n```\nImport `JSX` as a type from 'react'.\n\n`ROOMS: readonly Room[]` holds the five fixtures in spec order, with names, captions and alt strings copied verbatim. The fifth, Boardwalk Family Bunk Room, has `illustration: null`.\n\n**Rendering**\n- Large and dialog views: `<svg role=\"img\" aria-label={alt} viewBox=...>`.\n- Thumbnail: the same art with `aria-hidden=\"true\"` and `focusable=\"false\"`.\n- SVGs contain no `<title>`, text or ids, so names are not duplicated.\n- Missing art, large and dialog: visible text \"Illustration not available for {name}\".\n- Missing art, thumbnail: visible text \"No image\".\n\n**Large button**\n- `aria-label={`View ${name} fullscreen`}`.\n- `aria-describedby` points to the id of the role=img svg, or to the unavailable text.\n- Use `useId` so the gallery and dialog never share ids.\n\n**slide-info**\n- One `<div data-testid=\"slide-info\" aria-live={rotating ? 'off' : 'polite'} aria-atomic=\"true\">` with the name, caption and \"Photo {n} of 5\", each as its own element with a single template string.\n- It stays mounted the whole time. Hovering does not change its `aria-live`.\n- The dialog's info block does not reuse the test id.\n\nNo persistence or network.",
+  "keyboard_plan": [
+   "Tab order on the page: AppShell skip link, then any header controls, then Pause/Play, large photo button, and thumbnails 1 to 5 in fixture order. slide-info is not focusable. Shift+Tab reverses. No positive tabindex and no roving tabindex: thumbnails are ordinary buttons in a ul.",
+   "Focusing Pause/Play changes nothing. Enter or Space toggles rotation, focus stays on the button and its name updates.",
+   "Tabbing onto the large photo button or any thumbnail turns rotation off at once. Leaving the gallery does not restart it; only Play does.",
+   "Enter or Space on a thumbnail shows that photo, leaves rotation off and keeps focus on the thumbnail.",
+   "Enter or Space on the large photo button opens the dialog with focus on Close fullscreen.",
+   "In the dialog, Tab cycles Close fullscreen, Previous photo, Next photo, then back to Close. Shift+Tab cycles in reverse.",
+   "In the dialog, Right Arrow shows the next photo and Left Arrow the previous one, wrapping, with focus unchanged. Listen on the document only while the dialog is open, call preventDefault, and ignore events with Alt, Ctrl or Meta.",
+   "In the dialog, Enter or Space on Previous or Next changes the photo and keeps focus on that button.",
+   "Escape, or Enter or Space on Close fullscreen, closes the dialog. Focus goes to the large photo button, the gallery shows the last viewed photo and rotation stays off.",
+   "On the inline gallery, arrow keys and Escape have no custom behavior; arrows scroll the page as normal."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Auto-moving content cannot be stopped, or restarts on its own after focus or hover ends.",
+    "mitigation": "Rotation button comes first. Focus and selection set rotating=false and only that button sets it true. Hover only suspends. The timer is cleared on every state change.",
+    "wcag": [
+     "2.2.2",
+     "3.2.1"
+    ]
+   },
+   {
+    "risk": "A mouse click on Pause focuses the button and toggles twice, so rotation resumes.",
+    "mitigation": "No focus handler on the rotation button or its container. Focus handlers are attached only to the large photo button and thumbnails.",
+    "wcag": [
+     "2.2.2",
+     "3.2.2"
+    ]
+   },
+   {
+    "risk": "A screen reader is interrupted every 5 seconds, or gets no announcement after a manual change.",
+    "mitigation": "slide-info is aria-live=off while rotating and polite when off, including during hover, when it stays off. The dialog has its own polite region and the background is inert, so nothing is announced twice.",
+    "wcag": [
+     "4.1.3",
+     "2.2.2"
+    ]
+   },
+   {
+    "risk": "Motion affects users who asked for reduced motion.",
+    "mitigation": "Start paused under reduce. Define the fade (at most 300 ms, on the illustration only) solely inside @media (prefers-reduced-motion: no-preference). Key only the illustration, never the button, so focus is not lost.",
+    "wcag": [
+     "2.3.3",
+     "2.2.2"
+    ]
+   },
+   {
+    "risk": "The illustration description is lost because a button's children are presentational and aria-label overrides them.",
+    "mitigation": "Link the large button to the role=img svg (or the unavailable text) with aria-describedby. Thumbnail SVGs are aria-hidden and thumbnails are named by aria-label.",
+    "wcag": [
+     "1.1.1",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Spec-mandated names do not contain the visible placeholder text (\"No image\", \"Illustration not available\"), which can matter for voice control.",
+    "mitigation": "Keep the spec names, which include the room name. Treat the placeholder as image-substitute content rather than the control label, and add no other visible button text that conflicts with the names.",
+    "wcag": [
+     "2.5.3",
+     "1.1.1"
+    ]
+   },
+   {
+    "risk": "The current photo is shown by color alone.",
+    "mitigation": "aria-current=\"true\" on one thumbnail only. It gets a 4px solid border at 3:1 or better; others get a 1px border with compensating padding so nothing shifts. The width difference survives forced colors.",
+    "wcag": [
+     "1.4.1",
+     "1.4.11",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Focus indicator is invisible, clipped or confused with the current-thumbnail border.",
+    "mitigation": ":focus-visible uses a 3px solid outline with 2px offset at 3:1 or better on both page and dialog backgrounds. No overflow:hidden on the thumbnail list or buttons, and no sticky or overlapping elements.",
+    "wcag": [
+     "2.4.7",
+     "2.4.11",
+     "1.4.11"
+    ]
+   },
+   {
+    "risk": "Background stays reachable while the dialog is open, or inert blocks focus return.",
+    "mitigation": "Use the kit Dialog's trap and inert if provided. Otherwise, in a useLayoutEffect, set inert on the siblings of the dialog and of each of its ancestors up to body (never on an ancestor itself), and remove it in the cleanup. Restore focus to the large button in a later effect.",
+    "wcag": [
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Focus does not return where expected, or lands on body, where the browser does not focus clicked buttons.",
+    "mitigation": "Focus the trigger before opening and focus it explicitly through a ref after closing. Focus Close fullscreen explicitly on open if the kit does not.",
+    "wcag": [
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "Horizontal scrolling or clipping at 320px, especially in the fullscreen dialog.",
+    "mitigation": "SVGs use width:100% and height:auto. Thumbnails use a grid of repeat(auto-fit, minmax(5rem, 1fr)). Text wraps. The dialog is fixed, inset 0, box-sizing border-box, max-width and max-height none, overflow-y auto, with no 100vw. Dialog buttons flex-wrap.",
+    "wcag": [
+     "1.4.10"
+    ]
+   },
+   {
+    "risk": "Small targets or low-contrast text and control borders.",
+    "mitigation": "All buttons are at least 44 by 44 CSS px. Text is at least 4.5:1 and control borders at least 3:1, including the placeholders and the dialog.",
+    "wcag": [
+     "2.5.8",
+     "1.4.3",
+     "1.4.11"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\nconst ROOMS = [\n  /show lagoon view king/i,\n  /show garden patio double/i,\n  /show tidepool accessible queen/i,\n  /show lighthouse loft suite/i,\n  /show boardwalk family bunk room/i,\n];\n\nlet unmountPrevious: (() => void) | undefined;\n\nfunction setup() {\n  unmountPrevious?.();\n  const user = userEvent.setup();\n  unmountPrevious = render(<App />).unmount;\n  return user;\n}\n\ntype User = ReturnType<typeof userEvent.setup>;\n\nasync function tabTo(user: User, target: HTMLElement) {\n  for (let i = 0; i < 25 && document.activeElement !== target; i++) {\n    await user.tab();\n  }\n  expect(document.activeElement).toBe(target);\n}\n\nconst button = (name: RegExp) => screen.getByRole('button', { name });\nconst gallery = () => screen.getByRole('region', { name: /room photo gallery/i });\nconst text = (el: HTMLElement) => el.textContent ?? '';\n\nfunction expectOnlyCurrent(index: number) {\n  ROOMS.forEach((name, i) => {\n    expect(button(name).getAttribute('aria-current') === 'true').toBe(i === index);\n  });\n}\n\ndescribe('room gallery acceptance', () => {\n  it('AC1: initial load shows the first room, its counter, a Pause button and one current thumbnail', () => {\n    setup();\n    expect(screen.getByRole('heading', { level: 1, name: /our rooms/i })).toBeTruthy();\n    expect(text(gallery())).toMatch(/lagoon view king/i);\n    expect(text(gallery())).toMatch(/photo\\s*1\\s*of\\s*5/i);\n    expect(button(/pause slideshow/i)).toBeTruthy();\n    expect(button(/view lagoon view king fullscreen/i)).toBeTruthy();\n    expectOnlyCurrent(0);\n  });\n\n  it('AC2: Enter, Space and a single mouse click toggle the rotation button', async () => {\n    const user = setup();\n    const rotation = button(/pause slideshow/i);\n    await tabTo(user, rotation);\n    expect(button(/pause slideshow/i)).toBe(rotation);\n\n    await user.keyboard('{Enter}');\n    expect(button(/play slideshow/i)).toBe(rotation);\n    expect(document.activeElement).toBe(rotation);\n\n    await user.keyboard(' ');\n    expect(button(/pause slideshow/i)).toBe(rotation);\n\n    await user.click(rotation);\n    expect(button(/play slideshow/i)).toBe(rotation);\n    expect(text(gallery())).toMatch(/photo\\s*1\\s*of\\s*5/i);\n  });\n\n  it('AC3: keyboard focus moving into the gallery turns rotation off and it stays off after leaving', async () => {\n    const user = setup();\n    await tabTo(user, button(/pause slideshow/i));\n\n    await user.tab();\n    expect(document.activeElement).toBe(button(/view lagoon view king fullscreen/i));\n    expect(button(/play slideshow/i)).toBeTruthy();\n\n    // past the large photo button and all five thumbnails\n    for (let i = 0; i < 6; i++) await user.tab();\n    expect(gallery().contains(document.activeElement)).toBe(false);\n    expect(button(/play slideshow/i)).toBeTruthy();\n  });\n\n  it('AC4: with reduced motion preferred, the slideshow starts off', () => {\n    const original = window.matchMedia;\n    window.matchMedia = ((query: string) => ({\n      matches: /prefers-reduced-motion/.test(query) && !/no-preference/.test(query),\n      media: query,\n      onchange: null,\n      addEventListener: () => {},\n      removeEventListener: () => {},\n      addListener: () => {},\n      removeListener: () => {},\n      dispatchEvent: () => false,\n    })) as unknown as typeof window.matchMedia;\n    try {\n      setup();\n      expect(button(/play slideshow/i)).toBeTruthy();\n      expect(text(gallery())).toMatch(/photo\\s*1\\s*of\\s*5/i);\n    } finally {\n      window.matchMedia = original;\n    }\n  });\n\n  it('AC5: pressing Enter on a thumbnail shows that room, keeps focus and leaves rotation off', async () => {\n    const user = setup();\n    const thumb = button(/show lighthouse loft suite/i);\n    await tabTo(user, thumb);\n    await user.keyboard('{Enter}');\n\n    expect(button(/view lighthouse loft suite fullscreen/i)).toBeTruthy();\n    expect(text(gallery())).toMatch(/photo\\s*4\\s*of\\s*5/i);\n    expectOnlyCurrent(3);\n    expect(document.activeElement).toBe(thumb);\n    expect(button(/play slideshow/i)).toBeTruthy();\n  });\n\n  it('AC6: the fullscreen dialog navigates with wrapping, traps focus and restores it on Escape', async () => {\n    const user = setup();\n    await tabTo(user, button(/view lagoon view king fullscreen/i));\n    await user.keyboard('{Enter}');\n\n    const dialog = await screen.findByRole('dialog', { name: /fullscreen photo viewer/i });\n    const inDialog = within(dialog);\n    const close = inDialog.getByRole('button', { name: /close fullscreen/i });\n    const previous = inDialog.getByRole('button', { name: /previous photo/i });\n    const next = inDialog.getByRole('button', { name: /next photo/i });\n    expect(document.activeElement).toBe(close);\n    expect(inDialog.getAllByRole('img', { name: /\\S/ }).length).toBeGreaterThan(0);\n    expect(text(dialog)).toMatch(/photo\\s*1\\s*of\\s*5/i);\n\n    await user.keyboard('{ArrowLeft}');\n    expect(text(dialog)).toMatch(/photo\\s*5\\s*of\\s*5/i);\n    await user.keyboard('{ArrowRight}');\n    expect(text(dialog)).toMatch(/photo\\s*1\\s*of\\s*5/i);\n    await user.click(previous);\n    expect(text(dialog)).toMatch(/photo\\s*5\\s*of\\s*5/i);\n    await user.click(next);\n    await user.click(next);\n    expect(text(dialog)).toMatch(/photo\\s*2\\s*of\\s*5/i);\n\n    // focus is on Next: Tab wraps to Close, Shift+Tab wraps back to Next\n    await user.tab();\n    expect(document.activeElement).toBe(close);\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(next);\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(previous);\n\n    await user.keyboard('{Escape}');\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(button(/view garden patio double fullscreen/i));\n    expectOnlyCurrent(1);\n    expect(button(/play slideshow/i)).toBeTruthy();\n  });\n\n  it('AC7: the room without an illustration shows fallback text in the gallery and the dialog', async () => {\n    const user = setup();\n    const thumb = button(/show boardwalk family bunk room/i);\n    expect(text(thumb)).toMatch(/no image/i);\n    await user.click(thumb);\n\n    const unavailable = /illustration not available for boardwalk family bunk room/i;\n    expect(text(gallery())).toMatch(unavailable);\n    expect(text(gallery())).toMatch(/photo\\s*5\\s*of\\s*5/i);\n\n    await user.click(button(/view boardwalk family bunk room fullscreen/i));\n    const dialog = await screen.findByRole('dialog', { name: /fullscreen photo viewer/i });\n    expect(text(dialog)).toMatch(unavailable);\n    expect(text(dialog)).toMatch(/photo\\s*5\\s*of\\s*5/i);\n\n    await user.click(within(dialog).getByRole('button', { name: /close fullscreen/i }));\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(button(/view boardwalk family bunk room fullscreen/i));\n  });\n\n  it('AC8: tab order is rotation button, large photo, then thumbnails 1 to 5', async () => {\n    const user = setup();\n    await tabTo(user, button(/pause slideshow/i));\n\n    for (const name of [/view lagoon view king fullscreen/i, ...ROOMS]) {\n      await user.tab();\n      expect(document.activeElement).toBe(button(name));\n    }\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": ".gallery {\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n  gap: 1rem;\n  overflow-wrap: anywhere;\n}\n\n.gallery .gallery__large {\n  display: block;\n  width: 100%;\n  padding: 0;\n  border: 2px solid var(--hl-line);\n  background: var(--hl-surface);\n}\n\n.art {\n  display: block;\n  width: 100%;\n  height: auto;\n}\n\n.art--missing {\n  display: grid;\n  place-items: center;\n  aspect-ratio: 16 / 10;\n  padding: 0.25rem;\n  text-align: center;\n  color: var(--hl-ink-muted);\n  background: var(--hl-surface);\n}\n\n/* The dashed outline marks a thumbnail that has no illustration. */\n.art--thumbnail.art--missing {\n  box-sizing: border-box;\n  padding: 0.125rem;\n  border: 2px dashed var(--hl-line);\n  font-size: 0.75rem;\n  line-height: 1.2;\n}\n\n.room-name {\n  font-size: 1.25rem;\n  font-weight: 700;\n}\n\n.gallery__info p,\n.viewer__info p {\n  margin: 0.25rem 0;\n}\n\n.gallery__thumbs {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));\n  gap: 0.75rem;\n  width: 100%;\n  margin: 0;\n  padding: 0;\n  list-style: none;\n}\n\n.gallery .gallery__thumb {\n  display: block;\n  width: 100%;\n  height: 100%;\n  padding: 3px;\n  border: 1px solid var(--hl-line);\n  background: var(--hl-surface);\n}\n\n/* The current photo is marked by border width, not by color alone. */\n.gallery .gallery__thumb[aria-current='true'] {\n  padding: 0;\n  border: 4px solid var(--hl-harbor);\n}\n\n/* In-page fullscreen viewer. */\n.hl-backdrop {\n  display: block;\n  padding: 0;\n}\n\n.hl-backdrop .hl-dialog {\n  width: 100%;\n  height: 100%;\n  max-width: none;\n  max-height: none;\n  overflow-y: auto;\n  border-radius: 0;\n  padding: 1rem;\n  overflow-wrap: anywhere;\n}\n\n.viewer {\n  max-width: 56rem;\n  margin: 1rem auto 0;\n}\n\n.viewer .art {\n  max-height: 60vh;\n}\n\n.viewer__controls {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.75rem;\n  margin-top: 1rem;\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  .art {\n    animation: art-fade 300ms ease-in;\n  }\n\n  @keyframes art-fade {\n    from {\n      opacity: 0;\n    }\n    to {\n      opacity: 1;\n    }\n  }\n}\n",
+  "src/App.test.tsx": "import { act, fireEvent, render, screen, within } from '@testing-library/react';\nimport { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';\nimport { App } from './App';\n\nconst button = (name: string) => screen.getByRole('button', { name });\nconst info = () => screen.getByTestId('slide-info');\nconst wait = (ms: number) => act(() => void vi.advanceTimersByTime(ms));\n\ndescribe('Room photo gallery', () => {\n  beforeEach(() => {\n    vi.useFakeTimers();\n  });\n  afterEach(() => {\n    vi.useRealTimers();\n    vi.unstubAllGlobals();\n  });\n\n  it('rotates every 5 seconds, wraps, and can be paused', () => {\n    render(<App />);\n    wait(4999);\n    expect(info()).toHaveTextContent('Photo 1 of 5');\n    wait(1);\n    expect(info()).toHaveTextContent('Photo 2 of 5');\n    for (let i = 0; i < 4; i += 1) wait(5000);\n    expect(info()).toHaveTextContent('Photo 1 of 5');\n\n    fireEvent.click(button('Pause slideshow'));\n    wait(15000);\n    expect(info()).toHaveTextContent('Photo 1 of 5');\n    expect(info()).toHaveAttribute('aria-live', 'polite');\n    expect(button('Play slideshow')).toBeInTheDocument();\n  });\n\n  it('suspends on hover and stops for good on focus', () => {\n    render(<App />);\n    const large = button('View Lagoon View King fullscreen');\n    fireEvent.mouseEnter(large);\n    wait(15000);\n    expect(info()).toHaveTextContent('Photo 1 of 5');\n    expect(button('Pause slideshow')).toBeInTheDocument();\n    fireEvent.mouseLeave(large);\n    wait(5000);\n    expect(info()).toHaveTextContent('Photo 2 of 5');\n\n    act(() => button('Show Lighthouse Loft Suite').focus());\n    wait(15000);\n    expect(info()).toHaveTextContent('Photo 2 of 5');\n    expect(button('Play slideshow')).toBeInTheDocument();\n  });\n\n  it('starts paused when reduced motion is preferred', () => {\n    vi.stubGlobal('matchMedia', () => ({ matches: true }));\n    render(<App />);\n    wait(15000);\n    expect(info()).toHaveTextContent('Photo 1 of 5');\n    expect(button('Play slideshow')).toBeInTheDocument();\n  });\n\n  it('shows the unavailable state for a room without an illustration', () => {\n    render(<App />);\n    fireEvent.click(button('Show Boardwalk Family Bunk Room'));\n    expect(button('Show Boardwalk Family Bunk Room')).toHaveAttribute('aria-current', 'true');\n    expect(button('View Boardwalk Family Bunk Room fullscreen')).toHaveAccessibleDescription(\n      'Illustration not available for Boardwalk Family Bunk Room',\n    );\n    expect(button('Show Boardwalk Family Bunk Room')).toHaveAccessibleDescription('No image');\n    expect(info()).toHaveTextContent('Photo 5 of 5');\n  });\n\n  it('navigates the fullscreen viewer and returns focus on Escape', () => {\n    render(<App />);\n    const trigger = button('View Lagoon View King fullscreen');\n    fireEvent.click(trigger);\n    const dialog = screen.getByRole('dialog', { name: 'Fullscreen photo viewer' });\n    expect(button('Close fullscreen')).toHaveFocus();\n\n    fireEvent.keyDown(document.activeElement as Element, { key: 'ArrowLeft' });\n    expect(within(dialog).getByText('Photo 5 of 5')).toBeInTheDocument();\n    fireEvent.click(within(dialog).getByRole('button', { name: 'Next photo' }));\n    fireEvent.click(within(dialog).getByRole('button', { name: 'Next photo' }));\n    wait(15000);\n    expect(within(dialog).getByText('Photo 2 of 5')).toBeInTheDocument();\n\n    fireEvent.keyDown(document.activeElement as Element, { key: 'Escape' });\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(button('View Garden Patio Double fullscreen')).toHaveFocus();\n    expect(button('Play slideshow')).toBeInTheDocument();\n  });\n});\n",
+  "src/App.tsx": "import { AppShell } from './kit';\nimport { RoomGallery } from './gallery/RoomGallery';\nimport './app.css';\n\nexport function App() {\n  return (\n    <AppShell title=\"Harborlight Resort\">\n      <h1>Our rooms</h1>\n      <RoomGallery />\n    </AppShell>\n  );\n}\n",
+  "src/data.ts": "/** Synthetic fixtures for the fictional Harborlight Resort. */\nexport type ArtId = 'lagoon' | 'garden' | 'tidepool' | 'lighthouse';\n\nexport interface Room {\n  id: string;\n  name: string;\n  caption: string;\n  illustration: { alt: string; art: ArtId } | null;\n}\n\nexport const ROOMS: readonly Room[] = [\n  {\n    id: 'lagoon',\n    name: 'Lagoon View King',\n    caption: 'One king bed and a private balcony over the lagoon. Sleeps 2.',\n    illustration: {\n      art: 'lagoon',\n      alt: 'Illustration of a room with a king bed and a balcony door opening onto a blue lagoon',\n    },\n  },\n  {\n    id: 'garden',\n    name: 'Garden Patio Double',\n    caption: 'Two double beds with a ground-floor patio in the herb garden. Sleeps 4.',\n    illustration: {\n      art: 'garden',\n      alt: 'Illustration of a room with two double beds and a patio door facing potted herbs and shrubs',\n    },\n  },\n  {\n    id: 'tidepool',\n    name: 'Tidepool Accessible Queen',\n    caption: 'One queen bed, step-free entry and a roll-in shower. Sleeps 2.',\n    illustration: {\n      art: 'tidepool',\n      alt: 'Illustration of a room with a queen bed, wide clear floor space and an open roll-in shower with a grab bar',\n    },\n  },\n  {\n    id: 'lighthouse',\n    name: 'Lighthouse Loft Suite',\n    caption: 'King bed in an upstairs loft above a lounge with a sofa bed. Stairs required. Sleeps 4.',\n    illustration: {\n      art: 'lighthouse',\n      alt: 'Illustration of a two-level suite with stairs up to a loft bed and a sofa below a round window',\n    },\n  },\n  {\n    id: 'boardwalk',\n    name: 'Boardwalk Family Bunk Room',\n    caption: 'One queen bed and a set of bunk beds near the boardwalk. Sleeps 4.',\n    illustration: null,\n  },\n];\n",
+  "src/gallery/FullscreenViewer.tsx": "import { useEffect, useLayoutEffect, useRef } from 'react';\nimport { Button, Dialog } from '../kit';\nimport type { Room } from '../data';\nimport { RoomIllustration } from './rooms';\n\ninterface FullscreenViewerProps {\n  open: boolean;\n  room: Room;\n  position: string;\n  onClose: () => void;\n  onPrevious: () => void;\n  onNext: () => void;\n}\n\nexport function FullscreenViewer({ open, room, position, onClose, onPrevious, onNext }: FullscreenViewerProps) {\n  const contentRef = useRef<HTMLDivElement>(null);\n\n  // The kit Dialog traps Tab but does not make the background inert.\n  useLayoutEffect(() => {\n    if (!open) return;\n    const background = Array.from(document.body.children).filter(\n      (el) => !el.contains(contentRef.current) && !el.hasAttribute('inert'),\n    );\n    background.forEach((el) => el.setAttribute('inert', ''));\n    return () => background.forEach((el) => el.removeAttribute('inert'));\n  }, [open]);\n\n  useEffect(() => {\n    if (!open) return;\n    function onKeyDown(event: KeyboardEvent) {\n      if (event.altKey || event.ctrlKey || event.metaKey) return;\n      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;\n      event.preventDefault();\n      if (event.key === 'ArrowLeft') onPrevious();\n      else onNext();\n    }\n    document.addEventListener('keydown', onKeyDown);\n    return () => document.removeEventListener('keydown', onKeyDown);\n  }, [open, onPrevious, onNext]);\n\n  return (\n    <Dialog open={open} onClose={onClose} title=\"Fullscreen photo viewer\" closeLabel=\"Close fullscreen\">\n      <div ref={contentRef} className=\"viewer\">\n        <RoomIllustration key={room.id} room={room} variant=\"large\" />\n        <div className=\"viewer__info\" aria-live=\"polite\" aria-atomic=\"true\">\n          <p className=\"room-name\">{room.name}</p>\n          <p>{room.caption}</p>\n          <p>{position}</p>\n        </div>\n        <div className=\"viewer__controls\">\n          <Button variant=\"secondary\" onClick={onPrevious}>\n            Previous photo\n          </Button>\n          <Button variant=\"secondary\" onClick={onNext}>\n            Next photo\n          </Button>\n        </div>\n      </div>\n    </Dialog>\n  );\n}\n",
+  "src/gallery/RoomGallery.tsx": "import { useCallback, useEffect, useId, useRef, useState, type MouseEvent } from 'react';\nimport { Button } from '../kit';\nimport { ROOMS } from '../data';\nimport { FullscreenViewer } from './FullscreenViewer';\nimport { RoomIllustration } from './rooms';\n\nconst INTERVAL_MS = 5000;\nconst REDUCED_MOTION = '(prefers-reduced-motion: reduce)';\n\nfunction prefersReducedMotion(): boolean {\n  return window.matchMedia?.(REDUCED_MOTION).matches ?? false;\n}\n\nexport function RoomGallery() {\n  const [index, setIndex] = useState(0);\n  const [rotating, setRotating] = useState(() => !prefersReducedMotion());\n  const [hovered, setHovered] = useState(false);\n  const [viewerOpen, setViewerOpen] = useState(false);\n  const largeRef = useRef<HTMLButtonElement>(null);\n  const wasOpen = useRef(false);\n  const artId = useId();\n\n  const room = ROOMS[index];\n  const position = `Photo ${index + 1} of ${ROOMS.length}`;\n\n  useEffect(() => {\n    if (!rotating || hovered || viewerOpen) return;\n    const timer = setTimeout(() => setIndex((i) => (i + 1) % ROOMS.length), INTERVAL_MS);\n    return () => clearTimeout(timer);\n  }, [rotating, hovered, viewerOpen, index]);\n\n  useEffect(() => {\n    const query = window.matchMedia?.(REDUCED_MOTION);\n    if (!query) return;\n    const onChange = (event: MediaQueryListEvent) => {\n      if (event.matches) setRotating(false);\n    };\n    query.addEventListener?.('change', onChange);\n    return () => query.removeEventListener?.('change', onChange);\n  }, []);\n\n  // Runs after the dialog's cleanups, so the background is no longer inert.\n  useEffect(() => {\n    if (wasOpen.current && !viewerOpen) largeRef.current?.focus();\n    wasOpen.current = viewerOpen;\n  }, [viewerOpen]);\n\n  const showPrevious = useCallback(() => setIndex((i) => (i + ROOMS.length - 1) % ROOMS.length), []);\n  const showNext = useCallback(() => setIndex((i) => (i + 1) % ROOMS.length), []);\n  const stop = () => setRotating(false);\n\n  function openViewer(event: MouseEvent<HTMLButtonElement>) {\n    event.currentTarget.focus();\n    setRotating(false);\n    setHovered(false);\n    setViewerOpen(true);\n  }\n\n  return (\n    <section className=\"gallery\" aria-label=\"Room photo gallery\" aria-roledescription=\"carousel\">\n      <Button variant=\"secondary\" onClick={() => setRotating((on) => !on)}>\n        {rotating ? 'Pause slideshow' : 'Play slideshow'}\n      </Button>\n\n      <Button\n        ref={largeRef}\n        variant=\"ghost\"\n        className=\"gallery__large\"\n        aria-label={`View ${room.name} fullscreen`}\n        aria-describedby={artId}\n        onClick={openViewer}\n        onFocus={stop}\n        onMouseEnter={() => setHovered(true)}\n        onMouseLeave={() => setHovered(false)}\n      >\n        <RoomIllustration key={room.id} id={artId} room={room} variant=\"large\" />\n      </Button>\n\n      <div className=\"gallery__info\" data-testid=\"slide-info\" aria-live={rotating ? 'off' : 'polite'} aria-atomic=\"true\">\n        <p className=\"room-name\">{room.name}</p>\n        <p>{room.caption}</p>\n        <p>{position}</p>\n      </div>\n\n      <ul className=\"gallery__thumbs\">\n        {ROOMS.map((item, i) => (\n          <li key={item.id}>\n            <Button\n              variant=\"ghost\"\n              className=\"gallery__thumb\"\n              aria-label={`Show ${item.name}`}\n              aria-current={i === index ? 'true' : undefined}\n              aria-describedby={item.illustration ? undefined : `${artId}-${item.id}`}\n              onFocus={stop}\n              onClick={() => {\n                stop();\n                setIndex(i);\n              }}\n            >\n              <RoomIllustration id={`${artId}-${item.id}`} room={item} variant=\"thumbnail\" />\n            </Button>\n          </li>\n        ))}\n      </ul>\n\n      <FullscreenViewer\n        open={viewerOpen}\n        room={room}\n        position={position}\n        onClose={() => setViewerOpen(false)}\n        onPrevious={showPrevious}\n        onNext={showNext}\n      />\n    </section>\n  );\n}\n",
+  "src/gallery/rooms.tsx": "import type { ReactNode } from 'react';\nimport { VisuallyHidden } from '../kit';\nimport type { ArtId, Room } from '../data';\n\nconst ART: Record<ArtId, ReactNode> = {\n  lagoon: (\n    <>\n      <rect width=\"320\" height=\"200\" fill=\"#f3e9d8\" />\n      <rect y=\"150\" width=\"320\" height=\"50\" fill=\"#b98a5e\" />\n      <rect x=\"180\" y=\"30\" width=\"110\" height=\"120\" fill=\"#bfe3f5\" stroke=\"#14213d\" strokeWidth=\"4\" />\n      <rect x=\"182\" y=\"95\" width=\"106\" height=\"53\" fill=\"#1c7fb0\" />\n      <path d=\"M180 120h110M200 120v30M235 30v120M270 120v30\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"20\" y=\"85\" width=\"140\" height=\"35\" fill=\"#0b5d7a\" />\n      <rect x=\"20\" y=\"115\" width=\"140\" height=\"40\" fill=\"#ffffff\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"32\" y=\"100\" width=\"50\" height=\"18\" rx=\"6\" fill=\"#ffffff\" />\n      <rect x=\"96\" y=\"100\" width=\"50\" height=\"18\" rx=\"6\" fill=\"#ffffff\" />\n    </>\n  ),\n  garden: (\n    <>\n      <rect width=\"320\" height=\"200\" fill=\"#eef3e6\" />\n      <rect y=\"150\" width=\"320\" height=\"50\" fill=\"#c9a57b\" />\n      <rect x=\"215\" y=\"30\" width=\"90\" height=\"120\" fill=\"#cfe8c4\" stroke=\"#14213d\" strokeWidth=\"4\" />\n      <path d=\"M260 30v120\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <circle cx=\"237\" cy=\"112\" r=\"17\" fill=\"#1f7a3d\" />\n      <circle cx=\"283\" cy=\"105\" r=\"21\" fill=\"#2f8f4e\" />\n      <path d=\"M227 128h20l-4 20h-12zM272 126h22l-4 22h-14z\" fill=\"#b45309\" />\n      <rect x=\"12\" y=\"100\" width=\"90\" height=\"55\" fill=\"#ffffff\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"112\" y=\"100\" width=\"90\" height=\"55\" fill=\"#ffffff\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"12\" y=\"128\" width=\"90\" height=\"27\" fill=\"#1f7a3d\" />\n      <rect x=\"112\" y=\"128\" width=\"90\" height=\"27\" fill=\"#1f7a3d\" />\n      <rect x=\"28\" y=\"105\" width=\"58\" height=\"16\" rx=\"6\" fill=\"#dfe7d8\" />\n      <rect x=\"128\" y=\"105\" width=\"58\" height=\"16\" rx=\"6\" fill=\"#dfe7d8\" />\n    </>\n  ),\n  tidepool: (\n    <>\n      <rect width=\"320\" height=\"200\" fill=\"#e8f4f3\" />\n      <rect y=\"150\" width=\"320\" height=\"50\" fill=\"#d9c8a9\" />\n      <rect x=\"15\" y=\"100\" width=\"110\" height=\"55\" fill=\"#ffffff\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"15\" y=\"125\" width=\"110\" height=\"30\" fill=\"#0f766e\" />\n      <rect x=\"30\" y=\"106\" width=\"80\" height=\"14\" rx=\"6\" fill=\"#d5e6e4\" />\n      <rect x=\"215\" y=\"25\" width=\"95\" height=\"130\" fill=\"#c5e1ee\" stroke=\"#14213d\" strokeWidth=\"4\" />\n      <path d=\"M232 45h35M267 45v12\" stroke=\"#14213d\" strokeWidth=\"4\" />\n      <path d=\"M252 62l-6 22M267 62v22M282 62l6 22\" stroke=\"#0b5d7a\" strokeWidth=\"3\" />\n      <path d=\"M228 108h68\" stroke=\"#4a5568\" strokeWidth=\"8\" strokeLinecap=\"round\" />\n    </>\n  ),\n  lighthouse: (\n    <>\n      <rect width=\"320\" height=\"200\" fill=\"#f6ead9\" />\n      <rect y=\"170\" width=\"320\" height=\"30\" fill=\"#a9744f\" />\n      <rect x=\"10\" y=\"88\" width=\"190\" height=\"10\" fill=\"#6b4a33\" />\n      <rect x=\"30\" y=\"52\" width=\"120\" height=\"36\" fill=\"#ffffff\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"80\" y=\"62\" width=\"70\" height=\"26\" fill=\"#b45309\" />\n      <path d=\"M200 98h24v18h24v18h24v18h24v18\" fill=\"none\" stroke=\"#14213d\" strokeWidth=\"6\" />\n      <circle cx=\"255\" cy=\"52\" r=\"30\" fill=\"#bfe3f5\" stroke=\"#14213d\" strokeWidth=\"5\" />\n      <path d=\"M225 52h60M255 22v60\" stroke=\"#14213d\" strokeWidth=\"3\" />\n      <rect x=\"35\" y=\"125\" width=\"120\" height=\"35\" rx=\"8\" fill=\"#0b5d7a\" />\n      <rect x=\"28\" y=\"145\" width=\"134\" height=\"27\" rx=\"8\" fill=\"#084a62\" />\n    </>\n  ),\n};\n\ninterface RoomIllustrationProps {\n  room: Room;\n  variant: 'large' | 'thumbnail';\n  /** Id for the image (or unavailable text), used to describe the surrounding button. */\n  id?: string;\n}\n\nexport function RoomIllustration({ room, variant, id }: RoomIllustrationProps) {\n  const thumbnail = variant === 'thumbnail';\n  if (!room.illustration) {\n    if (thumbnail) {\n      // Visible text must appear in the button's name (\"Show <room>\"), so the\n      // fallback wording reaches assistive technology as the button's description.\n      return (\n        <span className=\"art art--thumbnail art--missing\">\n          {room.name}\n          <VisuallyHidden>\n            <span id={id}>No image</span>\n          </VisuallyHidden>\n        </span>\n      );\n    }\n    return (\n      <span id={id} className=\"art art--large art--missing\">\n        Illustration not available for {room.name}\n      </span>\n    );\n  }\n  return (\n    <svg\n      id={id}\n      className={`art art--${variant}`}\n      viewBox=\"0 0 320 200\"\n      focusable=\"false\"\n      {...(thumbnail ? { 'aria-hidden': true } : { role: 'img', 'aria-label': room.illustration.alt })}\n    >\n      {ART[room.illustration.art]}\n    </svg>\n  );\n}\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './kit/tokens.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 213,
+  "verified": true,
+  "head": "84aaf1ac848941864e6a86393f050049ebe551e53199a54180b0e2ba2252d80d",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

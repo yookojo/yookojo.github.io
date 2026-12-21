@@ -1,0 +1,521 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 594,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1516,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 4,
+   "passed": 4,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "Schedule.test.tsx",
+     "name": "Schedule shows the first venue with four performances",
+     "status": "passed",
+     "duration_ms": 64
+    },
+    {
+     "file": "Schedule.test.tsx",
+     "name": "Schedule moves between tabs with the keyboard",
+     "status": "passed",
+     "duration_ms": 28
+    },
+    {
+     "file": "Schedule.test.tsx",
+     "name": "Schedule clears filters from the empty state and focuses Captions",
+     "status": "passed",
+     "duration_ms": 157
+    },
+    {
+     "file": "Schedule.test.tsx",
+     "name": "Schedule opens details and returns focus to the opener on Escape",
+     "status": "passed",
+     "duration_ms": 119
+    }
+   ],
+   "feature_tests": 4
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 4264,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC1: shows the initial heading, selected venue, filters, count and ordered performances",
+     "status": "passed",
+     "duration_ms": 148
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC2: arrow, Home and End keys move focus and selection between venue tabs",
+     "status": "passed",
+     "duration_ms": 606
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC3: Space toggles filters, updates the same status node and keeps focus",
+     "status": "passed",
+     "duration_ms": 102
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC4: the empty state offers Clear filters, which resets and focuses Captions",
+     "status": "passed",
+     "duration_ms": 309
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC5: checked filters stay applied when the venue changes",
+     "status": "passed",
+     "duration_ms": 198
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC6: the details dialog shows the full show information regardless of filters",
+     "status": "passed",
+     "duration_ms": 95
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC7: Enter and Space open the dialog, and Close returns focus to the opener with state kept",
+     "status": "passed",
+     "duration_ms": 215
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC8: Tab reaches filters, the selected tab, then each Details button in order",
+     "status": "passed",
+     "duration_ms": 417
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 235,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 226010,
+   "js_bytes": 224060
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 6964,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 11:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 13:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 15:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 16:30"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 6444,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 317,
+        "y": 127,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 431,
+        "y": 127,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 584,
+        "y": 127,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 761,
+        "y": 127,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": "tab",
+       "name": "Tidewater Theater",
+       "focus_visible": true,
+       "rect": {
+        "x": 304,
+        "y": 196,
+        "w": 169,
+        "h": 45
+       }
+      },
+      {
+       "step": 6,
+       "id": "k7",
+       "tag": "button",
+       "role": null,
+       "name": "Details for The Lamp Keeper's Tale, 11:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 892,
+        "y": 373,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 7,
+       "id": "k8",
+       "tag": "button",
+       "role": null,
+       "name": "Details for Voices of the Salt Marsh, 13:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 892,
+        "y": 482,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 8,
+       "id": "k9",
+       "tag": "button",
+       "role": null,
+       "name": "Details for The Lamp Keeper's Tale, 15:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 892,
+        "y": 591,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 9,
+       "id": "k10",
+       "tag": "button",
+       "role": null,
+       "name": "Details for Voices of the Salt Marsh, 16:30",
+       "focus_visible": true,
+       "rect": {
+        "x": 892,
+        "y": 700,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 10,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [
+      {
+       "trigger": "Details for The Lamp Keeper's Tale, 11:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for Voices of the Salt Marsh, 13:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for The Lamp Keeper's Tale, 15:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for Voices of the Salt Marsh, 16:30",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      }
+     ],
+     "stats": {
+      "route": "/",
+      "tabbable": 9,
+      "composite_members": 2,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 9,
+      "expected": 9,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 5046,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Today's shows and talks"
+      },
+      {
+       "level": 2,
+       "name": "Tidewater Theater"
+      },
+      {
+       "level": 3,
+       "name": "The Lamp Keeper's Tale"
+      },
+      {
+       "level": 3,
+       "name": "Voices of the Salt Marsh"
+      },
+      {
+       "level": 3,
+       "name": "The Lamp Keeper's Tale"
+      },
+      {
+       "level": 3,
+       "name": "Voices of the Salt Marsh"
+      }
+     ],
+     "nodes": 45
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 11:00",
+     "file": "tree-root-dialog3.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 13:00",
+     "file": "tree-root-dialog4.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 15:00",
+     "file": "tree-root-dialog5.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 16:30",
+     "file": "tree-root-dialog6.txt",
+     "nodes": 13
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": false,
+  "duration_ms": 4657,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "I found no semantic accessibility problems in the supplied trees (the initial page and four dialog states). Each Details button has a distinct name with the show title and time. The filters are grouped under a clear legend, the performances are in a list, the dialogs are named after their shows, and access features are given as text. The trees don't include the filtered or empty states, the \"Clear filters\" button, or the other two venue tabs, so I couldn't judge those. This review also doesn't verify keyboard behaviour, focus, layout or axe results."
+  }
+ }
+]

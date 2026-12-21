@@ -1,0 +1,1011 @@
+{
+ "schema": 1,
+ "run_id": "show-schedule.ungated.12212003",
+ "created_at": "2026-12-21T20:04:59.144+00:00",
+ "intent": {
+  "id": "show-schedule",
+  "title": "Show schedule with access filters",
+  "text": "A schedule of today's shows and talks at Harborlight Resort. Guests can switch between venues with tabs, filter to performances that have captions, sign-language interpretation, audio description or a relaxed (sensory-friendly) format, and open a details dialog for each show with its times, length and access features. Access features are labeled in text, not only icons.",
+  "order": 6
+ },
+ "config": {
+  "name": "ungated",
+  "label": "Golden path, gates off",
+  "description": "Identical spec, plan, template, kit and coder prompt; accessibility gates are measured but not enforced, so the repair loop only fixes functional failures.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 0,
+ "wall_ms": 94219,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 16
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 59641
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 59641,
+   "end_ms": 94187
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 39812,
+    "cost_usd": 0.070197,
+    "input_tokens": 2,
+    "output_tokens": 6574,
+    "cache_read_tokens": 1567,
+    "cache_creation_tokens": 1074,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "architect",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 52391,
+    "cost_usd": 0.105388,
+    "input_tokens": 2,
+    "output_tokens": 8035,
+    "cache_read_tokens": 1740,
+    "cache_creation_tokens": 6215,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "test_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 31890,
+    "cost_usd": 0.077399,
+    "input_tokens": 2,
+    "output_tokens": 5702,
+    "cache_read_tokens": 1153,
+    "cache_creation_tokens": 5065,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "coder",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 59562,
+   "cost_usd": 0.240827,
+   "input_tokens": 8,
+   "output_tokens": 11143,
+   "cache_read_tokens": 69691,
+   "cache_creation_tokens": 30603,
+   "num_turns": 19,
+   "tool_calls": 18
+  },
+  {
+   "agent": "a11y_judge",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 6405,
+    "cost_usd": 0.028061,
+    "input_tokens": 2,
+    "output_tokens": 792,
+    "cache_read_tokens": 1207,
+    "cache_creation_tokens": 5004,
+    "stop_reason": "tool_use"
+   }
+  }
+ ],
+ "budget": {
+  "calls_used": 1,
+  "calls_max": 14,
+  "repairs_used": 0,
+  "repairs_max": 3,
+  "usd_used": 0.240827,
+  "usd_max": 12.0,
+  "elapsed_s": 94.2,
+  "wall_max_s": 3600.0,
+  "input_tokens": 100302,
+  "output_tokens": 11143
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 765
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1625
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2859
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 234
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 7282
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 6489
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 5066
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 1
+     },
+     "duration_ms": 0
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 765
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1625
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2859
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 234
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 7282
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 6489
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 5066
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 1
+    },
+    "duration_ms": 0
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 765
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1625
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2859
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 234
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 7282
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 6489
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 5066
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 1
+    },
+    "duration_ms": 0
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Harborlight Resort: Today's shows and talks, with venue tabs, access filters and show details",
+  "problem": "Guests who rely on captions, sign language interpretation, audio description or relaxed (sensory-friendly) performances need to find which of today's performances suit them without asking staff or decoding icons. A single screen lists today's performances by venue, filters them by access feature, and shows each show's times, length and access features in text. It must work fully by keyboard and screen reader.\n\nShared UI contract (coder and test writer use these names and strings exactly):\n- Page order: level-1 heading \"Today's shows and talks\"; a fieldset with legend \"Filter by access feature\" holding four native checkboxes \"Captions\", \"Sign language\", \"Audio description\", \"Relaxed performance\" (all unchecked at load); a result status (role=\"status\", always in the DOM); a tablist named \"Venues\" with tabs \"Tidewater Theater\", \"Lantern Pavilion\", \"Driftwood Stage\"; one visible tabpanel labelled by the selected tab.\n- Tabpanel: a level-2 heading with the venue name, then a list with one list item per matching performance, sorted by start time. Each item has a level-3 heading with the show title, the start time (24-hour, e.g. \"11:00\"), the type (\"Show\" or \"Talk\"), the text \"Access: \" followed by the feature names joined by \", \" in the order Captions, Sign language, Audio description, Relaxed performance (or \"Access: No access features listed\"), and a button with visible text \"Details\" and accessible name \"Details for {title}, {time}\".\n- Filtering applies to individual performances. A performance matches only if it has ALL checked features. Checked filters apply to every venue.\n- Status text: \"1 performance shown\" when one matches; \"{n} performances shown\" when two or more match; \"No performances match these filters at {venue}.\" when none match. It counts the selected venue only. In the empty case the tabpanel keeps its level-2 heading, has no list, and has a button \"Clear filters\".\n- Tabs use automatic activation: Left/Right Arrow move to and select the previous/next tab, wrapping at the ends; Home/End select the first/last tab. Only the selected tab is in the Tab order (roving tabindex).\n- Details dialog: modal, role=\"dialog\", accessible name is the show title (level-2 heading). It shows the type, \"Venue: {venue}\", \"Length: {n} minutes\", the show description, a level-3 heading \"Times and access features\", and a list with one item per performance of that show in the format \"{time}: {features joined by ', '}\" or \"{time}: No access features listed\". It lists every performance of the show, whatever filters are checked. Its one button is \"Close\".",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Priya, a keyboard-only user with a repetitive strain injury. She cannot use a mouse and needs logical focus order, visible focus, few keystrokes, and focus that returns to where she was after closing a dialog."
+   },
+   {
+    "id": "P2",
+    "description": "Marcus, a blind guest using a screen reader. He needs correct tab, checkbox and dialog semantics, unique button names, headings to navigate by, and spoken updates when the results change."
+   },
+   {
+    "id": "P3",
+    "description": "Ana, a Deaf guest who uses sign language and reads captions. She needs to find the specific performance time that has interpretation or captions, stated in words."
+   },
+   {
+    "id": "P4",
+    "description": "Theo, a guest with low vision who is also sensory sensitive. He zooms to 400%, needs high contrast with no meaning carried by colour alone, wants a calm screen with no unexpected motion, and looks for relaxed performances."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "guest planning my day",
+    "want": "to see today's performances for one venue at a time and switch venues with tabs",
+    "so_that": "I can choose what to attend without reading one long list"
+   },
+   {
+    "id": "S2",
+    "as": "guest with access needs",
+    "want": "to filter performances by captions, sign language, audio description and relaxed format",
+    "so_that": "I only see times that work for me"
+   },
+   {
+    "id": "S3",
+    "as": "guest interested in a show",
+    "want": "to open its details with all times, length and access features in text",
+    "so_that": "I can decide which performance to go to"
+   },
+   {
+    "id": "S4",
+    "as": "keyboard or screen-reader user",
+    "want": "to operate tabs, filters and the dialog without a mouse and be told what changed",
+    "so_that": "I can use the schedule independently"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "The app has just loaded",
+    "when": "The page is rendered",
+    "then": "The level-1 heading \"Today's shows and talks\" is shown; the tab \"Tidewater Theater\" has aria-selected=\"true\" and the other two tabs have aria-selected=\"false\"; all four checkboxes are unchecked; the status reads \"4 performances shown\"; the list has 4 items in this order: \"11:00\" The Lamp Keeper's Tale, \"13:00\" Voices of the Salt Marsh, \"15:00\" The Lamp Keeper's Tale, \"16:30\" Voices of the Salt Marsh; the 11:00 item contains the text \"Access: Captions, Sign language\".",
+    "wcag": [
+     "1.3.1",
+     "1.1.1",
+     "2.4.6"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC2",
+    "story": "S4",
+    "given": "Focus is on the selected tab \"Tidewater Theater\" in the tablist \"Venues\"",
+    "when": "The user presses Right Arrow, Right Arrow, Right Arrow, then End, then Home, then Left Arrow",
+    "then": "After each key, focus and aria-selected=\"true\" are on, in turn: \"Lantern Pavilion\", \"Driftwood Stage\", \"Tidewater Theater\", \"Driftwood Stage\", \"Tidewater Theater\", \"Driftwood Stage\". Each time, the tabpanel is labelled by that tab, its level-2 heading is that venue name, and only the selected tab has tabindex=\"0\". With \"Driftwood Stage\" selected and no filters, the status reads \"3 performances shown\". Clicking the tab \"Lantern Pavilion\" selects it and shows \"4 performances shown\".",
+    "wcag": [
+     "2.1.1",
+     "4.1.2",
+     "2.4.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC3",
+    "story": "S2",
+    "given": "\"Tidewater Theater\" is selected with no filters checked",
+    "when": "The user focuses the \"Captions\" checkbox and presses Space, then focuses \"Audio description\" and presses Space",
+    "then": "After the first Space the status reads \"4 performances shown\". After the second, both checkboxes are checked, the status reads \"1 performance shown\", and the list has exactly one item: The Lamp Keeper's Tale, \"15:00\", \"Access: Captions, Audio description\". Focus stays on \"Audio description\". The status element is the same DOM node before and after, with role=\"status\".",
+    "wcag": [
+     "2.1.1",
+     "4.1.3",
+     "3.2.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC4",
+    "story": "S2",
+    "given": "\"Driftwood Stage\" is selected with no filters checked",
+    "when": "The user checks \"Sign language\", then activates the \"Clear filters\" button with Enter",
+    "then": "After checking, the status reads \"No performances match these filters at Driftwood Stage.\", the tabpanel has no list items, and a \"Clear filters\" button is shown. After activating it, all four checkboxes are unchecked, the status reads \"3 performances shown\", the \"Clear filters\" button is gone, and focus is on the \"Captions\" checkbox.",
+    "wcag": [
+     "2.1.1",
+     "4.1.3",
+     "2.4.3",
+     "3.3.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC5",
+    "story": "S2",
+    "given": "\"Tidewater Theater\" is selected and \"Relaxed performance\" is checked, showing \"1 performance shown\" (Voices of the Salt Marsh, 16:30)",
+    "when": "The user selects the \"Lantern Pavilion\" tab",
+    "then": "\"Relaxed performance\" is still checked, the status reads \"1 performance shown\", and the only list item is Paper Moon Puppets, \"10:30\", \"Access: Audio description, Relaxed performance\".",
+    "wcag": [
+     "3.2.2",
+     "4.1.3",
+     "3.2.4"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S3",
+    "given": "\"Tidewater Theater\" is selected and \"Sign language\" is checked, showing only the 11:00 performance",
+    "when": "The user activates the button \"Details for The Lamp Keeper's Tale, 11:00\"",
+    "then": "A modal dialog named \"The Lamp Keeper's Tale\" opens with focus on its \"Close\" button. It contains \"Show\", \"Venue: Tidewater Theater\", \"Length: 35 minutes\", \"A storyteller and two musicians recall a stormy night at the old harbor light.\", the heading \"Times and access features\", and two list items: \"11:00: Captions, Sign language\" and \"15:00: Captions, Audio description\".",
+    "wcag": [
+     "1.3.1",
+     "1.1.1",
+     "4.1.2",
+     "2.4.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC7",
+    "story": "S4",
+    "given": "A keyboard user has focus on a \"Details\" button",
+    "when": "They press Enter, press Tab and Shift+Tab, press Escape, then press Space on the same button and activate \"Close\" with Enter",
+    "then": "Enter and Space each open the dialog. While it is open, Tab and Shift+Tab never move focus to page content behind it, and that content is inert or hidden from the accessibility tree. Escape closes the dialog, and so does \"Close\". After each close, focus is back on the Details button that opened it, and the selected tab and checked filters are unchanged.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC8",
+    "story": "S4",
+    "given": "The page at its initial state, in the empty state, and with the dialog open",
+    "when": "axe runs with WCAG 2.2 A and AA rules, and a keyboard walk and accessibility tree check are run",
+    "then": "There are 0 axe violations in all three states. From the start of the page at initial state, Tab reaches in order: \"Captions\", \"Sign language\", \"Audio description\", \"Relaxed performance\", the tab \"Tidewater Theater\", then the four Details buttons in list order. Every focused control has a visible focus indicator that is not hidden behind other content. Every button has a unique accessible name, and each Details button's name starts with its visible text \"Details\". The document has lang=\"en\" and a non-empty title.",
+    "wcag": [
+     "2.4.3",
+     "2.4.7",
+     "2.4.11",
+     "2.5.3",
+     "4.1.2",
+     "1.4.3",
+     "3.1.1",
+     "2.4.2"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC9",
+    "story": "S1",
+    "given": "A viewport 320 CSS pixels wide, with the initial screen and then the details dialog open",
+    "when": "Layout is measured",
+    "then": "The document and dialog have no horizontal scrolling (scrollWidth <= clientWidth); all three tabs, all filters and all list text are visible without clipping (tabs may wrap onto more lines); every tab, Details button, Close button and checkbox-with-label target is at least 24 by 24 CSS pixels; the selected tab differs from unselected tabs by a non-colour cue (underline or border thickness) as well as aria-selected.",
+    "wcag": [
+     "1.4.10",
+     "2.5.8",
+     "1.4.1"
+    ],
+    "testable_by": "e2e"
+   }
+  ],
+  "out_of_scope": [
+   "Booking, reservations, seat availability or waitlists",
+   "Choosing another date, live updates, cancellations, or marking past and upcoming performances from the clock",
+   "Text search, sorting controls, or filtering by show type or time",
+   "Favourites, personal itinerary, reminders or saving filters between visits",
+   "Maps, directions or venue physical access information (step-free routes, wheelchair seating, hearing loops)",
+   "Images, video, audio or animation",
+   "Multiple languages, 12-hour clock option or theme switcher",
+   "Backend, network requests, routing or deep links"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Venues, in tab order: Tidewater Theater, Lantern Pavilion, Driftwood Stage",
+    "Tidewater Theater | The Lamp Keeper's Tale | Show | 35 minutes | 'A storyteller and two musicians recall a stormy night at the old harbor light.' | 11:00 [Captions, Sign language]; 15:00 [Captions, Audio description]",
+    "Tidewater Theater | Voices of the Salt Marsh | Talk | 25 minutes | 'A resort naturalist introduces the birds and frogs that live beside the boardwalk.' | 13:00 [Captions]; 16:30 [Captions, Relaxed performance]",
+    "Lantern Pavilion | Paper Moon Puppets | Show | 20 minutes | 'Hand puppets help a small crab find the moon in this gentle story.' | 10:30 [Audio description, Relaxed performance]; 14:00 [no features]",
+    "Lantern Pavilion | Knots and Tall Tales | Talk | 30 minutes | 'A boat keeper ties useful knots and shares some unlikely stories.' | 12:00 [Sign language]; 17:00 [Captions]",
+    "Driftwood Stage | Harbor Brass Hour | Show | 45 minutes | 'A five-piece brass group plays seaside songs old and new.' | 12:30 [Relaxed performance]; 18:00 [no features]",
+    "Driftwood Stage | Stargazing from the Shore | Talk | 40 minutes | 'A guide explains what to look for in the evening sky over the bay.' | 19:30 [Captions, Audio description]"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "A single \"Today's shows and talks\" screen built on the Harborlight kit. Page order is: h1, a fieldset of four native access-feature checkboxes, an always-mounted result status, the \"Venues\" tabs, and the selected venue's time-sorted performance list. A \"Details\" button on each item opens a modal dialog listing every time for that show.\n\nAll state lives in App, and all data is a static typed fixture. There is no router, network or new dependency.\n\nThe kit source was not inspected for this plan, so the coder must read src/kit before wiring these points:\n1. **Tabs:** it must report the selected tab to App, support Left/Right with wrap plus Home/End, use roving tabindex with automatic activation, and add no Tab stop between the selected tab and the first Details button. If it cannot do all of this through its props, build a small local tabs component in App.tsx that does, and leave src/kit untouched.\n2. **Dialog:** check whether it renders its own Close button (there must be exactly one button, named \"Close\"), whether the title is an h2 that names the dialog, and whether the background is inert or hidden (native modal or aria-modal=\"true\"). If the background is not covered, render Dialog as a sibling of a wrapper around AppShell that gets `inert` while open, and verify that focus still returns to the opener.\n3. **LiveRegion:** use it for the result status only if it renders one persistent element with role=\"status\". Otherwise use a plain <p role=\"status\">. Never nest one live region inside another.\n4. **ToastProvider:** do not add it. Toasts are not needed, and it could create a second status region.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "Today's shows and talks: access filters, venue tabs, performance list and show details dialog"
+   }
+  ],
+  "files": [
+   {
+    "path": "src/data.ts",
+    "purpose": "Types and the synthetic fixtures (venues, shows, performances), the ordered FEATURES constant, and pure helpers: performancesFor(venueId, checked) (AND filter, sorted by time), formatFeatures(features) (canonical order), statusText(count, venueName)."
+   },
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`. Holds filter, selected venue and dialog state. Renders AppShell, h1, the filter fieldset, the status, Tabs and the dialog. Holds a ref to the Captions checkbox for Clear filters. Imports app.css. Sets document.title to \"Today's shows and talks | Harborlight Resort\" and documentElement.lang to \"en\" in an effect."
+   },
+   {
+    "path": "src/VenuePanel.tsx",
+    "purpose": "Tabpanel content: h2 venue name, then either a ul of performances (h3 title, time, type, \"Access: …\" line, Details button) or, when nothing matches, only the Clear filters button."
+   },
+   {
+    "path": "src/ShowDetailsDialog.tsx",
+    "purpose": "Kit Dialog titled with the show title: type, \"Venue: …\", \"Length: n minutes\", description, h3 \"Times and access features\", a ul of all performances of the show (unfiltered), and one Close button."
+   },
+   {
+    "path": "src/app.css",
+    "purpose": "Layout and overrides for app markup: wrapping tabs and filters, non-colour selected-tab cue, targets of at least 24px (44px preferred), overflow-wrap, dialog width and height limits with scrolling, visible focus, no animation or transitions."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Unit tests for initial state (AC1), tab keys (AC2), AND filtering and persistent status node (AC3, AC5), empty state and focus after clearing (AC4), dialog content, focus and return (AC6, AC7), and unique button names."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Tabs",
+   "Button",
+   "Dialog",
+   "LiveRegion"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Today's shows and talks",
+    "purpose": "The only h1, first content inside AppShell's main."
+   },
+   {
+    "role": "group",
+    "name": "Filter by access feature",
+    "purpose": "Native fieldset and legend around the four checkboxes."
+   },
+   {
+    "role": "checkbox",
+    "name": "Captions",
+    "purpose": "Filter, unchecked at load. Receives focus after Clear filters."
+   },
+   {
+    "role": "checkbox",
+    "name": "Sign language",
+    "purpose": "Filter, unchecked at load."
+   },
+   {
+    "role": "checkbox",
+    "name": "Audio description",
+    "purpose": "Filter, unchecked at load."
+   },
+   {
+    "role": "checkbox",
+    "name": "Relaxed performance",
+    "purpose": "Filter, unchecked at load."
+   },
+   {
+    "role": "tablist",
+    "name": "Venues",
+    "purpose": "Venue switcher. The visible tabpanel is labelled by the selected tab. The role=status result count sits just before it, has no accessible name, and is always in the DOM."
+   },
+   {
+    "role": "tab",
+    "name": "Tidewater Theater",
+    "purpose": "First venue, selected at load."
+   },
+   {
+    "role": "tab",
+    "name": "Lantern Pavilion",
+    "purpose": "Second venue."
+   },
+   {
+    "role": "tab",
+    "name": "Driftwood Stage",
+    "purpose": "Third venue."
+   },
+   {
+    "role": "button",
+    "name": "Details for The Lamp Keeper's Tale, 11:00",
+    "purpose": "Opens show details. Visible text is \"Details\". Every performance follows the pattern \"Details for {title}, {time}\"."
+   },
+   {
+    "role": "button",
+    "name": "Clear filters",
+    "purpose": "Shown only in the empty state. Unchecks all filters and focuses Captions."
+   },
+   {
+    "role": "dialog",
+    "name": "The Lamp Keeper's Tale",
+    "purpose": "Modal details dialog, named by its h2 show title. Other shows use their own title."
+   },
+   {
+    "role": "button",
+    "name": "Close",
+    "purpose": "The dialog's only button. Has initial focus, closes the dialog and returns focus to the opener."
+   }
+  ],
+  "data_model": "**Types**\n- `Feature = 'captions' | 'sign' | 'audio' | 'relaxed'`\n- `FEATURES: readonly {id: Feature; label: string}[]`, in the order Captions, Sign language, Audio description, Relaxed performance. This drives both the checkboxes and the access text.\n- `Venue {id: string; name: string}`, in tab order.\n- `Show {id; venueId; title; type: 'Show' | 'Talk'; minutes: number; description: string; performances: {time: string; features: Feature[]}[]}`\n- The six shows and their times are copied exactly from the spec fixtures. Times are zero-padded \"HH:MM\" strings, so string comparison sorts them.\n\n**State in App**\n- `checked: ReadonlySet<Feature>`, initially empty, shared by all venues.\n- `venueId`, initially Tidewater Theater, kept in step with the tabs.\n- `details: {showId: string | null; open: boolean}`. Keep the Dialog mounted and toggle `open` so the kit can return focus. Keep showId while closing.\n\n**Derived during render, never stored**\n- A venue's matches are its performances where every checked feature is present, sorted by time. React keys are `showId + time`.\n- Status text counts the selected venue only:\n  - 0: \"No performances match these filters at {venue}.\"\n  - 1: \"1 performance shown\"\n  - 2 or more: \"{n} performances shown\"\n- Dialog rows come from all of the show's performances: \"{time}: {features}\" or \"{time}: No access features listed\".\n\n**Text nodes**\nBuild each of these as one template string so it is a single text node: \"Access: …\" (or \"Access: No access features listed\"), \"Venue: …\", \"Length: … minutes\", and each dialog row. Time and type each get their own element.",
+  "keyboard_plan": [
+   "Tab from the top: AppShell skip link (plus any focusable header content the kit provides), then Captions, Sign language, Audio description, Relaxed performance.",
+   "Tab again: the selected venue tab only. Unselected tabs have tabindex=-1.",
+   "Tab again: each Details button in list order, with no stop on the tabpanel. In the empty state the next stop is Clear filters.",
+   "Shift+Tab walks the same order in reverse.",
+   "Space on a checkbox toggles it. Results and status update at once and focus stays on the checkbox. Enter does nothing on a checkbox (native behaviour).",
+   "Right or Left Arrow on a tab moves focus to the next or previous tab and selects it, wrapping at the ends. Home and End select the first and last tab. Checked filters are unchanged.",
+   "Enter or Space on a Details button opens the dialog with focus on Close.",
+   "In the dialog, Tab and Shift+Tab stay on Close (the only control). Focus never reaches the page behind.",
+   "Escape, or Enter or Space on Close, closes the dialog and returns focus to the Details button that opened it. Tab selection and filters are unchanged.",
+   "Enter or Space on Clear filters unchecks all four filters, removes the button and moves focus to the Captions checkbox."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Result changes are silent because the status is remounted, moved into the tabpanel, or duplicated.",
+    "mitigation": "One role=\"status\" element in App, outside Tabs, always mounted, with only its text changing. No ToastProvider and no nested live regions. When a change leaves the text identical, the checkbox state or tab selection is still announced, so do not add extra strings to force a repeat.",
+    "wcag": [
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "Repeated \"Details\" buttons are indistinguishable to screen reader and voice users.",
+    "mitigation": "aria-label \"Details for {title}, {time}\", which begins with the visible text \"Details\". Confirm kit Button passes aria-label through. A test asserts the names are unique.",
+    "wcag": [
+     "2.4.6",
+     "2.5.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Tabs have wrong semantics or keys, or their internal selection drifts from App state so the status counts the wrong venue.",
+    "mitigation": "A single source of truth for the selected venue, via the kit Tabs callback or controlled props. Verify roles, aria-selected, aria-controls, aria-labelledby, roving tabindex, wrapping and Home/End, and use the local fallback described in the summary if any are missing. Test the full AC2 key sequence.",
+    "wcag": [
+     "2.1.1",
+     "4.1.2",
+     "2.4.3",
+     "1.3.1"
+    ]
+   },
+   {
+    "risk": "A focusable tabpanel adds a Tab stop and breaks the required order.",
+    "mitigation": "Check the kit Tabs panel for tabindex. If present, use the local tabs component without it, since every panel state already contains a button.",
+    "wcag": [
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "Focus is lost to the body when Clear filters removes itself.",
+    "mitigation": "Focus the always-mounted Captions checkbox through a ref in the click handler.",
+    "wcag": [
+     "2.4.3",
+     "2.1.1"
+    ]
+   },
+   {
+    "risk": "The dialog leaks focus, leaves the background readable, or fails to return focus.",
+    "mitigation": "Use kit Dialog, keep it mounted with an `open` prop, and keep the opener button rendered behind it. Verify background inertness as described in the summary. Test Escape, Close, focus return and state preservation.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Access features are conveyed only by icons or colour, or are hard to match to a specific time.",
+    "mitigation": "Words only, in a fixed order, inside each performance's list item and each dialog row, including an explicit \"No access features listed\".",
+    "wcag": [
+     "1.1.1",
+     "1.3.1",
+     "1.4.1"
+    ]
+   },
+   {
+    "risk": "The selected tab is distinguished by colour alone.",
+    "mitigation": "A thick bottom border or underline on [aria-selected=\"true\"] that survives forced-colors mode (use a real border, not box-shadow).",
+    "wcag": [
+     "1.4.1",
+     "1.4.11"
+    ]
+   },
+   {
+    "risk": "Content clips or scrolls sideways at 320px or 400% zoom, including the tabs and the dialog.",
+    "mitigation": "flex-wrap on tabs and filters, min-width: 0 and overflow-wrap: anywhere, no fixed widths or nowrap. Dialog uses max-width: calc(100vw - 1rem), max-height: calc(100dvh - 1rem) and overflow: auto, with box-sizing: border-box. Check that the title is still reachable when initial focus on Close scrolls the dialog.",
+    "wcag": [
+     "1.4.10"
+    ]
+   },
+   {
+    "risk": "Small checkbox, tab or button targets.",
+    "mitigation": "Each checkbox is at least 24×24px inside a wrapping label with min-height 44px. Tabs and buttons have min-height 44px.",
+    "wcag": [
+     "2.5.8"
+    ]
+   },
+   {
+    "risk": "The focus indicator is weak or hidden, or text contrast is low.",
+    "mitigation": "Keep the kit's focus and colour tokens. Any override uses a solid outline of at least 2px with offset. No sticky or fixed app content, and no overflow: hidden that clips the outline. Run axe in the initial, empty and dialog states.",
+    "wcag": [
+     "2.4.7",
+     "2.4.11",
+     "1.4.3",
+     "1.4.11"
+    ]
+   },
+   {
+    "risk": "Heading or list structure is lost, leaving screen reader users without navigation points.",
+    "mitigation": "h1, then h2 per venue panel, h3 per performance, h2 for the dialog title and h3 inside the dialog. Use native ul/li, with role=\"list\" if list-style is removed. Exactly one main via AppShell.",
+    "wcag": [
+     "1.3.1",
+     "2.4.6"
+    ]
+   },
+   {
+    "risk": "Missing page language or title, which cannot be set in index.html under the src-only file rule.",
+    "mitigation": "App sets document.title and documentElement.lang in an effect. Also confirm the existing index.html already provides both.",
+    "wcag": [
+     "2.4.2",
+     "3.1.1"
+    ]
+   },
+   {
+    "risk": "Unexpected context changes or motion disturb the guest.",
+    "mitigation": "Filtering never moves focus or switches venue, no toasts or auto-updates, and no animation or transitions in app.css.",
+    "wcag": [
+     "3.2.2",
+     "2.3.3"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\nlet unmountPrevious: (() => void) | undefined;\n\nfunction setup() {\n  unmountPrevious?.();\n  const user = userEvent.setup();\n  unmountPrevious = render(<App />).unmount;\n  return user;\n}\n\nconst tab = (name: RegExp) => screen.getByRole('tab', { name });\nconst box = (name: RegExp) => screen.getByRole('checkbox', { name });\nconst button = (name: RegExp) => screen.getByRole('button', { name });\nconst status = () => screen.getByRole('status');\nconst items = () => within(screen.getByRole('tabpanel')).queryAllByRole('listitem');\nconst checkedCount = () => screen.queryAllByRole('checkbox', { checked: true }).length;\n\nconst lamp11 = /details for the lamp keeper.s tale, 11:00/i;\n\ndescribe('Today\\'s shows and talks', () => {\n  it('AC1: shows the initial heading, selected venue, filters, count and ordered performances', () => {\n    setup();\n\n    expect(screen.getByRole('heading', { level: 1, name: /today.s shows and talks/i })).toBeTruthy();\n    expect(tab(/tidewater theater/i).getAttribute('aria-selected')).toBe('true');\n    expect(tab(/lantern pavilion/i).getAttribute('aria-selected')).toBe('false');\n    expect(tab(/driftwood stage/i).getAttribute('aria-selected')).toBe('false');\n    expect(screen.getAllByRole('checkbox')).toHaveLength(4);\n    expect(checkedCount()).toBe(0);\n    expect(status().textContent).toMatch(/4 performances shown/i);\n\n    const list = items();\n    expect(list).toHaveLength(4);\n    const expected = [\n      ['11:00', /lamp keeper.s tale/i],\n      ['13:00', /voices of the salt marsh/i],\n      ['15:00', /lamp keeper.s tale/i],\n      ['16:30', /voices of the salt marsh/i],\n    ] as const;\n    expected.forEach(([time, title], i) => {\n      expect(list[i].textContent).toContain(time);\n      expect(list[i].textContent).toMatch(title);\n    });\n    expect(list[0].textContent).toMatch(/access:\\s*captions,\\s*sign language/i);\n  });\n\n  it('AC2: arrow, Home and End keys move focus and selection between venue tabs', async () => {\n    const user = setup();\n    for (let i = 0; i < 15 && document.activeElement !== tab(/tidewater theater/i); i++) {\n      await user.tab();\n    }\n    expect(document.activeElement).toBe(tab(/tidewater theater/i));\n\n    const all = [/tidewater theater/i, /lantern pavilion/i, /driftwood stage/i];\n    const expectSelected = (venue: RegExp) => {\n      expect(document.activeElement).toBe(tab(venue));\n      for (const name of all) {\n        const selected = name === venue;\n        expect(tab(name).getAttribute('aria-selected')).toBe(String(selected));\n        expect(tab(name).tabIndex).toBe(selected ? 0 : -1);\n      }\n      const panel = screen.getByRole('tabpanel', { name: venue });\n      expect(within(panel).getByRole('heading', { level: 2, name: venue })).toBeTruthy();\n    };\n\n    const steps: [string, RegExp][] = [\n      ['{ArrowRight}', all[1]],\n      ['{ArrowRight}', all[2]],\n      ['{ArrowRight}', all[0]],\n      ['{End}', all[2]],\n      ['{Home}', all[0]],\n      ['{ArrowLeft}', all[2]],\n    ];\n    for (const [key, venue] of steps) {\n      await user.keyboard(key);\n      expectSelected(venue);\n    }\n    expect(status().textContent).toMatch(/3 performances shown/i);\n\n    await user.click(tab(/lantern pavilion/i));\n    expect(tab(/lantern pavilion/i).getAttribute('aria-selected')).toBe('true');\n    expect(status().textContent).toMatch(/4 performances shown/i);\n  });\n\n  it('AC3: Space toggles filters, updates the same status node and keeps focus', async () => {\n    const user = setup();\n    const statusNode = status();\n\n    box(/captions/i).focus();\n    await user.keyboard(' ');\n    expect(status().textContent).toMatch(/4 performances shown/i);\n\n    box(/audio description/i).focus();\n    await user.keyboard(' ');\n\n    expect(screen.getByRole('checkbox', { name: /captions/i, checked: true })).toBeTruthy();\n    expect(screen.getByRole('checkbox', { name: /audio description/i, checked: true })).toBeTruthy();\n    expect(status()).toBe(statusNode);\n    expect(status().textContent).toMatch(/\\b1 performance shown/i);\n    const list = items();\n    expect(list).toHaveLength(1);\n    expect(list[0].textContent).toMatch(/lamp keeper.s tale/i);\n    expect(list[0].textContent).toContain('15:00');\n    expect(list[0].textContent).toMatch(/access:\\s*captions,\\s*audio description/i);\n    expect(document.activeElement).toBe(box(/audio description/i));\n  });\n\n  it('AC4: the empty state offers Clear filters, which resets and focuses Captions', async () => {\n    const user = setup();\n    await user.click(tab(/driftwood stage/i));\n    await user.click(box(/sign language/i));\n\n    expect(status().textContent).toMatch(/no performances match these filters at driftwood stage/i);\n    expect(items()).toHaveLength(0);\n\n    button(/clear filters/i).focus();\n    await user.keyboard('{Enter}');\n\n    expect(checkedCount()).toBe(0);\n    expect(status().textContent).toMatch(/3 performances shown/i);\n    expect(screen.queryByRole('button', { name: /clear filters/i })).toBeNull();\n    expect(document.activeElement).toBe(box(/captions/i));\n  });\n\n  it('AC5: checked filters stay applied when the venue changes', async () => {\n    const user = setup();\n    await user.click(box(/relaxed performance/i));\n    expect(status().textContent).toMatch(/\\b1 performance shown/i);\n\n    await user.click(tab(/lantern pavilion/i));\n\n    expect(screen.getByRole('checkbox', { name: /relaxed performance/i, checked: true })).toBeTruthy();\n    expect(status().textContent).toMatch(/\\b1 performance shown/i);\n    const list = items();\n    expect(list).toHaveLength(1);\n    expect(list[0].textContent).toMatch(/paper moon puppets/i);\n    expect(list[0].textContent).toContain('10:30');\n    expect(list[0].textContent).toMatch(/access:\\s*audio description,\\s*relaxed performance/i);\n  });\n\n  it('AC6: the details dialog shows the full show information regardless of filters', async () => {\n    const user = setup();\n    await user.click(box(/sign language/i));\n    expect(items()).toHaveLength(1);\n\n    await user.click(button(lamp11));\n\n    const dialog = screen.getByRole('dialog', { name: /lamp keeper.s tale/i });\n    expect(document.activeElement).toBe(within(dialog).getByRole('button', { name: /close/i }));\n    expect(dialog.textContent).toMatch(/show/i);\n    expect(dialog.textContent).toMatch(/venue:\\s*tidewater theater/i);\n    expect(dialog.textContent).toMatch(/length:\\s*35 minutes/i);\n    expect(dialog.textContent).toMatch(/a storyteller and two musicians recall a stormy night at the old harbor light/i);\n    expect(within(dialog).getByRole('heading', { name: /times and access features/i })).toBeTruthy();\n    const times = within(dialog).getAllByRole('listitem');\n    expect(times).toHaveLength(2);\n    expect(times[0].textContent).toMatch(/11:00:\\s*captions,\\s*sign language/i);\n    expect(times[1].textContent).toMatch(/15:00:\\s*captions,\\s*audio description/i);\n  });\n\n  it('AC7: Enter and Space open the dialog, and Close returns focus to the opener with state kept', async () => {\n    const user = setup();\n    await user.click(box(/captions/i));\n    button(lamp11).focus();\n\n    for (const openKey of ['{Enter}', ' ']) {\n      await user.keyboard(openKey);\n      const dialog = screen.getByRole('dialog', { name: /lamp keeper.s tale/i });\n      expect(document.activeElement).toBe(within(dialog).getByRole('button', { name: /close/i }));\n\n      await user.keyboard('{Enter}');\n      expect(screen.queryByRole('dialog')).toBeNull();\n      expect(document.activeElement).toBe(button(lamp11));\n    }\n\n    expect(tab(/tidewater theater/i).getAttribute('aria-selected')).toBe('true');\n    expect(screen.getByRole('checkbox', { name: /captions/i, checked: true })).toBeTruthy();\n    expect(checkedCount()).toBe(1);\n  });\n\n  it('AC8: Tab reaches filters, the selected tab, then each Details button in order', async () => {\n    const user = setup();\n    for (let i = 0; i < 10 && document.activeElement !== box(/captions/i); i++) {\n      await user.tab();\n    }\n    expect(document.activeElement).toBe(box(/captions/i));\n\n    const order = [\n      () => box(/sign language/i),\n      () => box(/audio description/i),\n      () => box(/relaxed performance/i),\n      () => tab(/tidewater theater/i),\n      () => button(lamp11),\n      () => button(/details for voices of the salt marsh, 13:00/i),\n      () => button(/details for the lamp keeper.s tale, 15:00/i),\n      () => button(/details for voices of the salt marsh, 16:30/i),\n    ];\n    for (const next of order) {\n      await user.tab();\n      expect(document.activeElement).toBe(next());\n    }\n    expect(button(lamp11).textContent).toMatch(/details/i);\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": ".hl-main,\n.hl-dialog {\n  overflow-wrap: anywhere;\n}\n\n.filters {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.25rem 1.5rem;\n  min-width: 0;\n  margin: 0 0 1rem;\n  padding: 0.5rem 1rem;\n  border: 2px solid var(--hl-line);\n  border-radius: var(--hl-radius);\n  background: var(--hl-surface);\n}\n\n.filters legend {\n  font-weight: 600;\n}\n\n.filters__option {\n  display: flex;\n  align-items: center;\n  gap: 0.5rem;\n  min-height: 44px;\n  cursor: pointer;\n}\n\n.filters__option input {\n  flex: none;\n  width: 24px;\n  height: 24px;\n  margin: 0;\n  accent-color: var(--hl-harbor);\n}\n\n/* Selected tab: thicker bar and underline, so it does not rely on colour. */\n.hl-tabs .hl-tabs__tab {\n  border-bottom-width: 0;\n  padding-bottom: calc(0.6rem + 5px);\n}\n\n.hl-tabs .hl-tabs__tab[aria-selected='true'] {\n  border-bottom: 5px solid var(--hl-harbor);\n  padding-bottom: 0.6rem;\n  text-decoration: underline;\n  text-underline-offset: 0.25em;\n}\n\n.performances {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n\n.performance {\n  margin-bottom: 1rem;\n  padding: 1rem;\n  border: 1px solid var(--hl-line);\n  border-radius: var(--hl-radius);\n  background: var(--hl-surface);\n}\n\n.performance h3,\n.performance p {\n  margin: 0 0 0.5rem;\n}\n\n.performance__meta {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 1rem;\n}\n\n.performance__time {\n  font-weight: 700;\n}\n\n.hl-dialog {\n  min-width: 0;\n  max-width: 100%;\n  max-height: calc(100vh - 2rem);\n}\n\n.hl-dialog__title {\n  min-width: 0;\n}\n\n.hl-dialog__header button {\n  flex: none;\n}\n",
+  "src/App.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { fireEvent, render, screen, within } from '@testing-library/react';\nimport { App } from './App';\n\nconst panel = () => screen.getByRole('tabpanel');\nconst items = () => within(panel()).queryAllByRole('listitem');\nconst checkbox = (name: string) => screen.getByRole('checkbox', { name });\n\ndescribe('App', () => {\n  it('shows the first venue sorted by time with unique Details names', () => {\n    render(<App />);\n    expect(screen.getByRole('status')).toHaveTextContent('4 performances shown');\n    expect(items()).toHaveLength(4);\n    expect(items()[0]).toHaveTextContent('11:00');\n    expect(items()[0]).toHaveTextContent('Access: Captions, Sign language');\n    const names = screen.getAllByRole('button', { name: /^Details for/ }).map((b) => b.getAttribute('aria-label'));\n    expect(new Set(names).size).toBe(4);\n  });\n\n  it('moves and selects tabs with arrow, Home and End keys', () => {\n    render(<App />);\n    const press = (key: string) => fireEvent.keyDown(document.activeElement as Element, { key });\n    screen.getByRole('tab', { name: 'Tidewater Theater' }).focus();\n    press('ArrowLeft');\n    const last = screen.getByRole('tab', { name: 'Driftwood Stage' });\n    expect(last).toHaveFocus();\n    expect(last).toHaveAttribute('aria-selected', 'true');\n    expect(screen.getByRole('status')).toHaveTextContent('3 performances shown');\n    press('ArrowRight');\n    expect(screen.getByRole('tab', { name: 'Tidewater Theater' })).toHaveFocus();\n    press('End');\n    expect(last).toHaveFocus();\n    press('Home');\n    expect(screen.getByRole('tab', { name: 'Tidewater Theater' })).toHaveAttribute('tabindex', '0');\n    expect(last).toHaveAttribute('tabindex', '-1');\n  });\n\n  it('requires all checked features and keeps the same status element', () => {\n    render(<App />);\n    const status = screen.getByRole('status');\n    fireEvent.click(checkbox('Captions'));\n    fireEvent.click(checkbox('Audio description'));\n    expect(screen.getByRole('status')).toBe(status);\n    expect(status).toHaveTextContent('1 performance shown');\n    expect(items()).toHaveLength(1);\n    expect(items()[0]).toHaveTextContent('15:00');\n  });\n\n  it('clears filters from the empty state and focuses Captions', () => {\n    render(<App />);\n    fireEvent.click(screen.getByRole('tab', { name: 'Driftwood Stage' }));\n    fireEvent.click(checkbox('Sign language'));\n    expect(screen.getByRole('status')).toHaveTextContent('No performances match these filters at Driftwood Stage.');\n    expect(items()).toHaveLength(0);\n    fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));\n    expect(checkbox('Sign language')).not.toBeChecked();\n    expect(checkbox('Captions')).toHaveFocus();\n    expect(screen.queryByRole('button', { name: 'Clear filters' })).not.toBeInTheDocument();\n  });\n\n  it('opens details with every time and returns focus on Escape', () => {\n    render(<App />);\n    fireEvent.click(checkbox('Sign language'));\n    const opener = screen.getByRole('button', { name: \"Details for The Lamp Keeper's Tale, 11:00\" });\n    opener.focus();\n    fireEvent.click(opener);\n    const dialog = screen.getByRole('dialog', { name: \"The Lamp Keeper's Tale\" });\n    expect(within(dialog).getByRole('button', { name: 'Close' })).toHaveFocus();\n    expect(within(dialog).getByText('15:00: Captions, Audio description')).toBeInTheDocument();\n    expect(opener.closest('[inert]')).not.toBeNull();\n    fireEvent.keyDown(document, { key: 'Escape' });\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(opener.closest('[inert]')).toBeNull();\n    expect(opener).toHaveFocus();\n  });\n});\n",
+  "src/App.tsx": "import { useEffect, useRef, useState } from 'react';\nimport { AppShell, LiveRegion } from './kit';\nimport { FEATURES, performancesFor, SHOWS, statusText, VENUES, type Feature } from './data';\nimport { ShowDetailsDialog } from './ShowDetailsDialog';\nimport { VenuePanel } from './VenuePanel';\nimport { VenueTabs } from './VenueTabs';\nimport './app.css';\n\nexport function App() {\n  const [checked, setChecked] = useState<ReadonlySet<Feature>>(new Set<Feature>());\n  const [venueId, setVenueId] = useState(VENUES[0].id);\n  const [details, setDetails] = useState<{ showId: string | null; open: boolean }>({ showId: null, open: false });\n  const captionsRef = useRef<HTMLInputElement>(null);\n  const pageRef = useRef<HTMLDivElement>(null);\n  const openerRef = useRef<HTMLButtonElement | null>(null);\n\n  const venue = VENUES.find((v) => v.id === venueId) ?? VENUES[0];\n  const matches = performancesFor(venue.id, checked);\n\n  useEffect(() => {\n    document.title = \"Today's shows and talks | Harborlight Resort\";\n    document.documentElement.lang = 'en';\n  }, []);\n\n  // The dialog is portalled to <body>, so the whole page behind it can be made inert. This runs\n  // after the Dialog's own effects, so focus is returned here once inert has been removed.\n  useEffect(() => {\n    const page = pageRef.current;\n    if (!details.open || !page) return;\n    page.setAttribute('inert', '');\n    return () => {\n      page.removeAttribute('inert');\n      openerRef.current?.focus();\n    };\n  }, [details.open]);\n\n  function toggle(feature: Feature) {\n    setChecked((current) => {\n      const next = new Set(current);\n      if (!next.delete(feature)) next.add(feature);\n      return next;\n    });\n  }\n\n  function clearFilters() {\n    setChecked(new Set<Feature>());\n    captionsRef.current?.focus();\n  }\n\n  return (\n    <>\n      <div ref={pageRef}>\n        <AppShell title=\"Harborlight Resort\">\n          <h1>Today's shows and talks</h1>\n          <fieldset className=\"filters\">\n            <legend>Filter by access feature</legend>\n            {FEATURES.map((f, i) => (\n              <label key={f.id} className=\"filters__option\">\n                <input\n                  ref={i === 0 ? captionsRef : undefined}\n                  type=\"checkbox\"\n                  checked={checked.has(f.id)}\n                  onChange={() => toggle(f.id)}\n                />\n                <span>{f.label}</span>\n              </label>\n            ))}\n          </fieldset>\n          <LiveRegion>{statusText(matches.length, venue.name)}</LiveRegion>\n          <VenueTabs selectedId={venue.id} onSelect={setVenueId}>\n            <VenuePanel\n              venueName={venue.name}\n              matches={matches}\n              onDetails={(showId, opener) => {\n                openerRef.current = opener;\n                setDetails({ showId, open: true });\n              }}\n              onClear={clearFilters}\n            />\n          </VenueTabs>\n        </AppShell>\n      </div>\n      <ShowDetailsDialog\n        show={SHOWS.find((s) => s.id === details.showId)}\n        open={details.open}\n        onClose={() => setDetails((d) => ({ ...d, open: false }))}\n      />\n    </>\n  );\n}\n",
+  "src/data.ts": "export type Feature = 'captions' | 'sign' | 'audio' | 'relaxed';\n\n/** Canonical order: drives the checkboxes and every access line. */\nexport const FEATURES: readonly { id: Feature; label: string }[] = [\n  { id: 'captions', label: 'Captions' },\n  { id: 'sign', label: 'Sign language' },\n  { id: 'audio', label: 'Audio description' },\n  { id: 'relaxed', label: 'Relaxed performance' },\n];\n\nexport interface Venue {\n  id: string;\n  name: string;\n}\n\nexport interface Performance {\n  time: string;\n  features: Feature[];\n}\n\nexport interface Show {\n  id: string;\n  venueId: string;\n  title: string;\n  type: 'Show' | 'Talk';\n  minutes: number;\n  description: string;\n  performances: Performance[];\n}\n\nexport const VENUES: readonly Venue[] = [\n  { id: 'tidewater', name: 'Tidewater Theater' },\n  { id: 'lantern', name: 'Lantern Pavilion' },\n  { id: 'driftwood', name: 'Driftwood Stage' },\n];\n\nexport const SHOWS: readonly Show[] = [\n  {\n    id: 'lamp-keeper',\n    venueId: 'tidewater',\n    title: \"The Lamp Keeper's Tale\",\n    type: 'Show',\n    minutes: 35,\n    description: 'A storyteller and two musicians recall a stormy night at the old harbor light.',\n    performances: [\n      { time: '11:00', features: ['captions', 'sign'] },\n      { time: '15:00', features: ['captions', 'audio'] },\n    ],\n  },\n  {\n    id: 'salt-marsh',\n    venueId: 'tidewater',\n    title: 'Voices of the Salt Marsh',\n    type: 'Talk',\n    minutes: 25,\n    description: 'A resort naturalist introduces the birds and frogs that live beside the boardwalk.',\n    performances: [\n      { time: '13:00', features: ['captions'] },\n      { time: '16:30', features: ['captions', 'relaxed'] },\n    ],\n  },\n  {\n    id: 'paper-moon',\n    venueId: 'lantern',\n    title: 'Paper Moon Puppets',\n    type: 'Show',\n    minutes: 20,\n    description: 'Hand puppets help a small crab find the moon in this gentle story.',\n    performances: [\n      { time: '10:30', features: ['audio', 'relaxed'] },\n      { time: '14:00', features: [] },\n    ],\n  },\n  {\n    id: 'knots',\n    venueId: 'lantern',\n    title: 'Knots and Tall Tales',\n    type: 'Talk',\n    minutes: 30,\n    description: 'A boat keeper ties useful knots and shares some unlikely stories.',\n    performances: [\n      { time: '12:00', features: ['sign'] },\n      { time: '17:00', features: ['captions'] },\n    ],\n  },\n  {\n    id: 'brass-hour',\n    venueId: 'driftwood',\n    title: 'Harbor Brass Hour',\n    type: 'Show',\n    minutes: 45,\n    description: 'A five-piece brass group plays seaside songs old and new.',\n    performances: [\n      { time: '12:30', features: ['relaxed'] },\n      { time: '18:00', features: [] },\n    ],\n  },\n  {\n    id: 'stargazing',\n    venueId: 'driftwood',\n    title: 'Stargazing from the Shore',\n    type: 'Talk',\n    minutes: 40,\n    description: 'A guide explains what to look for in the evening sky over the bay.',\n    performances: [{ time: '19:30', features: ['captions', 'audio'] }],\n  },\n];\n\n/** Feature names in canonical order, or an explicit \"none\" phrase. */\nexport function formatFeatures(features: readonly Feature[]): string {\n  const names = FEATURES.filter((f) => features.includes(f.id)).map((f) => f.label);\n  return names.length > 0 ? names.join(', ') : 'No access features listed';\n}\n\nexport interface Match {\n  show: Show;\n  performance: Performance;\n}\n\n/** Performances at a venue that have ALL checked features, sorted by start time. */\nexport function performancesFor(venueId: string, checked: ReadonlySet<Feature>): Match[] {\n  return SHOWS.filter((show) => show.venueId === venueId)\n    .flatMap((show) => show.performances.map((performance) => ({ show, performance })))\n    .filter(({ performance }) => Array.from(checked).every((f) => performance.features.includes(f)))\n    .sort((a, b) => a.performance.time.localeCompare(b.performance.time));\n}\n\nexport function statusText(count: number, venueName: string): string {\n  if (count === 0) return `No performances match these filters at ${venueName}.`;\n  return count === 1 ? '1 performance shown' : `${count} performances shown`;\n}\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './kit/tokens.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/ShowDetailsDialog.tsx": "import { Dialog } from './kit';\nimport { formatFeatures, VENUES, type Show } from './data';\n\nexport interface ShowDetailsDialogProps {\n  show: Show | undefined;\n  open: boolean;\n  onClose: () => void;\n}\n\nexport function ShowDetailsDialog({ show, open, onClose }: ShowDetailsDialogProps) {\n  const venue = VENUES.find((v) => v.id === show?.venueId);\n  return (\n    <Dialog open={open} onClose={onClose} title={show?.title} closeLabel=\"Close\">\n      {show && venue ? (\n        <>\n          <p>{show.type}</p>\n          <p>{`Venue: ${venue.name}`}</p>\n          <p>{`Length: ${show.minutes} minutes`}</p>\n          <p>{show.description}</p>\n          <h3>Times and access features</h3>\n          <ul>\n            {show.performances.map((p) => (\n              <li key={p.time}>{`${p.time}: ${formatFeatures(p.features)}`}</li>\n            ))}\n          </ul>\n        </>\n      ) : null}\n    </Dialog>\n  );\n}\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n",
+  "src/VenuePanel.tsx": "import { Button } from './kit';\nimport { formatFeatures, type Match } from './data';\n\nexport interface VenuePanelProps {\n  venueName: string;\n  matches: Match[];\n  onDetails: (showId: string, opener: HTMLButtonElement) => void;\n  onClear: () => void;\n}\n\nexport function VenuePanel({ venueName, matches, onDetails, onClear }: VenuePanelProps) {\n  return (\n    <>\n      <h2>{venueName}</h2>\n      {matches.length === 0 ? (\n        <Button variant=\"secondary\" onClick={onClear}>\n          Clear filters\n        </Button>\n      ) : (\n        <ul className=\"performances\" role=\"list\">\n          {matches.map(({ show, performance }) => (\n            <li key={`${show.id}-${performance.time}`} className=\"performance\">\n              <h3>{show.title}</h3>\n              <p className=\"performance__meta\">\n                <span className=\"performance__time\">{performance.time}</span>\n                <span>{show.type}</span>\n              </p>\n              <p>{`Access: ${formatFeatures(performance.features)}`}</p>\n              <Button\n                variant=\"secondary\"\n                aria-label={`Details for ${show.title}, ${performance.time}`}\n                onClick={(e) => onDetails(show.id, e.currentTarget)}\n              >\n                Details\n              </Button>\n            </li>\n          ))}\n        </ul>\n      )}\n    </>\n  );\n}\n",
+  "src/VenueTabs.tsx": "import { useRef, type KeyboardEvent, type ReactNode } from 'react';\nimport { VENUES } from './data';\n\nexport interface VenueTabsProps {\n  selectedId: string;\n  onSelect: (id: string) => void;\n  /** Content of the selected venue's panel. */\n  children: ReactNode;\n}\n\n/**\n * Tabs with automatic activation. Used instead of the kit Tabs because the kit panel is itself a\n * Tab stop, and this screen needs Tab to go from the selected tab straight to the first button.\n */\nexport function VenueTabs({ selectedId, onSelect, children }: VenueTabsProps) {\n  const refs = useRef<(HTMLButtonElement | null)[]>([]);\n\n  function select(index: number) {\n    onSelect(VENUES[index].id);\n    refs.current[index]?.focus();\n  }\n\n  function onKeyDown(e: KeyboardEvent<HTMLButtonElement>, index: number) {\n    const count = VENUES.length;\n    let next: number;\n    if (e.key === 'ArrowRight') next = (index + 1) % count;\n    else if (e.key === 'ArrowLeft') next = (index - 1 + count) % count;\n    else if (e.key === 'Home') next = 0;\n    else if (e.key === 'End') next = count - 1;\n    else return;\n    e.preventDefault();\n    select(next);\n  }\n\n  return (\n    <div className=\"hl-tabs\">\n      <div role=\"tablist\" aria-label=\"Venues\" className=\"hl-tabs__list\">\n        {VENUES.map((venue, i) => (\n          <button\n            key={venue.id}\n            ref={(el) => {\n              refs.current[i] = el;\n            }}\n            type=\"button\"\n            role=\"tab\"\n            id={`tab-${venue.id}`}\n            aria-selected={venue.id === selectedId}\n            aria-controls={`panel-${venue.id}`}\n            tabIndex={venue.id === selectedId ? 0 : -1}\n            className=\"hl-tabs__tab\"\n            onClick={() => select(i)}\n            onKeyDown={(e) => onKeyDown(e, i)}\n          >\n            {venue.name}\n          </button>\n        ))}\n      </div>\n      {VENUES.map((venue) => (\n        <div\n          key={venue.id}\n          role=\"tabpanel\"\n          id={`panel-${venue.id}`}\n          aria-labelledby={`tab-${venue.id}`}\n          hidden={venue.id !== selectedId}\n          className=\"hl-tabs__panel\"\n        >\n          {venue.id === selectedId ? children : null}\n        </div>\n      ))}\n    </div>\n  );\n}\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 76,
+  "verified": true,
+  "head": "6f09c7d0db1d806ee0df3261f9ec78ad0a1631e73ba176048449caecd773ee6a",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

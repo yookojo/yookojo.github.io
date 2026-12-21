@@ -1,0 +1,1004 @@
+{
+ "schema": 1,
+ "run_id": "seat-map.ungated.12212023",
+ "created_at": "2026-12-21T20:25:20.832+00:00",
+ "intent": {
+  "id": "seat-map",
+  "title": "Theater seat picker",
+  "text": "A seat picker for the evening show at Harborlight Resort's Lantern Theater. It shows a visual map of the seats in rows facing the stage, colored by price tier, with sold-out seats grayed out. Guests click seats to select up to 6, see their selected seats and the total price update, can clear the selection, and press Continue to review the booking.",
+  "order": 7
+ },
+ "config": {
+  "name": "ungated",
+  "label": "Golden path, gates off",
+  "description": "Identical spec, plan, template, kit and coder prompt; accessibility gates are measured but not enforced, so the repair loop only fixes functional failures.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 0,
+ "wall_ms": 131203,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 16
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 32
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 32,
+   "end_ms": 83407
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 83407,
+   "end_ms": 131046
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 43297,
+    "cost_usd": 0.074431,
+    "input_tokens": 2,
+    "output_tokens": 6997,
+    "cache_read_tokens": 1567,
+    "cache_creation_tokens": 1075,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "architect",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 56718,
+    "cost_usd": 0.114914,
+    "input_tokens": 2,
+    "output_tokens": 8856,
+    "cache_read_tokens": 1740,
+    "cache_creation_tokens": 6544,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "test_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 45172,
+    "cost_usd": 0.105795,
+    "input_tokens": 2,
+    "output_tokens": 8090,
+    "cache_read_tokens": 1153,
+    "cache_creation_tokens": 6194,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "coder",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 83296,
+   "cost_usd": 0.293454,
+   "input_tokens": 10,
+   "output_tokens": 14672,
+   "cache_read_tokens": 100499,
+   "cache_creation_tokens": 34166,
+   "num_turns": 20,
+   "tool_calls": 19
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 8327,
+   "cost_usd": 0.035135,
+   "input_tokens": 2,
+   "output_tokens": 913,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 6470,
+   "stop_reason": "tool_use"
+  }
+ ],
+ "budget": {
+  "calls_used": 2,
+  "calls_max": 14,
+  "repairs_used": 0,
+  "repairs_max": 3,
+  "usd_used": 0.328589,
+  "usd_max": 12.0,
+  "elapsed_s": 131.2,
+  "wall_max_s": 3600.0,
+  "input_tokens": 142354,
+  "output_tokens": 15585
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 14
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1094
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 8514
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 5032
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 233
+    },
+    {
+     "gate": "axe",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2365
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": false,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 10,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2713
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 800
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": false,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 8359
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 1,
+    "axe_serious_critical": 1,
+    "axe_nodes": 33,
+    "axe_rules": [
+     "label-content-name-mismatch"
+    ],
+    "keyboard_high": 10,
+    "keyboard_reachability": 0.09090909090909091,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": false,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 14
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1094
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 8514
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 5032
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 233
+   },
+   {
+    "gate": "axe",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2365
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 10,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2713
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 800
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 8359
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 1,
+   "axe_serious_critical": 1,
+   "axe_nodes": 33,
+   "axe_rules": [
+    "label-content-name-mismatch"
+   ],
+   "keyboard_high": 10,
+   "keyboard_reachability": 0.09090909090909091,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": false,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 14
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1094
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 8514
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 5032
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 233
+   },
+   {
+    "gate": "axe",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2365
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": false,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 10,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2713
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 800
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": false,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 8359
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 1,
+   "axe_serious_critical": 1,
+   "axe_nodes": 33,
+   "axe_rules": [
+    "label-content-name-mismatch"
+   ],
+   "keyboard_high": 10,
+   "keyboard_reachability": 0.09090909090909091,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": false,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Lantern Theater Seat Picker: evening show seat selection and booking review",
+  "problem": "Harborlight Resort guests need to choose seats for the Lantern Theater evening show, see what each seat costs, and check their choice before booking. A visual seat map that relies on color and mouse clicks shuts out keyboard, screen-reader and low-vision guests. The screen must show the map facing the stage, with price tiers and sold-out seats. It must let guests select up to 6 seats with a live total, clear the selection, and review it, and every state and action must be perceivable and operable without a mouse, sight or color vision.\n\nShared build contract (coder and test writer use these exact strings):\n\nPAGE: one h1 \"Choose your seats\". Below it, the text \"The Lantern Voyage · Lantern Theater · 19:30\" and \"Select up to 6 seats.\" A visible \"Stage\" label sits above the map, and row A is nearest the stage.\n\nLEGEND: the visible items \"G Gold $48\", \"S Silver $36\", \"B Bronze $24\", \"✓ Selected\", \"× Sold out\".\n\nMAP: an element with role=\"grid\" and accessible name \"Seat map\", containing 5 rows (role=\"row\") A to E. Each row has a rowheader with the row letter and 8 gridcells. Each gridcell holds one button.\n- Available seat button name: \"Row {row} seat {n}, {Tier}, ${price}\".\n- Sold seat button name: the same plus \", sold out\". It has aria-disabled=\"true\", stays focusable and has no aria-pressed.\n- Available seats have aria-pressed=\"false\" or \"true\". The name does not change when selected.\n- Visible seat content: the seat number plus G, S or B when available; ✓ is added when selected; a sold seat shows the number and ×, grayed.\n\nSUMMARY: h2 \"Your seats\"; the counter \"{count} of 6 seats selected\"; when empty, the text \"No seats selected yet.\"; otherwise a list named \"Selected seats\" with items \"Row {row}, seat {n}, {Tier}, ${price}\", ordered by row then seat number; the text \"Total: ${total}\"; buttons \"Clear selection\" and \"Continue\".\n\nMESSAGES: one role=\"status\" region, present and empty on load. Messages use \"1 seat\" for one and \"{count} seats\" otherwise.\n\nNo timers and no automatic selection changes.",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Marisol, keyboard-only user. Uses Tab, Shift+Tab, arrow keys, Enter, Space and Escape. Needs a visible focus indicator and does not want to Tab through 40 seats."
+   },
+   {
+    "id": "P2",
+    "description": "Devon, blind screen-reader user. Needs each seat's row, number, tier, price and availability in its accessible name, selected state exposed programmatically, and changes to the total announced."
+   },
+   {
+    "id": "P3",
+    "description": "Priya, low vision and red-green color vision deficiency. Zooms heavily and cannot rely on color to tell tiers, selected seats or sold seats apart."
+   },
+   {
+    "id": "P4",
+    "description": "Walter, has a hand tremor and some short-term memory difficulty. Needs adequately sized targets, a persistent list of chosen seats, plain messages and an easy way to undo mistakes."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "guest",
+    "want": "to see the seats arranged in rows facing the stage, with price tier and availability shown by more than color",
+    "so_that": "I can pick a location and price that suit me"
+   },
+   {
+    "id": "S2",
+    "as": "keyboard-only or screen-reader guest",
+    "want": "to move around the seat map with arrow keys and select or remove seats",
+    "so_that": "I can choose seats independently"
+   },
+   {
+    "id": "S3",
+    "as": "guest",
+    "want": "to see my selected seats and total price update, with a clear limit of 6",
+    "so_that": "I know what I am booking and what it costs"
+   },
+   {
+    "id": "S4",
+    "as": "guest",
+    "want": "to clear my selection in one action",
+    "so_that": "I can start over without removing seats one by one"
+   },
+   {
+    "id": "S5",
+    "as": "guest",
+    "want": "to review my seats and total after pressing Continue, then return if needed",
+    "so_that": "I can catch mistakes before booking"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "The app has just loaded",
+    "when": "The page is rendered",
+    "then": "The h1 \"Choose your seats\", the text \"The Lantern Voyage · Lantern Theater · 19:30\", \"Select up to 6 seats.\", \"Stage\" and all five legend items are visible. The grid \"Seat map\" has rows A to E with 8 seat buttons each (40 total). Exactly 7 (A4, A5, B1, C6, C7, D3, E8) have aria-disabled=\"true\" and names ending \", sold out\"; the other 33 have aria-pressed=\"false\". Buttons named \"Row A seat 1, Gold, $48\", \"Row C seat 1, Silver, $36\" and \"Row E seat 1, Bronze, $24\" exist. The summary shows \"0 of 6 seats selected\", \"No seats selected yet.\" and \"Total: $0\". The status region is empty.",
+    "wcag": [
+     "1.1.1",
+     "1.3.1",
+     "1.3.2",
+     "2.4.6",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC2",
+    "story": "S3",
+    "given": "No seats are selected",
+    "when": "The guest clicks \"Row C seat 1, Silver, $36\", then \"Row A seat 1, Gold, $48\", then \"Row E seat 1, Bronze, $24\", then clicks \"Row C seat 1, Silver, $36\" again",
+    "then": "After the third click, the list \"Selected seats\" reads in order \"Row A, seat 1, Gold, $48\", \"Row C, seat 1, Silver, $36\", \"Row E, seat 1, Bronze, $24\", with \"3 of 6 seats selected\" and \"Total: $108\", and the status reads \"Row E seat 1 added. 3 seats selected. Total $108.\" After the fourth click, C1 has aria-pressed=\"false\" and is gone from the list, the summary shows \"2 of 6 seats selected\" and \"Total: $72\", and the status reads \"Row C seat 1 removed. 2 seats selected. Total $72.\" Selected seats have aria-pressed=\"true\" and show ✓.",
+    "wcag": [
+     "1.4.1",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC3",
+    "story": "S2",
+    "given": "The page has just loaded and focus is at the start of the document",
+    "when": "The guest uses only the keyboard: Tab; ArrowRight; ArrowDown; End; Home; Control+End; Control+Home; Enter; Space; Enter; Tab; Shift+Tab",
+    "then": "Focus goes in this order: Tab to A1; ArrowRight to A2; ArrowDown to B2; End to B8; Home to B1 (sold, still focusable); Control+End to E8; Control+Home to A1. The first Enter selects A1 (\"Total: $48\"), Space removes it (\"Total: $0\"), and the second Enter selects it again. Tab then leaves the grid for the \"Clear selection\" button, and Shift+Tab returns to A1. At all times exactly one seat button has tabindex=\"0\" and the other 39 have tabindex=\"-1\". Arrow keys do not wrap: ArrowLeft or ArrowUp on A1 keeps focus on A1. Arrow, Home and End keys pressed in the grid do not scroll the page. The focused element always has a visible focus indicator that is not hidden by other content.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "2.4.7",
+     "2.4.11"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC4",
+    "story": "S2",
+    "given": "\"Row A seat 3, Gold, $48\" is selected and focused",
+    "when": "The guest presses ArrowRight to reach \"Row A seat 4, Gold, $48, sold out\" and presses Enter, then Space, or clicks it",
+    "then": "Focus is on A4, which shows × and is grayed. Nothing is added: the list still contains only \"Row A, seat 3, Gold, $48\", with \"1 of 6 seats selected\" and \"Total: $48\". The status reads \"Row A seat 4 is sold out.\"",
+    "wcag": [
+     "1.4.1",
+     "2.1.1",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC5",
+    "story": "S3",
+    "given": "Seats E1, E2, E3, E4, E5 and E6 are selected (\"6 of 6 seats selected\", \"Total: $144\")",
+    "when": "The guest activates \"Row E seat 7, Bronze, $24\" by click, Enter or Space",
+    "then": "E7 keeps aria-pressed=\"false\", the list still has 6 items and \"Total: $144\", and the status reads \"You can select up to 6 seats. Remove one to choose another.\" The same message is visible on screen. No dialog opens and focus stays on E7. If the guest then removes E1 and activates E7, E7 is selected and the summary shows \"6 of 6 seats selected\" and \"Total: $144\".",
+    "wcag": [
+     "2.1.1",
+     "3.3.1",
+     "3.3.3",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S4",
+    "given": "Seats A1 and C1 are selected (\"Total: $84\")",
+    "when": "The guest moves focus to \"Clear selection\" and presses Enter",
+    "then": "All available seats have aria-pressed=\"false\", the list is replaced by \"No seats selected yet.\", the summary shows \"0 of 6 seats selected\" and \"Total: $0\", and the status reads \"Selection cleared. 0 seats selected. Total $0.\" Focus stays on \"Clear selection\", which now has aria-disabled=\"true\" and remains focusable. It also has aria-disabled=\"true\" on initial load, and activating it then changes nothing.",
+    "wcag": [
+     "2.1.1",
+     "2.4.3",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC7",
+    "story": "S5",
+    "given": "No seats are selected",
+    "when": "The guest activates \"Continue\" by click, Enter or Space",
+    "then": "No dialog opens. An element with role=\"alert\" shows \"Select at least one seat to continue.\", the \"Continue\" button's accessible description is that text, and focus stays on \"Continue\". When the guest then selects any available seat, the error text and the button's description are removed. \"Continue\" is never disabled.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.3",
+     "2.1.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC8",
+    "story": "S5",
+    "given": "Seats A1 and C1 are selected and focus is on \"Continue\"",
+    "when": "The guest presses Enter, then Tab and Shift+Tab, then Escape; then presses Enter again and activates \"Back to seats\"",
+    "then": "A modal dialog named \"Review your booking\" opens showing \"The Lantern Voyage · Lantern Theater · 19:30\", \"2 seats\", \"Row A, seat 1, Gold, $48\", \"Row C, seat 1, Silver, $36\" and \"Total: $84\". Its only button is \"Back to seats\", which receives focus on open. Tab and Shift+Tab do not move focus to the page behind, and that content is not reachable by assistive technology. Escape and \"Back to seats\" each close the dialog, return focus to \"Continue\" and keep A1 and C1 selected with \"Total: $84\".",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC9",
+    "story": "S1",
+    "given": "The page is shown at a 320 CSS px wide viewport, with A1 selected, and also with the review dialog open",
+    "when": "Automated accessibility checks and layout measurements run",
+    "then": "axe reports zero violations in both states. The page has no horizontal scrolling and no clipped text or controls. Every seat button and other button is at least 32 by 32 CSS px. Text has at least 4.5:1 contrast, including the content of sold seats. Seat boundaries, the ✓ and × marks and the focus indicator have at least 3:1 contrast. Available seats show G, S or B, selected seats show ✓ and sold seats show ×, so every state can be identified without color.",
+    "wcag": [
+     "1.4.1",
+     "1.4.3",
+     "1.4.10",
+     "1.4.11",
+     "2.5.8"
+    ],
+    "testable_by": "a11y_gate"
+   }
+  ],
+  "out_of_scope": [
+   "Payment, final booking confirmation, confirmation numbers and email receipts",
+   "Choosing other shows, dates or times",
+   "Real-time availability, seat holds, countdown timers and any backend or network calls",
+   "Saving the selection across page reloads",
+   "Accessible or wheelchair seating, companion seats and assistive listening or captioning requests (important follow-up features that need their own spec)",
+   "Best-available or automatic seat suggestions and adjacent-seat rules",
+   "Discounts, taxes, fees, promo codes and currencies other than US dollars",
+   "Map pan or zoom controls, drag selection and custom theater layouts",
+   "Sign-in, guest details and languages other than English"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Show: \"The Lantern Voyage\", Lantern Theater, Harborlight Resort, 19:30",
+    "Gold tier (code G): rows A and B, $48 per seat",
+    "Silver tier (code S): rows C and D, $36 per seat",
+    "Bronze tier (code B): row E, $24 per seat",
+    "Layout: rows A, B, C, D, E with seats 1-8 each (40 seats); row A is nearest the stage",
+    "Row A: seats 4 and 5 sold; 1, 2, 3, 6, 7, 8 available (Gold, $48)",
+    "Row B: seat 1 sold; 2, 3, 4, 5, 6, 7, 8 available (Gold, $48)",
+    "Row C: seats 6 and 7 sold; 1, 2, 3, 4, 5, 8 available (Silver, $36)",
+    "Row D: seat 3 sold; 1, 2, 4, 5, 6, 7, 8 available (Silver, $36)",
+    "Row E: seat 8 sold; 1, 2, 3, 4, 5, 6, 7 available (Bronze, $24)",
+    "Initial state: no seats selected; maximum selection 6"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "A single-screen seat picker at \"/\". It has an h1 and show details, a legend, a visible \"Stage\" label, a 5×8 \"Seat map\" grid with one roving tab stop, a \"Your seats\" summary with Clear selection and Continue, one visible status line, and a \"Review your booking\" dialog. State lives in App, rules are pure functions in seats.ts, and no timers are used (so no toasts).\n\nThe coder must check these against src/kit first, because this plan was written from the kit descriptions, not its source:\n1. LiveRegion renders a visible role=\"status\" element that stays mounted while empty. If it does not, use one plain <p role=\"status\"> instead. Never render two status regions.\n2. Button passes through aria-*, tabIndex, className and onClick.\n3. Dialog adds no extra close button, can focus \"Back to seats\" on open, and hides the background from assistive technology. It must end up with exactly one button, named \"Back to seats\".\n4. AppShell's skip link and any header controls come before the grid in Tab order.\n\nOn point 4: AC3's \"Tab to A1\" from the start of the document cannot be literally true with AppShell's skip link. Tests should use the skip link (Tab, Enter, Tab) or Tab until A1 is reached.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "Choose Lantern Theater seats for the 19:30 show, see the selection and total, and review it in a dialog."
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`. Wraps the page in AppShell with the single h1, show line, \"Select up to 6 seats.\", legend, \"Stage\", SeatMap, BookingSummary, the one status region and the review Dialog. Owns selection, status message, Continue error and dialog-open state. Imports seatpicker.css."
+   },
+   {
+    "path": "src/seats.ts",
+    "purpose": "Fixtures and pure helpers: rows, tiers, sold set, MAX=6, seatName(), listText(), sortSeats(), total(), seatsWord() (\"1 seat\" / \"{n} seats\"), toggleSeat() returning the next selection and message, and nextPosition() for grid key movement."
+   },
+   {
+    "path": "src/SeatMap.tsx",
+    "purpose": "role=\"grid\" \"Seat map\" with 5 rows, rowheaders, gridcells and native seat buttons. Handles roving tabindex and arrow, Home, End and Ctrl+Home/End keys."
+   },
+   {
+    "path": "src/BookingSummary.tsx",
+    "purpose": "h2 \"Your seats\", counter, empty text or \"Selected seats\" list, total, Clear selection and Continue (kit Button), and the Continue error alert."
+   },
+   {
+    "path": "src/seatpicker.css",
+    "purpose": "320px reflow, seat sizing of at least 32×32px, state styles, contrast-safe colors and focus indicator."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Covers initial state (40 seats, 7 sold, empty status), add and remove with ordered list, totals and messages, sold-seat and 7th-seat refusal, roving tabindex and arrow/Home/End movement, Clear selection, the Continue error, and the dialog's content, close and focus return."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Button",
+   "Dialog",
+   "LiveRegion"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Choose your seats",
+    "purpose": "The only h1. Below it are the visible texts \"The Lantern Voyage · Lantern Theater · 19:30\" and \"Select up to 6 seats.\""
+   },
+   {
+    "role": "grid",
+    "name": "Seat map",
+    "purpose": "5 rows (A to E), each with a rowheader holding the row letter and 8 gridcells holding one button each. No column header row. The visible \"Stage\" text precedes it."
+   },
+   {
+    "role": "button",
+    "name": "Row A seat 1, Gold, $48",
+    "purpose": "Available Gold seat and the initial tab stop. aria-pressed false or true; name never changes. Visible \"1\" and \"G\", plus \"✓\" when selected. All available seats follow \"Row {row} seat {n}, {Tier}, ${price}\"."
+   },
+   {
+    "role": "button",
+    "name": "Row A seat 4, Gold, $48, sold out",
+    "purpose": "Sold seat: aria-disabled=\"true\", focusable, no aria-pressed, shows \"4\" and \"×\". Activating it sets status \"Row A seat 4 is sold out.\" Sold seats are A4, A5, B1, C6, C7, D3, E8."
+   },
+   {
+    "role": "button",
+    "name": "Row C seat 1, Silver, $36",
+    "purpose": "Available Silver seat (rows C and D)."
+   },
+   {
+    "role": "button",
+    "name": "Row E seat 1, Bronze, $24",
+    "purpose": "Available Bronze seat (row E)."
+   },
+   {
+    "role": "heading",
+    "name": "Your seats",
+    "purpose": "h2 of the summary. Under it: \"{count} of 6 seats selected\", then \"No seats selected yet.\" or the list, then \"Total: ${total}\"."
+   },
+   {
+    "role": "list",
+    "name": "Selected seats",
+    "purpose": "Present only when seats are selected. Items read \"Row {row}, seat {n}, {Tier}, ${price}\", ordered by row then seat number."
+   },
+   {
+    "role": "button",
+    "name": "Clear selection",
+    "purpose": "Empties the selection and keeps focus. aria-disabled=\"true\" (still focusable, no-op) when the count is 0. Sets status \"Selection cleared. 0 seats selected. Total $0.\""
+   },
+   {
+    "role": "button",
+    "name": "Continue",
+    "purpose": "Never disabled. With 0 seats it shows the error and is described by it; otherwise it opens the review dialog."
+   },
+   {
+    "role": "status",
+    "name": "",
+    "purpose": "The single polite, visible message region (no accessible name), empty on load. Messages: \"Row {row} seat {n} added. {count} seats selected. Total ${total}.\"; the same with \"removed\" (\"1 seat\" for one); sold out; \"You can select up to 6 seats. Remove one to choose another.\"; cleared."
+   },
+   {
+    "role": "alert",
+    "name": "",
+    "purpose": "Rendered only after Continue with 0 seats: \"Select at least one seat to continue.\" Removed when a seat is selected."
+   },
+   {
+    "role": "dialog",
+    "name": "Review your booking",
+    "purpose": "Modal showing \"The Lantern Voyage · Lantern Theater · 19:30\", \"{count} seats\" or \"1 seat\", the ordered seat items and \"Total: ${total}\"."
+   },
+   {
+    "role": "button",
+    "name": "Back to seats",
+    "purpose": "The dialog's only button, focused on open. Closes the dialog, returns focus to Continue and keeps the selection."
+   }
+  ],
+  "data_model": "type Row = 'A'|'B'|'C'|'D'|'E'; type SeatId = `${Row}${number}`.\nTIERS: A,B -> {name:'Gold', code:'G', price:48}; C,D -> {name:'Silver', code:'S', price:36}; E -> {name:'Bronze', code:'B', price:24}.\nSEATS_PER_ROW = 8; SOLD = new Set(['A4','A5','B1','C6','C7','D3','E8']); MAX = 6.\n\nState in App:\n- selected: SeatId[] (kept sorted by row, then seat number)\n- message: {id:number; text:string}, initially {id:0, text:''}. Render the text in <span key={id}> inside the status region so that an identical repeated message (same sold seat, limit reached twice) is announced again.\n- continueError: {shown:boolean; attempt:number}. Key the alert's content by attempt so repeat presses re-announce.\n- reviewOpen: boolean\n\nState in SeatMap: active: {row:number; col:number}, initially {0,0}; updated by key movement and by each button's onFocus, so clicks move the tab stop too.\n\nDerived, never stored: count, total, sorted list.\n\ntoggleSeat(selected, id), checked in this order:\n1. Sold -> unchanged, sold-out message.\n2. Already selected -> remove, \"removed\" message.\n3. count === MAX -> unchanged, limit message.\n4. Otherwise -> add, \"added\" message, and clear continueError.\n\nCompute from the current state in the event handler and call the setters separately. Do not call setters inside another setter's updater, which would double-run in StrictMode.",
+  "keyboard_plan": [
+   "Tab from the document start: AppShell skip link (Enter jumps to main), then any header controls, then the single seat tab stop (A1 initially). The legend, Stage label and rowheaders are not focusable.",
+   "Arrow keys in the grid: Left/Right change seat within a row, Up/Down change row in the same column. No wrapping; at an edge, focus stays. Sold seats are never skipped.",
+   "Home / End: seat 1 / seat 8 of the current row. Ctrl+Home / Ctrl+End: A1 / E8.",
+   "Call preventDefault for every Arrow, Home and End key handled in the grid, including at edges, so the page does not scroll. Ignore Alt and Meta combinations so browser shortcuts still work.",
+   "Roving tabindex: exactly one seat button has tabIndex 0 and the other 39 have -1. Move focus with a container ref and a data-seat attribute lookup.",
+   "Enter or Space on a seat: native button click only (no custom keydown handler, to avoid double toggling). It adds or removes the seat, or reports sold out or the limit. Focus stays on the seat.",
+   "Tab from the grid: Clear selection, then Continue (both always focusable). Shift+Tab from Clear selection returns to the last active seat.",
+   "Enter or Space on Clear selection: clears and keeps focus on the button. Does nothing when nothing is selected.",
+   "Enter or Space on Continue: with 0 seats, shows the error and keeps focus on Continue; otherwise opens the dialog with focus on Back to seats.",
+   "In the dialog: Tab and Shift+Tab stay on Back to seats; Enter or Space on it, or Escape, closes the dialog and returns focus to Continue. Escape does nothing elsewhere."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Tier, selection and sold state conveyed by color alone.",
+    "mitigation": "Visible G/S/B codes, ✓ for selected and × for sold, matching the legend. The accessible name carries tier and sold out; aria-pressed carries selection. Selected also has a heavier border or fill, and the marks remain in forced-colors mode.",
+    "wcag": [
+     "1.4.1",
+     "1.1.1",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Grid semantics lost or wrong: missing row and cell roles, an extra header row, or table elements restyled with CSS.",
+    "mitigation": "Use div elements with explicit role grid, row, rowheader and gridcell, aria-label \"Seat map\", exactly 5 rows, and a native button in each cell. Row A comes first in the DOM, after \"Stage\", so reading order matches the visual order.",
+    "wcag": [
+     "1.3.1",
+     "1.3.2",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "40 tab stops, a lost tab stop after clicking, or a keyboard trap in the grid.",
+    "mitigation": "Roving tabindex kept in step through onFocus. Tab is never intercepted. Sold seats use aria-disabled, not disabled, so arrow movement never lands on an unfocusable cell.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "At 320px, 8 seats plus the row letter overflow, or seats shrink below 32px; kit button padding or min-width makes it worse.",
+    "mitigation": "Each row uses grid-template-columns: 1rem repeat(8, minmax(32px, 1fr)) with 2px gaps (286px total), box-sizing border-box, zero seat padding and small side padding around the map so it fits within the AppShell gutters. Seats are at least 44px tall, with number and marks on two lines so \"G✓\" is not clipped. Verify there is no horizontal scroll with A1 selected.",
+    "wcag": [
+     "1.4.10",
+     "2.5.8",
+     "1.4.4"
+    ]
+   },
+   {
+    "risk": "Low contrast on grayed sold seats, aria-disabled Clear selection, borders, marks or focus ring; focus ring hidden by neighboring seats.",
+    "mitigation": "No opacity for graying. Sold: #444 text on #e6e6e6 with a #595959 border. Seat borders are at least 3:1 against the page. Selected: white on a dark fill. Disabled-looking Clear keeps at least 4.5:1 text. Focus: 3px high-contrast outline with a contrasting inner ring, position:relative and z-index on :focus-visible, no overflow:hidden, no sticky overlays.",
+    "wcag": [
+     "1.4.3",
+     "1.4.11",
+     "2.4.7",
+     "2.4.11"
+    ]
+   },
+   {
+    "risk": "Changes to selection and total go unannounced, repeated messages stay silent, or duplicate live regions announce twice.",
+    "mitigation": "One status region mounted from load, with content re-keyed per message. The counter and total are not live. No toasts and no timers, so messages persist, which also makes the limit message visible on screen.",
+    "wcag": [
+     "4.1.3",
+     "3.3.1",
+     "3.3.3"
+    ]
+   },
+   {
+    "risk": "Continue error not associated with the button or not announced.",
+    "mitigation": "Render a role=\"alert\" element with an id only while the error applies, set aria-describedby on Continue to that id only then, and remove both on the next successful seat selection. Never disable Continue.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "The dialog leaks focus or screen-reader access to the page, gains a second close button, or fails to restore focus.",
+    "mitigation": "Use the kit Dialog and confirm the points listed in the summary. If it does not hide the background, make the content outside it inert while open (the dialog must not sit inside the inert subtree), and remove inert before focus returns to Continue.",
+    "wcag": [
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Focused Clear selection disappears or becomes unfocusable after clearing.",
+    "mitigation": "Always render it and use aria-disabled with a guarded handler instead of the disabled attribute.",
+    "wcag": [
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "The selected-seat list loses list semantics when bullets are removed, or users forget their choices.",
+    "mitigation": "A persistent ul with role=\"list\" and aria-label \"Selected seats\", in row and seat order, plus one-action Clear and toggling a seat to undo.",
+    "wcag": [
+     "1.3.1",
+     "3.3.4"
+    ]
+   },
+   {
+    "risk": "Speech-input users see only \"1 G\" on a seat whose name starts with the row and seat.",
+    "mitigation": "Keep the spec's exact names, keep the row letter visible as the rowheader, and show the seat number and tier code so the visible cues match the name's parts. This is a known limit for label-in-name in compact seat grids.",
+    "wcag": [
+     "2.5.3"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\nlet unmountPrevious: (() => void) | undefined;\n\nfunction setup() {\n  unmountPrevious?.();\n  const user = userEvent.setup();\n  unmountPrevious = render(<App />).unmount;\n  return user;\n}\n\nconst clean = (value: string | null | undefined) => (value ?? '').replace(/\\s+/g, ' ').trim();\nconst pageText = () => clean(document.body.textContent);\n\nfunction seat(row: string, n: number) {\n  return screen.getByRole('button', { name: new RegExp(`row ${row} seat ${n},`, 'i') });\n}\n\n// Allows a short delay (under 1 s) before a live region is updated.\nasync function expectStatus(pattern: RegExp) {\n  for (let i = 0; i < 20; i++) {\n    if (pattern.test(clean(screen.getByRole('status').textContent))) break;\n    await new Promise((resolve) => setTimeout(resolve, 25));\n  }\n  expect(clean(screen.getByRole('status').textContent)).toMatch(pattern);\n}\n\nasync function tabTo(user: ReturnType<typeof userEvent.setup>, target: HTMLElement) {\n  for (let i = 0; i < 60 && document.activeElement !== target; i++) {\n    await user.tab();\n  }\n  expect(document.activeElement).toBe(target);\n}\n\nfunction selectedItems() {\n  const list = screen.getByRole('list', { name: /selected seats/i });\n  return within(list).getAllByRole('listitem').map((item) => clean(item.textContent));\n}\n\ndescribe('Lantern Theater seat picker', () => {\n  it('AC1: shows the heading, 40-seat map with 7 sold seats and an empty summary on load', () => {\n    setup();\n\n    expect(screen.getByRole('heading', { level: 1, name: /choose your seats/i })).toBeTruthy();\n    expect(pageText()).toMatch(/the lantern voyage.*lantern theater.*19:30/i);\n    expect(pageText()).toMatch(/select up to 6 seats/i);\n    expect(pageText()).toMatch(/stage/i);\n\n    const grid = screen.getByRole('grid', { name: /seat map/i });\n    const buttons = within(grid).getAllByRole('button');\n    expect(buttons.length).toBe(40);\n    expect(buttons.filter((b) => b.getAttribute('aria-disabled') === 'true').length).toBe(7);\n    expect(buttons.filter((b) => b.getAttribute('aria-pressed') === 'false').length).toBe(33);\n\n    for (const id of ['a 4', 'a 5', 'b 1', 'c 6', 'c 7', 'd 3', 'e 8']) {\n      const [row, n] = id.split(' ');\n      const sold = within(grid).getByRole('button', {\n        name: new RegExp(`row ${row} seat ${n},.*sold out$`, 'i'),\n      });\n      expect(sold.getAttribute('aria-disabled')).toBe('true');\n    }\n\n    expect(screen.getByRole('button', { name: /row a seat 1, gold, \\$48/i })).toBeTruthy();\n    expect(screen.getByRole('button', { name: /row c seat 1, silver, \\$36/i })).toBeTruthy();\n    expect(screen.getByRole('button', { name: /row e seat 1, bronze, \\$24/i })).toBeTruthy();\n\n    expect(pageText()).toMatch(/0 of 6 seats selected/i);\n    expect(pageText()).toMatch(/no seats selected yet/i);\n    expect(pageText()).toMatch(/total: ?\\$0/i);\n    expect(clean(screen.getByRole('status').textContent)).toBe('');\n  });\n\n  it('AC2: keeps the selected list ordered and announces additions and removals', async () => {\n    const user = setup();\n\n    await user.click(seat('c', 1));\n    await user.click(seat('a', 1));\n    await user.click(seat('e', 1));\n\n    let items = selectedItems();\n    expect(items.length).toBe(3);\n    expect(items[0]).toMatch(/row a, seat 1, gold, \\$48/i);\n    expect(items[1]).toMatch(/row c, seat 1, silver, \\$36/i);\n    expect(items[2]).toMatch(/row e, seat 1, bronze, \\$24/i);\n    expect(pageText()).toMatch(/3 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$108/i);\n    await expectStatus(/row e seat 1 added\\. 3 seats selected\\. total \\$108/i);\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(seat('c', 1).textContent).toContain('\\u2713');\n\n    await user.click(seat('c', 1));\n\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('false');\n    items = selectedItems();\n    expect(items.length).toBe(2);\n    expect(items.join(' ')).not.toMatch(/row c/i);\n    expect(pageText()).toMatch(/2 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$72/i);\n    await expectStatus(/row c seat 1 removed\\. 2 seats selected\\. total \\$72/i);\n  });\n\n  it('AC3: supports grid navigation and selection with the keyboard only', async () => {\n    const user = setup();\n    const expectSingleTabStop = () => {\n      const buttons = within(screen.getByRole('grid', { name: /seat map/i })).getAllByRole('button');\n      expect(buttons.filter((b) => b.getAttribute('tabindex') === '0').length).toBe(1);\n      expect(buttons.filter((b) => b.getAttribute('tabindex') === '-1').length).toBe(39);\n    };\n\n    expectSingleTabStop();\n    await tabTo(user, seat('a', 1));\n\n    await user.keyboard('{ArrowLeft}');\n    expect(document.activeElement).toBe(seat('a', 1));\n    await user.keyboard('{ArrowUp}');\n    expect(document.activeElement).toBe(seat('a', 1));\n\n    const moves: Array<[string, string, number]> = [\n      ['{ArrowRight}', 'a', 2],\n      ['{ArrowDown}', 'b', 2],\n      ['{End}', 'b', 8],\n      ['{Home}', 'b', 1],\n      ['{Control>}{End}{/Control}', 'e', 8],\n      ['{Control>}{Home}{/Control}', 'a', 1],\n    ];\n    for (const [keys, row, n] of moves) {\n      await user.keyboard(keys);\n      expect(document.activeElement).toBe(seat(row, n));\n      expectSingleTabStop();\n    }\n\n    await user.keyboard('{Enter}');\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(pageText()).toMatch(/total: ?\\$48/i);\n    await user.keyboard(' ');\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('false');\n    expect(pageText()).toMatch(/total: ?\\$0/i);\n    await user.keyboard('{Enter}');\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('true');\n\n    await user.tab();\n    expect(document.activeElement).toBe(screen.getByRole('button', { name: /clear selection/i }));\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(seat('a', 1));\n  });\n\n  it('AC4: a sold seat is focusable but cannot be selected', async () => {\n    const user = setup();\n\n    await user.click(seat('a', 3));\n    await user.keyboard('{ArrowRight}');\n    const sold = seat('a', 4);\n    expect(document.activeElement).toBe(sold);\n    expect(sold.textContent).toContain('\\u00d7');\n\n    await user.keyboard('{Enter}');\n    await user.keyboard(' ');\n    await user.click(sold);\n\n    const items = selectedItems();\n    expect(items.length).toBe(1);\n    expect(items[0]).toMatch(/row a, seat 3, gold, \\$48/i);\n    expect(pageText()).toMatch(/1 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$48/i);\n    await expectStatus(/row a seat 4 is sold out/i);\n  });\n\n  it('AC5: refuses a seventh seat with a message and allows it after one is removed', async () => {\n    const user = setup();\n\n    for (let n = 1; n <= 6; n++) {\n      await user.click(seat('e', n));\n    }\n    expect(pageText()).toMatch(/6 of 6 seats selected/i);\n\n    const seventh = seat('e', 7);\n    await user.click(seventh);\n    await user.keyboard('{Enter}');\n\n    expect(seventh.getAttribute('aria-pressed')).toBe('false');\n    expect(selectedItems().length).toBe(6);\n    expect(pageText()).toMatch(/total: ?\\$144/i);\n    await expectStatus(/you can select up to 6 seats\\. remove one to choose another/i);\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(seventh);\n\n    await user.click(seat('e', 1));\n    await user.click(seat('e', 7));\n\n    expect(seat('e', 7).getAttribute('aria-pressed')).toBe('true');\n    expect(pageText()).toMatch(/6 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$144/i);\n  });\n\n  it('AC6: Clear selection empties the selection from the keyboard and keeps focus', async () => {\n    const user = setup();\n    const clear = screen.getByRole('button', { name: /clear selection/i });\n    expect(clear.getAttribute('aria-disabled')).toBe('true');\n\n    await user.click(clear);\n    expect(clean(screen.getByRole('status').textContent)).toBe('');\n\n    await user.click(seat('a', 1));\n    await user.click(seat('c', 1));\n    expect(pageText()).toMatch(/total: ?\\$84/i);\n\n    await tabTo(user, clear);\n    await user.keyboard('{Enter}');\n\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('false');\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('false');\n    expect(screen.queryByRole('list', { name: /selected seats/i })).toBeNull();\n    expect(pageText()).toMatch(/no seats selected yet/i);\n    expect(pageText()).toMatch(/0 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$0/i);\n    await expectStatus(/selection cleared\\. 0 seats selected\\. total \\$0/i);\n    expect(document.activeElement).toBe(clear);\n    expect(clear.getAttribute('aria-disabled')).toBe('true');\n  });\n\n  it('AC7: Continue with no seats shows an error that describes the button', async () => {\n    const user = setup();\n    const proceed = screen.getByRole('button', { name: /continue/i });\n\n    await tabTo(user, proceed);\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    const alert = await screen.findByRole('alert');\n    expect(clean(alert.textContent)).toMatch(/select at least one seat to continue/i);\n    const description = (proceed.getAttribute('aria-describedby') ?? '')\n      .split(/\\s+/)\n      .map((id) => document.getElementById(id)?.textContent ?? '')\n      .join(' ');\n    expect(clean(description)).toMatch(/select at least one seat to continue/i);\n    expect(document.activeElement).toBe(proceed);\n    expect(proceed.hasAttribute('disabled')).toBe(false);\n    expect(proceed.getAttribute('aria-disabled')).not.toBe('true');\n\n    await user.click(seat('a', 1));\n\n    expect(pageText()).not.toMatch(/select at least one seat to continue/i);\n    const describedAfter = (proceed.getAttribute('aria-describedby') ?? '')\n      .split(/\\s+/)\n      .map((id) => document.getElementById(id)?.textContent ?? '')\n      .join(' ');\n    expect(describedAfter).not.toMatch(/select at least one seat/i);\n  });\n\n  it('AC8: Continue opens the review dialog and Back to seats returns focus and keeps seats', async () => {\n    const user = setup();\n\n    await user.click(seat('c', 1));\n    await user.click(seat('a', 1));\n    const proceed = screen.getByRole('button', { name: /continue/i });\n    await tabTo(user, proceed);\n    await user.keyboard('{Enter}');\n\n    const dialog = await screen.findByRole('dialog', { name: /review your booking/i });\n    const text = clean(dialog.textContent);\n    expect(text).toMatch(/the lantern voyage.*lantern theater.*19:30/i);\n    expect(text).toMatch(/2 seats/i);\n    expect(text).toMatch(/row a, seat 1, gold, \\$48.*row c, seat 1, silver, \\$36/i);\n    expect(text).toMatch(/total: ?\\$84/i);\n\n    const buttons = within(dialog).getAllByRole('button');\n    expect(buttons.length).toBe(1);\n    const back = within(dialog).getByRole('button', { name: /back to seats/i });\n    expect(document.activeElement).toBe(back);\n\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(proceed);\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(pageText()).toMatch(/total: ?\\$84/i);\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": ".legend {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.5rem 1.25rem;\n  padding: 0;\n  list-style: none;\n  font-weight: 600;\n}\n\n.stage {\n  max-width: 29rem;\n  margin: 1rem auto 0.75rem;\n  padding: 0.25rem;\n  border: 2px solid var(--hl-ink-muted);\n  border-radius: 0 0 50% 50% / 0 0 100% 100%;\n  text-align: center;\n  font-weight: 700;\n}\n\n.seat-map {\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n}\n\n.seat-row {\n  display: grid;\n  grid-template-columns: 1rem repeat(8, minmax(32px, 3.25rem));\n  justify-content: center;\n  align-items: center;\n  gap: 2px;\n}\n\n.seat-row__letter {\n  font-weight: 700;\n  text-align: center;\n}\n\n.seat-cell {\n  display: flex;\n  min-width: 0;\n}\n\n.seat {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  width: 100%;\n  min-width: 32px;\n  min-height: 44px;\n  padding: 0;\n  font: inherit;\n  font-size: 0.8125rem;\n  font-weight: 700;\n  line-height: 1.2;\n  color: var(--hl-ink);\n  background: var(--hl-surface);\n  border: 2px solid var(--hl-ink-muted);\n  border-radius: 6px;\n  cursor: pointer;\n}\n\n.seat[aria-pressed='true'] {\n  color: var(--hl-surface);\n  background: var(--hl-ink);\n  border: 4px double var(--hl-surface);\n  box-shadow: 0 0 0 1px var(--hl-ink);\n}\n\n.seat--sold {\n  color: var(--hl-ink-muted);\n  background: #e6e6e6;\n  border-style: dashed;\n  cursor: not-allowed;\n}\n\n.seat:focus-visible {\n  position: relative;\n  z-index: 1;\n  outline: 3px solid var(--hl-focus);\n  outline-offset: 1px;\n}\n\n.status {\n  min-height: 3rem;\n  margin-top: 0.75rem;\n  font-weight: 600;\n}\n\n.summary__total {\n  font-size: 1.125rem;\n  font-weight: 700;\n}\n\n.summary__error {\n  color: var(--hl-danger);\n  font-weight: 600;\n}\n\n.summary__actions {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.75rem;\n}\n\n/* Looks unavailable without fading the text below 4.5:1. */\n.summary__actions .hl-btn[aria-disabled='true'] {\n  opacity: 1;\n  color: var(--hl-ink-muted);\n  border: 2px dashed var(--hl-ink-muted);\n}\n\n/* The dialog's close button: show \"Back to seats\" instead of the icon. */\n.hl-dialog__header {\n  flex-direction: column;\n}\n\n.hl-dialog__header .hl-btn span {\n  display: none;\n}\n\n.hl-dialog__header .hl-btn::after {\n  content: 'Back to seats';\n}\n\n@media (max-width: 400px) {\n  .theater {\n    margin-inline: -0.75rem;\n  }\n}\n",
+  "src/App.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from './App';\n\nconst seat = (name: string) => screen.getByRole('button', { name });\n\ndescribe('seat picker', () => {\n  it('starts with 40 seats, 7 sold, and an empty status', () => {\n    render(<App />);\n    const seats = within(screen.getByRole('grid', { name: 'Seat map' })).getAllByRole('button');\n    expect(seats).toHaveLength(40);\n    expect(seats.filter((s) => s.getAttribute('aria-disabled') === 'true')).toHaveLength(7);\n    expect(screen.getByRole('status')).toBeEmptyDOMElement();\n    expect(screen.getByText('Total: $0')).toBeInTheDocument();\n  });\n\n  it('adds seats in row order and refuses a sold seat', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.click(seat('Row C seat 1, Silver, $36'));\n    await user.click(seat('Row A seat 1, Gold, $48'));\n    const items = within(screen.getByRole('list', { name: 'Selected seats' })).getAllByRole('listitem');\n    expect(items.map((li) => li.textContent)).toEqual(['Row A, seat 1, Gold, $48', 'Row C, seat 1, Silver, $36']);\n    expect(screen.getByRole('status')).toHaveTextContent('Row A seat 1 added. 2 seats selected. Total $84.');\n    await user.click(seat('Row A seat 4, Gold, $48, sold out'));\n    expect(screen.getByRole('status')).toHaveTextContent('Row A seat 4 is sold out.');\n    expect(screen.getByText('Total: $84')).toBeInTheDocument();\n  });\n\n  it('limits the selection to 6 and clears it', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    for (let n = 1; n <= 7; n += 1) await user.click(seat(`Row E seat ${n}, Bronze, $24`));\n    expect(seat('Row E seat 7, Bronze, $24')).toHaveAttribute('aria-pressed', 'false');\n    expect(screen.getByRole('status')).toHaveTextContent('You can select up to 6 seats. Remove one to choose another.');\n    await user.click(seat('Clear selection'));\n    expect(screen.getByText('No seats selected yet.')).toBeInTheDocument();\n    expect(seat('Clear selection')).toHaveFocus();\n    expect(seat('Clear selection')).toHaveAttribute('aria-disabled', 'true');\n  });\n\n  it('keeps one tab stop and moves it with the arrow keys', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    seat('Row A seat 1, Gold, $48').focus();\n    await user.keyboard('{ArrowLeft}{ArrowUp}');\n    expect(seat('Row A seat 1, Gold, $48')).toHaveFocus();\n    await user.keyboard('{ArrowRight}{ArrowDown}{End}');\n    expect(seat('Row B seat 8, Gold, $48')).toHaveFocus();\n    await user.keyboard('{Control>}{End}{/Control}');\n    expect(seat('Row E seat 8, Bronze, $24, sold out')).toHaveFocus();\n    const seats = within(screen.getByRole('grid')).getAllByRole('button');\n    expect(seats.filter((s) => s.tabIndex === 0)).toHaveLength(1);\n  });\n\n  it('shows an error on empty Continue, then reviews and returns', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.click(seat('Continue'));\n    expect(screen.getByRole('alert')).toHaveTextContent('Select at least one seat to continue.');\n    expect(seat('Continue')).toHaveAccessibleDescription('Select at least one seat to continue.');\n    await user.click(seat('Row A seat 1, Gold, $48'));\n    expect(screen.queryByRole('alert')).not.toBeInTheDocument();\n\n    await user.click(seat('Continue'));\n    const dialog = screen.getByRole('dialog', { name: 'Review your booking' });\n    expect(within(dialog).getByText('1 seat')).toBeInTheDocument();\n    expect(within(dialog).getAllByRole('button')).toHaveLength(1);\n    expect(within(dialog).getByRole('button', { name: 'Back to seats' })).toHaveFocus();\n    await user.keyboard('{Escape}');\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(seat('Continue')).toHaveFocus();\n  });\n});\n",
+  "src/App.tsx": "import { useEffect, useRef, useState } from 'react';\nimport { AppShell, Dialog, LiveRegion } from './kit';\nimport { BookingSummary } from './BookingSummary';\nimport { MAX_SEATS, SHOW_LINE, type SeatId } from './data';\nimport { SeatMap } from './SeatMap';\nimport { listText, seatsWord, toggleSeat, total } from './seats';\nimport './app.css';\n\nexport function App() {\n  const [selected, setSelected] = useState<SeatId[]>([]);\n  // The id changes with every message so that a repeated message is announced again.\n  const [message, setMessage] = useState({ id: 0, text: '' });\n  const [errorAttempt, setErrorAttempt] = useState(0);\n  const [reviewOpen, setReviewOpen] = useState(false);\n  const continueRef = useRef<HTMLButtonElement>(null);\n  const wasOpen = useRef(false);\n\n  // The page is inert while the dialog is open, so return focus once it is interactive again.\n  useEffect(() => {\n    if (wasOpen.current && !reviewOpen) continueRef.current?.focus();\n    wasOpen.current = reviewOpen;\n  }, [reviewOpen]);\n\n  function announce(text: string) {\n    setMessage((previous) => ({ id: previous.id + 1, text }));\n  }\n\n  function handleToggle(id: SeatId) {\n    const result = toggleSeat(selected, id);\n    setSelected(result.selected);\n    announce(result.message);\n    if (result.added) setErrorAttempt(0);\n  }\n\n  function handleClear() {\n    if (selected.length === 0) return;\n    setSelected([]);\n    announce('Selection cleared. 0 seats selected. Total $0.');\n  }\n\n  function handleContinue() {\n    if (selected.length === 0) {\n      setErrorAttempt((attempt) => attempt + 1);\n      continueRef.current?.focus();\n      return;\n    }\n    continueRef.current?.focus();\n    setReviewOpen(true);\n  }\n\n  return (\n    <>\n      <div inert={reviewOpen}>\n        <AppShell title=\"Harborlight Resort\">\n          <h1>Choose your seats</h1>\n          <p>{SHOW_LINE}</p>\n          <p>{`Select up to ${MAX_SEATS} seats.`}</p>\n          <ul className=\"legend\" role=\"list\" aria-label=\"Seat legend\">\n            <li>G Gold $48</li>\n            <li>S Silver $36</li>\n            <li>B Bronze $24</li>\n            <li>✓ Selected</li>\n            <li>× Sold out</li>\n          </ul>\n          <div className=\"theater\">\n            <p className=\"stage\">Stage</p>\n            <SeatMap selected={selected} onToggle={handleToggle} />\n          </div>\n          <div className=\"status\">\n            <LiveRegion>{message.text && <span key={message.id}>{message.text}</span>}</LiveRegion>\n          </div>\n          <BookingSummary\n            selected={selected}\n            errorAttempt={errorAttempt}\n            continueRef={continueRef}\n            onClear={handleClear}\n            onContinue={handleContinue}\n          />\n        </AppShell>\n      </div>\n      {/* The kit's close button is the dialog's only button; app.css shows its name as visible text. */}\n      <Dialog open={reviewOpen} onClose={() => setReviewOpen(false)} title=\"Review your booking\" closeLabel=\"Back to seats\">\n        <p>{SHOW_LINE}</p>\n        <p>{seatsWord(selected.length)}</p>\n        <ul role=\"list\" aria-label=\"Seats to book\">\n          {selected.map((id) => (\n            <li key={id}>{listText(id)}</li>\n          ))}\n        </ul>\n        <p className=\"summary__total\">{`Total: $${total(selected)}`}</p>\n      </Dialog>\n    </>\n  );\n}\n",
+  "src/BookingSummary.tsx": "import { useId, type Ref } from 'react';\nimport { MAX_SEATS, type SeatId } from './data';\nimport { listText, total } from './seats';\nimport { Button } from './kit';\n\nexport interface BookingSummaryProps {\n  selected: SeatId[];\n  /** 0 when there is no error; otherwise counts attempts so repeats are announced again. */\n  errorAttempt: number;\n  continueRef: Ref<HTMLButtonElement>;\n  onClear: () => void;\n  onContinue: () => void;\n}\n\nexport function BookingSummary({ selected, errorAttempt, continueRef, onClear, onContinue }: BookingSummaryProps) {\n  const headingId = useId();\n  const errorId = useId();\n  const hasError = errorAttempt > 0;\n\n  return (\n    <section className=\"summary\" aria-labelledby={headingId}>\n      <h2 id={headingId}>Your seats</h2>\n      <p>{`${selected.length} of ${MAX_SEATS} seats selected`}</p>\n      {selected.length === 0 ? (\n        <p>No seats selected yet.</p>\n      ) : (\n        <ul role=\"list\" aria-label=\"Selected seats\">\n          {selected.map((id) => (\n            <li key={id}>{listText(id)}</li>\n          ))}\n        </ul>\n      )}\n      <p className=\"summary__total\">{`Total: $${total(selected)}`}</p>\n      {hasError && (\n        <p id={errorId} role=\"alert\" className=\"summary__error\">\n          <span key={errorAttempt}>Select at least one seat to continue.</span>\n        </p>\n      )}\n      <div className=\"summary__actions\">\n        <Button variant=\"secondary\" aria-disabled={selected.length === 0 ? true : undefined} onClick={onClear}>\n          Clear selection\n        </Button>\n        <Button ref={continueRef} aria-describedby={hasError ? errorId : undefined} onClick={onContinue}>\n          Continue\n        </Button>\n      </div>\n    </section>\n  );\n}\n",
+  "src/data.ts": "// Synthetic fixtures for the Lantern Theater evening show.\nexport type Row = 'A' | 'B' | 'C' | 'D' | 'E';\nexport type SeatId = `${Row}${number}`;\n\nexport interface Tier {\n  name: 'Gold' | 'Silver' | 'Bronze';\n  code: 'G' | 'S' | 'B';\n  price: number;\n}\n\nconst GOLD: Tier = { name: 'Gold', code: 'G', price: 48 };\nconst SILVER: Tier = { name: 'Silver', code: 'S', price: 36 };\nconst BRONZE: Tier = { name: 'Bronze', code: 'B', price: 24 };\n\nexport const SHOW_LINE = 'The Lantern Voyage · Lantern Theater · 19:30';\nexport const ROWS: readonly Row[] = ['A', 'B', 'C', 'D', 'E'];\nexport const TIERS: Record<Row, Tier> = { A: GOLD, B: GOLD, C: SILVER, D: SILVER, E: BRONZE };\nexport const SEATS_PER_ROW = 8;\nexport const SOLD: ReadonlySet<SeatId> = new Set<SeatId>(['A4', 'A5', 'B1', 'C6', 'C7', 'D3', 'E8']);\nexport const MAX_SEATS = 6;\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './kit/tokens.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/SeatMap.tsx": "import { useRef, useState, type KeyboardEvent } from 'react';\nimport { ROWS, SEATS_PER_ROW, SOLD, TIERS, type SeatId } from './data';\nimport { nextPosition, seatName, type Position } from './seats';\n\nexport interface SeatMapProps {\n  selected: SeatId[];\n  onToggle: (id: SeatId) => void;\n}\n\nconst COLUMNS = Array.from({ length: SEATS_PER_ROW }, (_, i) => i);\n\nexport function SeatMap({ selected, onToggle }: SeatMapProps) {\n  // The one seat that is in the Tab order (roving tabindex).\n  const [active, setActive] = useState<Position>({ row: 0, col: 0 });\n  const gridRef = useRef<HTMLDivElement>(null);\n\n  function handleKeyDown(e: KeyboardEvent<HTMLDivElement>) {\n    if (e.altKey || e.metaKey) return;\n    const next = nextPosition(active, e.key, e.ctrlKey);\n    if (!next) return;\n    e.preventDefault();\n    setActive(next);\n    gridRef.current?.querySelector<HTMLElement>(`[data-seat=\"${ROWS[next.row]}${next.col + 1}\"]`)?.focus();\n  }\n\n  return (\n    <div ref={gridRef} role=\"grid\" aria-label=\"Seat map\" className=\"seat-map\" onKeyDown={handleKeyDown}>\n      {ROWS.map((row, rowIndex) => (\n        <div role=\"row\" className=\"seat-row\" key={row}>\n          <div role=\"rowheader\" className=\"seat-row__letter\">\n            {row}\n          </div>\n          {COLUMNS.map((col) => {\n            const id: SeatId = `${row}${col + 1}`;\n            const sold = SOLD.has(id);\n            const isSelected = selected.includes(id);\n            return (\n              <div role=\"gridcell\" className=\"seat-cell\" key={id}>\n                <button\n                  type=\"button\"\n                  className={`seat${sold ? ' seat--sold' : ''}`}\n                  data-seat={id}\n                  aria-label={seatName(id)}\n                  aria-pressed={sold ? undefined : isSelected}\n                  aria-disabled={sold ? true : undefined}\n                  tabIndex={active.row === rowIndex && active.col === col ? 0 : -1}\n                  onFocus={() => setActive({ row: rowIndex, col })}\n                  onClick={(e) => {\n                    // Some browsers do not focus a button on click.\n                    e.currentTarget.focus();\n                    onToggle(id);\n                  }}\n                >\n                  <span className=\"seat__number\">{col + 1}</span>\n                  <span className=\"seat__mark\">{sold ? '×' : `${TIERS[row].code}${isSelected ? '✓' : ''}`}</span>\n                </button>\n              </div>\n            );\n          })}\n        </div>\n      ))}\n    </div>\n  );\n}\n",
+  "src/seats.ts": "import { MAX_SEATS, ROWS, SEATS_PER_ROW, SOLD, TIERS, type Row, type SeatId } from './data';\n\nexport interface Position {\n  row: number;\n  col: number;\n}\n\nexport interface ToggleResult {\n  selected: SeatId[];\n  message: string;\n  added: boolean;\n}\n\nconst rowOf = (id: SeatId) => id[0] as Row;\nconst numberOf = (id: SeatId) => Number(id.slice(1));\n\nexport function seatName(id: SeatId): string {\n  const tier = TIERS[rowOf(id)];\n  const sold = SOLD.has(id) ? ', sold out' : '';\n  return `Row ${rowOf(id)} seat ${numberOf(id)}, ${tier.name}, $${tier.price}${sold}`;\n}\n\nexport function listText(id: SeatId): string {\n  const tier = TIERS[rowOf(id)];\n  return `Row ${rowOf(id)}, seat ${numberOf(id)}, ${tier.name}, $${tier.price}`;\n}\n\nexport function sortSeats(ids: SeatId[]): SeatId[] {\n  return [...ids].sort((a, b) => rowOf(a).localeCompare(rowOf(b)) || numberOf(a) - numberOf(b));\n}\n\nexport function total(ids: SeatId[]): number {\n  return ids.reduce((sum, id) => sum + TIERS[rowOf(id)].price, 0);\n}\n\nexport function seatsWord(count: number): string {\n  return count === 1 ? '1 seat' : `${count} seats`;\n}\n\nexport function toggleSeat(selected: SeatId[], id: SeatId): ToggleResult {\n  const label = `Row ${rowOf(id)} seat ${numberOf(id)}`;\n  if (SOLD.has(id)) return { selected, added: false, message: `${label} is sold out.` };\n\n  const removing = selected.includes(id);\n  if (!removing && selected.length >= MAX_SEATS) {\n    return { selected, added: false, message: `You can select up to ${MAX_SEATS} seats. Remove one to choose another.` };\n  }\n\n  const next = removing ? selected.filter((seat) => seat !== id) : sortSeats([...selected, id]);\n  return {\n    selected: next,\n    added: !removing,\n    message: `${label} ${removing ? 'removed' : 'added'}. ${seatsWord(next.length)} selected. Total $${total(next)}.`,\n  };\n}\n\n/** Returns the new grid position for a movement key, or null if the key does not move. No wrapping. */\nexport function nextPosition({ row, col }: Position, key: string, ctrl: boolean): Position | null {\n  const lastRow = ROWS.length - 1;\n  const lastCol = SEATS_PER_ROW - 1;\n  switch (key) {\n    case 'ArrowLeft':\n      return { row, col: Math.max(0, col - 1) };\n    case 'ArrowRight':\n      return { row, col: Math.min(lastCol, col + 1) };\n    case 'ArrowUp':\n      return { row: Math.max(0, row - 1), col };\n    case 'ArrowDown':\n      return { row: Math.min(lastRow, row + 1), col };\n    case 'Home':\n      return { row: ctrl ? 0 : row, col: 0 };\n    case 'End':\n      return { row: ctrl ? lastRow : row, col: lastCol };\n    default:\n      return null;\n  }\n}\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 78,
+  "verified": true,
+  "head": "bce6729cfd38914dc6b80c0918c8d022c7043ec3bb8b5186b0b31a3b288d4404",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

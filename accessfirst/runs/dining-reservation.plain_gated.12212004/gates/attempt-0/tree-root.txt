@@ -1,0 +1,58 @@
+- RootWebArea "Harborlight Resort"
+  - main
+    - paragraph
+      - text "Harborlight Resort"
+    - heading "Reserve a table" [level=1]
+      - text "Reserve a table"
+    - form
+      - LabelText
+        - text "Restaurant"
+      - combobox "Restaurant" [expanded=false]
+        - MenuListPopup
+          - option "Select a restaurant"
+          - option "Lantern Grill"
+          - option "Tidepool Table"
+          - option "Saltmarsh Pantry"
+      - LabelText
+        - text "Date"
+      - combobox "Date" [expanded=false]
+        - MenuListPopup
+          - option "Select a date"
+          - option "Friday, January 8, 2027"
+          - option "Saturday, January 9, 2027"
+          - option "Sunday, January 10, 2027"
+      - LabelText
+        - text "Party size"
+      - paragraph
+        - text "Enter a number from 1 to 8."
+      - textbox "Party size"
+      - text "Time"
+      - radiogroup "Time"
+        - paragraph
+          - text "Choose a restaurant, date and party size to see available times."
+      - status
+      - group "Dietary and accessibility needs"
+        - Legend
+          - text "Dietary and accessibility needs"
+        - LabelText
+          - checkbox "Wheelchair-accessible table" [checked=false]
+          - text "Wheelchair-accessible table"
+        - LabelText
+          - checkbox "Allergen-free kitchen" [checked=false]
+          - text "Allergen-free kitchen"
+        - LabelText
+          - checkbox "Vegetarian menu" [checked=false]
+          - text "Vegetarian menu"
+        - LabelText
+          - checkbox "High chair" [checked=false]
+          - text "High chair"
+        - LabelText
+          - checkbox "Quiet seating area" [checked=false]
+          - text "Quiet seating area"
+      - LabelText
+        - text "Other notes (optional)"
+      - paragraph
+        - text "Up to 200 characters."
+      - textbox "Other notes (optional)"
+      - button "Reserve table"
+        - text "Reserve table"

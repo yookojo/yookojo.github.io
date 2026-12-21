@@ -1,0 +1,93 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1020,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "a",
+            "role": null,
+            "name": "Skip to main content",
+            "focus_visible": true,
+            "rect": {
+              "x": 8,
+              "y": 8,
+              "w": 179,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "button",
+            "role": null,
+            "name": "Pause updates",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 210,
+              "w": 140,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 336,
+              "y": 220,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 564,
+              "y": 231,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 5,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 4,
+          "composite_members": 1,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 4,
+          "expected": 4,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

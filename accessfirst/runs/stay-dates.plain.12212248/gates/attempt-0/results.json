@@ -1,0 +1,433 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": false,
+  "enforced": true,
+  "duration_ms": 609,
+  "findings": [
+   {
+    "id": "TSC-TS2305",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "src/App.tsx:9:3",
+    "message": "Module '\"./data\"' has no exported member 'MONTHS'.",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 1
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": false,
+  "enforced": true,
+  "duration_ms": 1000,
+  "findings": [
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "DatePicker.test.tsx",
+    "message": "Stay date picker renders initial state: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "DatePicker.test.tsx",
+    "message": "Stay date picker selects a stay with the keyboard: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "DatePicker.test.tsx",
+    "message": "Stay date picker shows an error for bad typed dates: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "DatePicker.test.tsx",
+    "message": "Stay date picker rejects a sold-out check-in and a stay over sold-out nights: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "DatePicker.test.tsx",
+    "message": "Stay date picker changes month with PageDown and disables Next in April: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 5,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 5,
+   "passed": 0,
+   "failed": 5,
+   "tests": [
+    {
+     "file": "DatePicker.test.tsx",
+     "name": "Stay date picker renders initial state",
+     "status": "failed",
+     "duration_ms": 12
+    },
+    {
+     "file": "DatePicker.test.tsx",
+     "name": "Stay date picker selects a stay with the keyboard",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "DatePicker.test.tsx",
+     "name": "Stay date picker shows an error for bad typed dates",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "DatePicker.test.tsx",
+     "name": "Stay date picker rejects a sold-out check-in and a stay over sold-out nights",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "DatePicker.test.tsx",
+     "name": "Stay date picker changes month with PageDown and disables Next in April",
+     "status": "failed",
+     "duration_ms": 1
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": false,
+  "enforced": true,
+  "duration_ms": 1000,
+  "findings": [
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC1: initial page exposes labelled fields, month controls, grid and status: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC2: a whole stay can be chosen with the keyboard only: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC3: arrow, Home and End keys move a single roving tab stop: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC4: month buttons and Page keys change month without losing focus: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC5: typed dates update the calendar without stealing focus: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC6: invalid typed check-in shows an error, keeps the value and recovers: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC7: rejects a check-out that is not after check-in: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   },
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "accessible check-in and check-out date picker AC8: explains sold-out nights and allows checking out on a sold-out day: TypeError: Cannot read properties of undefined (reading '2')\n    at App (C:/Users/natha/af-runs/w/stay-dates.plain.12212248/src/App.tsx:221:25)\n    at Object.react_stack_bottom_frame (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:28571:20)\n    at renderWithHooks (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:8030:22)\n    at updateFunctionComponent (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:10569:19)\n    at beginWork (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:12205:18)\n    at runWithFiberInDEV (C:\\Users\\natha\\af-runs\\node_modules\\react-dom\\cjs",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 8,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 0,
+   "failed": 8,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC1: initial page exposes labelled fields, month controls, grid and status",
+     "status": "failed",
+     "duration_ms": 13
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC2: a whole stay can be chosen with the keyboard only",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC3: arrow, Home and End keys move a single roving tab stop",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC4: month buttons and Page keys change month without losing focus",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC5: typed dates update the calendar without stealing focus",
+     "status": "failed",
+     "duration_ms": 2
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC6: invalid typed check-in shows an error, keeps the value and recovers",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC7: rejects a check-out that is not after check-in",
+     "status": "failed",
+     "duration_ms": 1
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "accessible check-in and check-out date picker AC8: explains sold-out nights and allows checking out on a sold-out day",
+     "status": "failed",
+     "duration_ms": 1
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": false,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [
+   {
+    "id": "GATE-ERROR",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": null,
+    "message": "vite build failed (exit 1):            \u2570\u2500\u2500\u2500\u2500 Missing export\n  \u2500\u2500\u2500\u256f\n  \n      at aggregateBindingErrorsIntoJsError (file:///C:/Users/natha/af-runs/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:142:18)\n      at unwrapBindingResult (file:///C:/Users/natha/af-runs/node_modules/rolldown/dist/shared/error-CU4ae_tH.mjs:110:128)\n      at #build (file:///C:/Users/natha/af-runs/node_modules/rolldown/dist/shared/rolldown-B338efnl.mjs:120:26)\n      at async buildEnvironment (file:///C:/Users/natha/af-runs/node_modules/vite/dist/node/chunks/node.js:36132:66)\n      at async Object.build (file:///C:/Us",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {}
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [
+   {
+    "id": "GATE-SKIPPED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": null,
+    "message": "Not run: the app did not build",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "skipped": "the app did not build"
+  }
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": false,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [
+   {
+    "id": "GATE-SKIPPED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": null,
+    "message": "Not run: the app did not build",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "skipped": "the app did not build"
+  }
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": false,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [
+   {
+    "id": "GATE-SKIPPED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": null,
+    "message": "Not run: the app did not build",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "skipped": "the app did not build"
+  }
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": false,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [
+   {
+    "id": "GATE-SKIPPED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": null,
+    "message": "Not run: the app did not build",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "skipped": "the app did not build"
+  }
+ }
+]

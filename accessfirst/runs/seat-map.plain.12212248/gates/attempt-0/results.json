@@ -1,0 +1,537 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 578,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1155,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 4,
+   "passed": 4,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker renders the map with sold seats disabled",
+     "status": "passed",
+     "duration_ms": 67
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker selects and deselects seats with status updates",
+     "status": "passed",
+     "duration_ms": 33
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker limits selection to 6",
+     "status": "passed",
+     "duration_ms": 52
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker shows error on empty continue and opens dialog otherwise",
+     "status": "passed",
+     "duration_ms": 30
+    }
+   ],
+   "feature_tests": 4
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3531,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC1: shows the heading, 40-seat map with 7 sold seats and an empty summary on load",
+     "status": "passed",
+     "duration_ms": 87
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC2: keeps the selected list ordered and announces additions and removals",
+     "status": "passed",
+     "duration_ms": 200
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC3: supports grid navigation and selection with the keyboard only",
+     "status": "passed",
+     "duration_ms": 676
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC4: a sold seat is focusable but cannot be selected",
+     "status": "passed",
+     "duration_ms": 263
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC5: refuses a seventh seat with a message and allows it after one is removed",
+     "status": "passed",
+     "duration_ms": 513
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC6: Clear selection empties the selection from the keyboard and keeps focus",
+     "status": "passed",
+     "duration_ms": 265
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC7: Continue with no seats shows an error that describes the button",
+     "status": "passed",
+     "duration_ms": 244
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC8: Continue opens the review dialog and Back to seats returns focus and keeps seats",
+     "status": "passed",
+     "duration_ms": 311
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 234,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 226574,
+   "js_bytes": 223622
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "duration_ms": 3242,
+  "findings": [
+   {
+    "id": "AXE-label-content-name-mismatch",
+    "rule": "label-content-name-mismatch",
+    "severity": "HIGH",
+    "impact": "serious",
+    "wcag": [
+     "2.5.3"
+    ],
+    "route": "/",
+    "state": "initial",
+    "selector": "button[aria-label=\"Row A seat 1, Gold, $48\"]",
+    "nodes": 33,
+    "message": "Elements must have their visible text as part of their accessible name",
+    "evidence": {
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "targets": [
+      "button[aria-label=\"Row A seat 1, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 2, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 3, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 6, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 7, Gold, $48\"]"
+     ],
+     "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": false,
+  "duration_ms": 2627,
+  "findings": [
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k42",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k42\"]",
+    "message": "div[role=gridcell] \"1G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k43",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k43\"]",
+    "message": "div[role=gridcell] \"2G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k44",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k44\"]",
+    "message": "div[role=gridcell] \"3G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k45",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k45\"]",
+    "message": "div[role=gridcell] \"4\u00d7\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k46",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k46\"]",
+    "message": "div[role=gridcell] \"5\u00d7\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k47",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k47\"]",
+    "message": "div[role=gridcell] \"6G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k48",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k48\"]",
+    "message": "div[role=gridcell] \"7G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k49",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k49\"]",
+    "message": "div[role=gridcell] \"8G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k50",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k50\"]",
+    "message": "div[role=gridcell] \"1\u00d7\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k51",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k51\"]",
+    "message": "div[role=gridcell] \"2G\" is not keyboard focusable",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 10,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 1, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 430,
+        "y": 195,
+        "w": 54,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k40",
+       "tag": "button",
+       "role": null,
+       "name": "Clear selection",
+       "focus_visible": true,
+       "rect": {
+        "x": 408,
+        "y": 551,
+        "w": 139,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k41",
+       "tag": "button",
+       "role": null,
+       "name": "Continue",
+       "focus_visible": true,
+       "rect": {
+        "x": 555,
+        "y": 551,
+        "w": 100,
+        "h": 44
+       }
+      },
+      {
+       "step": 4,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "composites": [
+      {
+       "role": "grid",
+       "name": "Seat map",
+       "arrows_move_focus": true
+      }
+     ],
+     "stats": {
+      "route": "/",
+      "tabbable": 3,
+      "composite_members": 39,
+      "pointer_only": 0,
+      "role_not_focusable": 40,
+      "reached": 3,
+      "expected": 43,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 0.06976744186046512,
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 793,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Choose your seats"
+      },
+      {
+       "level": 2,
+       "name": "Your seats"
+      }
+     ],
+     "nodes": 109
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": false,
+  "duration_ms": 9062,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "MEDIUM",
+    "wcag": [
+     "2.4.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The page title is \"Harborlight Resort\". It doesn't say this is the Lantern Theater seat picker. A screen-reader user hears this title first, and it also appears in tabs and history, so it may mislead them about where they are.",
+    "evidence": {
+     "quote": "RootWebArea \"Harborlight Resort\"",
+     "grounded": true,
+     "suggestion": "Use a title that describes the page, such as \"Choose your seats \u2013 The Lantern Voyage \u2013 Lantern Theater\"."
+    }
+   },
+   {
+    "id": "JUDGE-2",
+    "severity": "LOW",
+    "wcag": [
+     "1.3.1",
+     "4.1.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "Each gridcell has the same long accessible name as the button inside it. Screen readers may read every seat's details twice when users move through the grid.",
+    "evidence": {
+     "quote": "gridcell \"Row A seat 1, Gold, $48\"\n          - button \"Row A seat 1, Gold, $48\"",
+     "grounded": true,
+     "suggestion": "Leave the gridcell unnamed and keep the full name on the button only. Alternatively, give the cell a short name and keep the descriptive name on the button."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 1,
+   "LOW": 1
+  },
+  "meta": {
+   "summary": "The tree is mostly sound. Seat names include row, number, tier, price and sold-out state, and the controls match the spec. I found no HIGH issues. There are two minor points: the page title doesn't match the feature, and the seat names are announced twice."
+  }
+ }
+]

@@ -1,0 +1,78 @@
+- RootWebArea "Accessibility services request | Harborlight Resort"
+  - link "Skip to main content"
+    - text "Skip to main content"
+  - banner
+    - text "Harborlight Resort"
+  - main
+    - heading "Request accessibility services" [level=1]
+      - text "Request accessibility services"
+    - status
+    - form
+      - paragraph
+        - text "All questions are required."
+      - group "Services"
+        - Legend
+          - text "Services"
+        - paragraph
+          - text "Select at least one."
+        - checkbox "Wheelchair or scooter rental" [checked=false]
+        - paragraph
+          - text "Borrow a manual wheelchair or mobility scooter for use around the resort."
+        - checkbox "Sign-language interpreter for a show" [checked=false]
+        - paragraph
+          - text "An American Sign Language interpreter at one evening show. We will confirm the night with you."
+        - checkbox "Sensory-friendly kit" [checked=false]
+        - paragraph
+          - text "Ear defenders, tinted glasses and fidget items to collect at the front desk."
+        - checkbox "Quiet room booking" [checked=false]
+        - paragraph
+          - text "A low-light, low-noise room to rest in for one hour."
+      - group "Dates"
+        - Legend
+          - text "Dates"
+        - LabelText
+          - text "First day"
+        - combobox "First day" [expanded=false]
+          - MenuListPopup
+            - option "Select one"
+            - option "Monday 8 March 2027"
+            - option "Tuesday 9 March 2027"
+            - option "Wednesday 10 March 2027"
+            - option "Thursday 11 March 2027"
+            - option "Friday 12 March 2027"
+            - option "Saturday 13 March 2027"
+            - option "Sunday 14 March 2027"
+        - LabelText
+          - text "Last day"
+        - combobox "Last day" [expanded=false]
+          - MenuListPopup
+            - option "Select one"
+            - option "Monday 8 March 2027"
+            - option "Tuesday 9 March 2027"
+            - option "Wednesday 10 March 2027"
+            - option "Thursday 11 March 2027"
+            - option "Friday 12 March 2027"
+            - option "Saturday 13 March 2027"
+            - option "Sunday 14 March 2027"
+      - group "Your details"
+        - Legend
+          - text "Your details"
+        - LabelText
+          - text "Guest name"
+        - textbox "Guest name"
+        - radiogroup "Preferred contact method"
+          - Legend
+            - text "Preferred contact method"
+          - LabelText
+            - radio "Email" [checked=false]
+            - text "Email"
+          - LabelText
+            - radio "Text message" [checked=false]
+            - text "Text message"
+          - LabelText
+            - radio "Relay service" [checked=false]
+            - text "Relay service"
+      - button "Review request"
+        - text "Review request"
+  - contentinfo
+    - text "Harborlight Resort is a fictional resort. All data is synthetic."

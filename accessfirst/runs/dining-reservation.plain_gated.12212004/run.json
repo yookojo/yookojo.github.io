@@ -1,0 +1,997 @@
+{
+ "schema": 1,
+ "run_id": "dining-reservation.plain_gated.12212004",
+ "created_at": "2026-12-21T20:06:12.800+00:00",
+ "intent": {
+  "id": "dining-reservation",
+  "title": "Dining reservation form",
+  "text": "A reservation form for Harborlight Resort's restaurants. Guests choose a restaurant, date, party size and an available time slot, add dietary or accessibility notes (e.g. wheelchair-accessible table, allergen-free kitchen), and get a confirmation dialog. Missing or invalid fields show specific errors that say how to fix them.",
+  "order": 2
+ },
+ "config": {
+  "name": "plain_gated",
+  "label": "Plain prompt + gates",
+  "description": "Bare React template with no component kit and a plain developer prompt, but every gate enforced: the accessibility gates and the repair loop have to do all the work.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build",
+   "axe",
+   "keyboard_walk",
+   "a11y_tree",
+   "a11y_judge"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 0,
+ "wall_ms": 107077,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 15
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 15,
+   "end_ms": 86250
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 86250,
+   "end_ms": 107062
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 53250,
+    "cost_usd": 0.092829,
+    "input_tokens": 2,
+    "output_tokens": 8836,
+    "cache_read_tokens": 1567,
+    "cache_creation_tokens": 1077,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "architect",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 49937,
+    "cost_usd": 0.107046,
+    "input_tokens": 2,
+    "output_tokens": 7844,
+    "cache_read_tokens": 1740,
+    "cache_creation_tokens": 7107,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "test_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 42687,
+    "cost_usd": 0.096267,
+    "input_tokens": 2,
+    "output_tokens": 7472,
+    "cache_read_tokens": 1153,
+    "cache_creation_tokens": 5357,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "coder_plain",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 86219,
+   "cost_usd": 0.234746,
+   "input_tokens": 8,
+   "output_tokens": 14924,
+   "cache_read_tokens": 37776,
+   "cache_creation_tokens": 20428,
+   "num_turns": 15,
+   "tool_calls": 14
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 4453,
+   "cost_usd": 0.018519,
+   "input_tokens": 2,
+   "output_tokens": 451,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 3471,
+   "stop_reason": "tool_use"
+  }
+ ],
+ "budget": {
+  "calls_used": 2,
+  "calls_max": 14,
+  "repairs_used": 0,
+  "repairs_max": 3,
+  "usd_used": 0.253264,
+  "usd_max": 12.0,
+  "elapsed_s": 107.1,
+  "wall_max_s": 3600.0,
+  "input_tokens": 62892,
+  "output_tokens": 15375
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 15
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 719
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2500
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 4219
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 234
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3342
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1287
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 799
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 4453
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 15
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 719
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2500
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 4219
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 234
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3342
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1287
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 799
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 4453
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 15
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 719
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2500
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 4219
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 234
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3342
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1287
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 799
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 4453
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Harborlight Resort: Reserve a table",
+  "problem": "Harborlight Resort guests need to book a table at a resort restaurant and tell the restaurant about dietary and accessibility needs. Guests using a keyboard, a screen reader, magnification or extra reading time must be able to see which times are available, understand and fix mistakes, and check what was booked, with no help from staff.\n\nBuild notes (binding for coder and test writer). All text in quotes is exact.\n\n1. Page structure: a main landmark with one level-1 heading \"Reserve a table\" and one form with browser validation turned off (noValidate). Controls appear, and receive Tab focus, in this order:\n- select \"Restaurant\": first option \"Select a restaurant\" (empty value), then \"Lantern Grill\", \"Tidepool Table\", \"Saltmarsh Pantry\".\n- select \"Date\": first option \"Select a date\" (empty value), then \"Friday, January 8, 2027\", \"Saturday, January 9, 2027\", \"Sunday, January 10, 2027\".\n- text input \"Party size\" (inputmode=\"numeric\") with hint \"Enter a number from 1 to 8.\"\n- radio group \"Time\" (role=\"radiogroup\").\n- checkbox group \"Dietary and accessibility needs\": \"Wheelchair-accessible table\", \"Allergen-free kitchen\", \"Vegetarian menu\", \"High chair\", \"Quiet seating area\".\n- textarea \"Other notes (optional)\" with hint \"Up to 200 characters.\" and no maxlength attribute.\n- button \"Reserve table\".\nThe fixed dates do not depend on the system clock.\n\n2. Party size is valid only if the trimmed value is a single digit from 1 to 8.\n\n3. Time group: until a restaurant, a date and a valid party size are all set, it shows \"Choose a restaurant, date and party size to see available times.\" and no radios. Once all are set, it shows one radio for each slot whose seats are equal to or greater than the party size, in time order, named like \"6:00 PM, 8 seats left\". If no slot qualifies, it shows \"No times for {N} guests at {Restaurant} on {Date}. Try a smaller party, another date or another restaurant.\" (use \"1 guest\" when N is 1).\n\n4. One status region (role=\"status\") is always in the DOM and starts empty. When a change to restaurant, date or party size produces a complete combination, its text is set to \"{N} times available.\" (\"1 time available.\" for one), or to the no-times message. It is empty while the combination is incomplete. Changing these fields never moves focus.\n\n5. A selected time stays selected if the new complete combination still offers it, including after passing through an incomplete state. If it is not offered, the selection is cleared and the status text is \"Your {time} time is no longer available. Choose another time. \" followed by the count or no-times message.\n\n6. Validation runs only when \"Reserve table\" is activated (button or Enter). Errors stay as shown until the next submit. Each invalid field shows \"Error: {message}\" next to it, is referenced by aria-describedby, and has aria-invalid=\"true\" (on the radiogroup for Time). Messages:\n- Restaurant: \"Choose a restaurant from the list.\"\n- Date: \"Choose a date from the list.\"\n- Party size empty: \"Enter a party size from 1 to 8.\"\n- Party size otherwise invalid: \"Party size must be a whole number from 1 to 8. For 9 or more guests, call the dining desk at extension 4100.\"\n- Time, when radios are shown or the combination is incomplete: \"Choose an available time.\"\n- Time, when no slot qualifies: \"No time can be selected. Change the restaurant, date or party size.\"\n- Other notes over 200 characters: \"Shorten other notes to 200 characters or fewer. You entered {count}.\"\n\n7. Error summary: appears above the form fields after a failed submit, with level-2 heading \"There is a problem with your reservation\" and one link per error in field order. Link text is the message without \"Error: \". The summary container has tabindex=\"-1\" and receives focus on every failed submit. Activating a link focuses its control. For Time, it focuses the checked or first radio, or the radiogroup itself (tabindex=\"-1\") when there are no radios.\n\n8. Confirmation: a modal dialog named \"Reservation confirmed\" containing, each on its own line: \"Confirmation number: HL-0001\", \"Restaurant: {name}\", \"Date: {date}\", \"Time: {time}\", \"Party size: {N}\", \"Needs: {checked labels in list order, separated by ', '}\" or \"Needs: None\", \"Other notes: {text}\" or \"Other notes: None\". It has one button, \"Done\". The number increases by 1 for each confirmation until the page is reloaded. Seat counts do not change after a booking.",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Keyboard-only guest: Mara has a repetitive strain injury and uses only Tab, Shift+Tab, arrow keys, Space, Enter and Escape. She needs a logical focus order, visible focus and no traps."
+   },
+   {
+    "id": "P2",
+    "description": "Screen-reader user: Devon is blind and uses a screen reader. He needs named controls and groups, to hear when available times change, and to have errors tied to their fields."
+   },
+   {
+    "id": "P3",
+    "description": "Low-vision guest: Priya zooms to 400% (equivalent to a 320 CSS px wide screen). She needs content to reflow and errors that do not rely on colour."
+   },
+   {
+    "id": "P4",
+    "description": "Guest with cognitive needs: Sam has ADHD and loses his place easily. He needs plain instructions, errors that say how to fix the problem, entries that are kept after a mistake and a clear summary of the booking."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "keyboard-only guest",
+    "want": "to choose a restaurant, date, party size and time and confirm the booking without a mouse",
+    "so_that": "I can reserve a table on my own"
+   },
+   {
+    "id": "S2",
+    "as": "screen-reader user",
+    "want": "to be told when the list of available times changes or my chosen time is removed",
+    "so_that": "I never book based on out-of-date information"
+   },
+   {
+    "id": "S3",
+    "as": "guest with cognitive needs",
+    "want": "specific errors that tell me how to fix each field while my other entries stay in place",
+    "so_that": "I can finish the form without starting over"
+   },
+   {
+    "id": "S4",
+    "as": "guest with dietary or access needs",
+    "want": "to record those needs and see them in the confirmation",
+    "so_that": "I know the restaurant has been told"
+   },
+   {
+    "id": "S5",
+    "as": "low-vision guest",
+    "want": "the form and confirmation to work when zoomed to 400%",
+    "so_that": "I can read and use everything without scrolling sideways"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "A freshly loaded page, with focus moved only by keyboard",
+    "when": "The guest tabs through the form, selects \"Lantern Grill\" and \"Friday, January 8, 2027\", types \"4\" in \"Party size\", tabs into \"Time\", uses arrow keys to check \"6:00 PM, 8 seats left\", checks \"Wheelchair-accessible table\" and \"Allergen-free kitchen\" with Space, and presses Enter on \"Reserve table\"",
+    "then": "Tab order follows build note 1, with the radio group as a single Tab stop. A dialog named \"Reservation confirmed\" opens showing \"Confirmation number: HL-0001\", \"Restaurant: Lantern Grill\", \"Date: Friday, January 8, 2027\", \"Time: 6:00 PM\", \"Party size: 4\", \"Needs: Wheelchair-accessible table, Allergen-free kitchen\" and \"Other notes: None\". No error summary is present.",
+    "wcag": [
+     "2.1.1",
+     "2.4.3",
+     "1.3.1",
+     "4.1.2"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC2",
+    "story": "S1",
+    "given": "The \"Reservation confirmed\" dialog has just opened",
+    "when": "The guest presses Tab and Shift+Tab, then closes the dialog with Enter on \"Done\" (and, in a separate run, with Escape)",
+    "then": "Focus starts on \"Done\" and never reaches page content behind the dialog. After either way of closing, the dialog is gone, both selects show their placeholder options, \"Party size\" and \"Other notes (optional)\" are empty, all checkboxes are unchecked, the Time group shows \"Choose a restaurant, date and party size to see available times.\", and focus is on \"Reserve table\".",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC3",
+    "story": "S3",
+    "given": "A freshly loaded page",
+    "when": "The guest activates \"Reserve table\" without entering anything",
+    "then": "No dialog opens. Focus is on the error summary headed \"There is a problem with your reservation\", with exactly four links in order: \"Choose a restaurant from the list.\", \"Choose a date from the list.\", \"Enter a party size from 1 to 8.\", \"Choose an available time.\". Restaurant, Date, Party size and the Time radiogroup each have aria-invalid=\"true\" and an accessible description containing \"Error: \" plus their message.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "1.3.1",
+     "1.4.1",
+     "2.4.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC4",
+    "story": "S3",
+    "given": "\"Lantern Grill\" and \"Friday, January 8, 2027\" are selected, \"Vegetarian menu\" is checked, \"Party size\" contains \"9\" and \"Other notes (optional)\" contains 214 characters",
+    "when": "The guest submits, then activates each error summary link with Enter",
+    "then": "The summary links are \"Party size must be a whole number from 1 to 8. For 9 or more guests, call the dining desk at extension 4100.\", \"Choose an available time.\" and \"Shorten other notes to 200 characters or fewer. You entered 214.\". The links move focus to \"Party size\", the Time radiogroup and \"Other notes (optional)\" respectively. All entered values are unchanged, and Restaurant and Date have no error.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "2.1.1",
+     "2.4.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC5",
+    "story": "S2",
+    "given": "\"Lantern Grill\" and \"Friday, January 8, 2027\" are selected and \"Party size\" is empty",
+    "when": "The guest types \"4\" in \"Party size\"",
+    "then": "The \"Time\" radiogroup has exactly two radios, \"5:30 PM, 4 seats left\" and \"6:00 PM, 8 seats left\", neither checked. The role=\"status\" region reads \"2 times available.\" and focus stays on \"Party size\".",
+    "wcag": [
+     "4.1.3",
+     "3.2.2",
+     "1.3.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S2",
+    "given": "\"Tidepool Table\" and \"Saturday, January 9, 2027\" are selected",
+    "when": "The guest types \"6\" in \"Party size\", then activates \"Reserve table\"",
+    "then": "Before submitting, there are no time radios, and both the Time group and the status region show \"No times for 6 guests at Tidepool Table on Saturday, January 9, 2027. Try a smaller party, another date or another restaurant.\". After submitting, no dialog opens, the summary has one link, \"No time can be selected. Change the restaurant, date or party size.\", and activating it focuses the Time radiogroup.",
+    "wcag": [
+     "4.1.3",
+     "3.3.1",
+     "3.3.3",
+     "2.1.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC7",
+    "story": "S2",
+    "given": "\"Lantern Grill\", \"Friday, January 8, 2027\", party size \"2\" and the radio \"7:00 PM, 2 seats left\" are selected",
+    "when": "The guest replaces the party size with \"4\"",
+    "then": "The 7:00 PM radio is gone, no time radio is checked, and the status region reads \"Your 7:00 PM time is no longer available. Choose another time. 2 times available.\". Submitting then shows the error \"Choose an available time.\" and no dialog.",
+    "wcag": [
+     "4.1.3",
+     "3.2.2",
+     "3.3.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC8",
+    "story": "S2",
+    "given": "The page in each of four states: initial, times listed, error summary shown, and confirmation dialog open",
+    "when": "axe is run and the accessibility tree is inspected",
+    "then": "There are zero axe violations. There is one main landmark and one level-1 heading \"Reserve a table\". The accessible names are \"Restaurant\", \"Date\", \"Party size\", \"Time\", \"Dietary and accessibility needs\", each of the five checkbox labels, \"Other notes (optional)\" and \"Reserve table\". The hints are the accessible descriptions of their fields. The open dialog is modal, named \"Reservation confirmed\", and contains a button \"Done\".",
+    "wcag": [
+     "1.3.1",
+     "2.4.6",
+     "3.3.2",
+     "4.1.2",
+     "1.4.3"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC9",
+    "story": "S5",
+    "given": "A viewport 320 CSS px wide, in the initial, error and confirmation dialog states",
+    "when": "The guest tabs through every focusable element",
+    "then": "There is no horizontal page or dialog scrolling and no clipped text. Every focused element has a visible focus indicator and is not hidden behind other content. Every radio, checkbox, button, select and input has a pointer target (including its label) of at least 24 by 24 CSS px.",
+    "wcag": [
+     "1.4.10",
+     "2.4.7",
+     "2.4.11",
+     "2.5.8"
+    ],
+    "testable_by": "e2e"
+   }
+  ],
+  "out_of_scope": [
+   "Accounts, sign-in, guest name, phone or email collection",
+   "Saving, changing or cancelling reservations; data does not survive a reload",
+   "Real availability, seat deduction after booking, or any network or backend calls",
+   "Calendar date picker, dates other than the three listed, and past-date or time-zone handling",
+   "Parties of 9 or more (the error message directs guests to the dining desk)",
+   "Restaurant menus, photos, descriptions, maps or search and filtering",
+   "Checking whether a restaurant can actually meet a selected dietary or accessibility need",
+   "Payments, deposits, waitlists, and email or text confirmations",
+   "Languages other than English"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Lantern Grill, Friday, January 8, 2027, 5:30 PM, 4 seats",
+    "Lantern Grill, Friday, January 8, 2027, 6:00 PM, 8 seats",
+    "Lantern Grill, Friday, January 8, 2027, 7:00 PM, 2 seats",
+    "Lantern Grill, Saturday, January 9, 2027, 5:30 PM, 6 seats",
+    "Lantern Grill, Saturday, January 9, 2027, 8:00 PM, 3 seats",
+    "Lantern Grill, Sunday, January 10, 2027, 6:00 PM, 8 seats",
+    "Lantern Grill, Sunday, January 10, 2027, 7:30 PM, 5 seats",
+    "Tidepool Table, Friday, January 8, 2027, 6:00 PM, 4 seats",
+    "Tidepool Table, Friday, January 8, 2027, 7:00 PM, 6 seats",
+    "Tidepool Table, Saturday, January 9, 2027, 5:00 PM, 2 seats",
+    "Tidepool Table, Saturday, January 9, 2027, 7:30 PM, 4 seats",
+    "Tidepool Table, Sunday, January 10, 2027, 5:00 PM, 6 seats",
+    "Saltmarsh Pantry, Friday, January 8, 2027, 12:00 PM, 8 seats",
+    "Saltmarsh Pantry, Friday, January 8, 2027, 12:30 PM, 6 seats",
+    "Saltmarsh Pantry, Saturday, January 9, 2027, 12:00 PM, 4 seats",
+    "Saltmarsh Pantry, Sunday, January 10, 2027, no slots"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "Build a single \"Reserve a table\" screen at \"/\". It has one noValidate form inside AppShell, native selects, inputs, radios and checkboxes, a snapshot-on-submit error model with a focusable error summary, one persistent status region for availability changes, and a kit Dialog for confirmation. The spec's build notes are binding, and all quoted strings are used verbatim.\n\nThe kit source has not been read for this plan. Before coding, the coder must check these points in src/kit:\n(1) Whether Field, TextField, SelectField and TextAreaField add \"Error: \" themselves. The rendered error must read \"Error: {message}\" exactly once.\n(2) Whether they forward id, ref and inputMode to the control.\n(3) Whether LiveRegion renders role=\"status\". If it does not, use a plain div with role=\"status\" instead.\n(4) Whether Dialog renders its own close button. The spec allows only \"Done\". If the kit adds one, report the conflict rather than editing src/kit.\n(5) Whether AppShell or Dialog adds any other role=\"status\" or heading.\n\nDo not use ToastProvider or useToast, because they would add a second status region.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "Reserve a table: the form, error summary and confirmation dialog on one screen."
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`: AppShell containing the single h1 \"Reserve a table\" and <ReservationForm/>. Imports reservation.css."
+   },
+   {
+    "path": "src/ReservationForm.tsx",
+    "purpose": "Form state, combination-change handler and status text, submit and validation flow, error summary, Time radiogroup, needs fieldset, confirmation Dialog, reset and focus management."
+   },
+   {
+    "path": "src/reservation.ts",
+    "purpose": "Pure typed data and logic: restaurants, dates, needs, slot fixtures, parsePartySize, availableSlots, status and no-times message builders, validate(), and formatting of the confirmation number."
+   },
+   {
+    "path": "src/reservation.css",
+    "purpose": "Reflow at 320 CSS px, wrapping, target sizes of at least 24px, visible focus, scroll-margin, and non-colour error styling."
+   },
+   {
+    "path": "src/Reservation.test.tsx",
+    "purpose": "Vitest and Testing Library tests for AC1-AC7: tab order, errors and summary links, status messages, selection retention and removal, dialog contents, reset and focus return."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Button",
+   "Dialog",
+   "SelectField",
+   "TextField",
+   "TextAreaField",
+   "LiveRegion"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Reserve a table",
+    "purpose": "The only level-1 heading, inside the single main landmark."
+   },
+   {
+    "role": "combobox",
+    "name": "Restaurant",
+    "purpose": "Native select. Options: \"Select a restaurant\" (value empty), \"Lantern Grill\", \"Tidepool Table\", \"Saltmarsh Pantry\"."
+   },
+   {
+    "role": "combobox",
+    "name": "Date",
+    "purpose": "Native select. Options: \"Select a date\" (value empty), \"Friday, January 8, 2027\", \"Saturday, January 9, 2027\", \"Sunday, January 10, 2027\"."
+   },
+   {
+    "role": "textbox",
+    "name": "Party size",
+    "purpose": "Text input with inputmode=numeric. Description is the hint \"Enter a number from 1 to 8.\" plus any error."
+   },
+   {
+    "role": "radiogroup",
+    "name": "Time",
+    "purpose": "Always present. Holds the prompt, the no-times message or the radios. tabindex=-1. Carries aria-invalid and aria-describedby."
+   },
+   {
+    "role": "radio",
+    "name": "6:00 PM, 8 seats left",
+    "purpose": "Example slot radio (Lantern Grill, January 8). Every slot is named \"{time}, {seats} seats left\"."
+   },
+   {
+    "role": "group",
+    "name": "Dietary and accessibility needs",
+    "purpose": "Fieldset and legend around five checkboxes."
+   },
+   {
+    "role": "checkbox",
+    "name": "Wheelchair-accessible table",
+    "purpose": "First need. It is followed in order by \"Allergen-free kitchen\", \"Vegetarian menu\", \"High chair\" and \"Quiet seating area\"."
+   },
+   {
+    "role": "textbox",
+    "name": "Other notes (optional)",
+    "purpose": "Textarea without maxlength. Description is \"Up to 200 characters.\" plus any error."
+   },
+   {
+    "role": "button",
+    "name": "Reserve table",
+    "purpose": "Submit button (type=submit). Focus returns here after the dialog closes."
+   },
+   {
+    "role": "status",
+    "name": "",
+    "purpose": "The only status region. Always in the DOM, initially empty, announces availability changes."
+   },
+   {
+    "role": "heading",
+    "name": "There is a problem with your reservation",
+    "purpose": "Level-2 heading of the error summary, followed by one link per error whose name is the message without \"Error: \"."
+   },
+   {
+    "role": "dialog",
+    "name": "Reservation confirmed",
+    "purpose": "Modal confirmation with one line each for number, restaurant, date, time, party size, needs and other notes."
+   },
+   {
+    "role": "button",
+    "name": "Done",
+    "purpose": "The only button in the dialog. It closes the dialog and resets the form."
+   }
+  ],
+  "data_model": "Types (reservation.ts)\n- Restaurant = 'Lantern Grill' | 'Tidepool Table' | 'Saltmarsh Pantry'.\n- DateLabel is one of the three exact date strings, also used as option values.\n- Slot = { time: string; seats: number }.\n- SLOTS: Record<Restaurant, Record<DateLabel, readonly Slot[]>>, copied from the fixtures and already in time order. Saltmarsh Pantry on Sunday is [].\n- FormValues = { restaurant: Restaurant | ''; date: DateLabel | ''; partySize: string; time: string | null; needs: Need[]; notes: string }.\n- FieldId = 'restaurant' | 'date' | 'partySize' | 'time' | 'notes'.\n- Errors = Partial<Record<FieldId, string>>, with messages stored without \"Error: \".\n- Confirmation = { number: string; restaurant; date; time; partySize: number; needs: Need[]; notes: string }.\n\nFunctions\n- parsePartySize(s): returns the number if /^[1-8]$/ matches s.trim(), else null.\n- availableSlots(r, d, n): slots with seats >= n.\n- noTimesMessage(n, r, d): \"No times for {N} guest(s) at {Restaurant} on {Date}. Try a smaller party, another date or another restaurant.\" (\"1 guest\" when N is 1).\n- countMessage(k): \"1 time available.\" or \"{k} times available.\".\n- validate(values) returns Errors in field order, with the exact messages from build note 6.\n  - Empty party size (after trim) gets \"Enter a party size from 1 to 8.\"; any other invalid value gets the long message.\n  - Time: if the combination is complete and has zero slots, use \"No time can be selected. Change the restaurant, date or party size.\". Otherwise, if no offered slot equals values.time (including when incomplete), use \"Choose an available time.\".\n  - Notes: if notes.length > 200, use \"Shorten other notes to 200 characters or fewer. You entered {count}.\".\n\nState (ReservationForm)\n- values: FormValues.\n- errors: a snapshot written only on submit.\n- submitAttempt: number, used to refocus the summary.\n- status: { text: string; seq: number }.\n- confirmation: Confirmation | null.\n- nextNumber: useRef starting at 1, incremented only on success and never reset. It formats as \"HL-\" + padStart(4, '0').\n\nCombination changes\n- Handle them in the change handlers, not in an effect.\n- Compare the old and new (restaurant, date, parsed size). If the tuple is unchanged (for example, only whitespace changed, or both sizes are invalid), leave status alone.\n- If the new tuple is incomplete, set status to '' and keep values.time.\n- If it is complete, compute the slots. message = countMessage(k), or the no-times message when k is 0.\n- If values.time is set and not offered, set time to null and prefix \"Your {time} time is no longer available. Choose another time. \".\n- Increment seq and render <span key={seq}>{text}</span> inside the persistent region, so that identical consecutive messages are still announced.\n\nSubmit\n- preventDefault, then run validate.\n- On failure: set errors and increment submitAttempt. An effect then focuses the summary.\n- On success: clear errors, focus the \"Reserve table\" button, then set confirmation. Needs are listed in list order, not click order. Notes are trimmed, with \"None\" shown if empty.\n\nClose (Done or Escape)\n- Set confirmation to null and reset values, errors and status.\n- Then focus \"Reserve table\" from a parent effect that runs after the Dialog's own focus restore.",
+  "keyboard_plan": [
+   "Tab order: AppShell skip link, any header controls, error summary links (when shown), Restaurant, Date, Party size, Time (one tab stop, only when radios exist), Wheelchair-accessible table, Allergen-free kitchen, Vegetarian menu, High chair, Quiet seating area, Other notes (optional), Reserve table. Shift+Tab reverses it. The summary container and the radiogroup have tabindex=-1 and are never Tab stops. No positive tabindex is used.",
+   "Selects use native keyboard behaviour (arrows, type-ahead, Enter or Space to open, Escape to close). Changing them never moves focus.",
+   "Party size: type digits. Times and status update as you type and focus stays in the field. Enter submits the form.",
+   "Time: native radios sharing name=\"time\". Tab enters on the checked radio, or the first if none is checked. Arrow keys move and check, wrapping at the ends. Space checks the focused radio. Do not add custom roving tabindex or key handlers.",
+   "Checkboxes: Tab moves between them and Space toggles.",
+   "Other notes: Enter inserts a new line. Tab leaves the field.",
+   "Reserve table: Enter or Space submits.",
+   "Failed submit: focus moves to the error summary. Tab reaches each link in field order. Enter on a link calls preventDefault and focuses its control. For Time that is the checked radio, else the first radio, else the radiogroup.",
+   "Successful submit: the dialog opens with focus on Done. Tab and Shift+Tab stay on Done. Enter or Space on Done, or Escape, closes it, resets the form and puts focus on Reserve table."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Availability changes are silent, or a repeated message such as \"2 times available.\" is not re-announced.",
+    "mitigation": "Keep one status region always mounted and start it empty. Update its content on each complete combination change, keyed by a sequence number. Never mount the region together with its text, and do not add other live regions.",
+    "wcag": [
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "A selected time is silently removed, so the guest believes it is still booked.",
+    "mitigation": "Clear it only when a complete combination no longer offers it, and announce the removal sentence before the count. Submit validation checks the time against the currently offered slots.",
+    "wcag": [
+     "4.1.3",
+     "3.3.1"
+    ]
+   },
+   {
+    "risk": "Changing a field moves focus or submits unexpectedly.",
+    "mitigation": "Change handlers only update state. No focus calls, and no remounting of the inputs.",
+    "wcag": [
+     "3.2.2"
+    ]
+   },
+   {
+    "risk": "The Time group loses its name, its error link or its invalid state when there are no radios.",
+    "mitigation": "Always render a div with role=\"radiogroup\", aria-labelledby pointing at the visible \"Time\" text, and tabindex=-1. aria-describedby references the prompt or no-times text when shown, plus the error. aria-invalid=\"true\" goes on the group. Use a visible focus style on the group. Do not nest it in a second group also named Time.",
+    "wcag": [
+     "1.3.1",
+     "4.1.2",
+     "2.4.7"
+    ]
+   },
+   {
+    "risk": "Errors rely on colour, are not tied to their fields, or are read as \"Error: Error:\".",
+    "mitigation": "Show visible \"Error: {message}\" text beside each invalid field, with aria-describedby and aria-invalid through the kit fields (after confirming the kit's prefix behaviour). Add a border or icon-free text cue that does not depend on colour, and keep colours at AA contrast.",
+    "wcag": [
+     "1.4.1",
+     "3.3.1",
+     "3.3.3",
+     "1.3.1",
+     "1.4.3"
+    ]
+   },
+   {
+    "risk": "Focus does not return to the summary on a second failed submit, or errors change while the guest is fixing them.",
+    "mitigation": "Focus the summary from an effect keyed on submitAttempt, not on errors. Errors are a snapshot updated only on submit. Entered values are never cleared on failure. The summary is not role=alert, which would announce it twice.",
+    "wcag": [
+     "2.4.3",
+     "3.3.1"
+    ]
+   },
+   {
+    "risk": "After the dialog closes, focus is lost or lands on the field where Enter was pressed instead of \"Reserve table\".",
+    "mitigation": "Focus the submit button before opening the dialog, and focus it again after close and reset from a parent effect. Test both the Done and Escape paths.",
+    "wcag": [
+     "2.4.3",
+     "2.1.2"
+    ]
+   },
+   {
+    "risk": "The browser truncates notes or shows its own validation bubbles.",
+    "mitigation": "Use noValidate on the form, and no maxlength, required or pattern attributes. Use custom validation with the exact messages.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3"
+    ]
+   },
+   {
+    "risk": "Confirmation details run together and are hard to check.",
+    "mitigation": "Put each detail in its own <p> inside the dialog, use \"None\" for empty values, and keep the list order for needs.",
+    "wcag": [
+     "1.3.1",
+     "3.3.4"
+    ]
+   },
+   {
+    "risk": "At 320px, long labels, date options, notes or the dialog cause horizontal scrolling or clipping, or focused items are hidden.",
+    "mitigation": "Use a single column with box-sizing:border-box, controls at max-width:100%, fieldset min-inline-size:0, and overflow-wrap:anywhere (with pre-wrap for notes). Give the dialog a max width and max height with vertical scroll. Use no sticky overlays, and add scroll-margin on focus targets.",
+    "wcag": [
+     "1.4.10",
+     "2.4.11"
+    ]
+   },
+   {
+    "risk": "Radios, checkboxes or summary links are too small or their focus is hard to see.",
+    "mitigation": "Make each label wrap or sit beside its input with a row of at least 24px (44px preferred), give links and controls a min-height of 24px, and keep a high-contrast :focus-visible outline.",
+    "wcag": [
+     "2.5.8",
+     "2.4.7"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\ntype User = ReturnType<typeof userEvent.setup>;\n\nconst FRIDAY = 'Friday, January 8, 2027';\nconst SATURDAY = 'Saturday, January 9, 2027';\n\nfunction setup() {\n  document.body.innerHTML = '';\n  const user = userEvent.setup();\n  render(<App />);\n  return user;\n}\n\nconst restaurant = () => screen.getByRole('combobox', { name: /restaurant/i });\nconst date = () => screen.getByRole('combobox', { name: /date/i });\nconst party = () => screen.getByRole('textbox', { name: /party size/i });\nconst notes = () => screen.getByRole('textbox', { name: /other notes/i });\nconst timeGroup = () => screen.getByRole('radiogroup', { name: /^\\s*time\\b/i });\nconst box = (name: RegExp) => screen.getByRole('checkbox', { name });\nconst reserve = () => screen.getByRole('button', { name: /reserve table/i });\nconst radio = (name: RegExp) => screen.getByRole('radio', { name });\n\nasync function choose(user: User, place: string, day: string, size?: string) {\n  await user.selectOptions(restaurant(), place);\n  await user.selectOptions(date(), day);\n  if (size) await user.type(party(), size);\n}\n\nfunction description(el: HTMLElement) {\n  return (el.getAttribute('aria-describedby') ?? '')\n    .split(/\\s+/)\n    .filter(Boolean)\n    .map((id) => document.getElementById(id)?.textContent ?? '')\n    .join(' ');\n}\n\nfunction summaryLinks() {\n  const heading = screen.getByRole('heading', { name: /there is a problem with your reservation/i });\n  const focused = document.activeElement as HTMLElement;\n  expect(focused).not.toBe(document.body);\n  expect(focused.contains(heading)).toBe(true);\n  return within(focused).getAllByRole('link');\n}\n\ndescribe('Reserve a table', () => {\n  it('AC1: a keyboard-driven reservation follows the tab order and opens the confirmation', async () => {\n    const user = setup();\n\n    for (let i = 0; i < 10 && document.activeElement !== restaurant(); i += 1) {\n      await user.tab();\n    }\n    expect(document.activeElement).toBe(restaurant());\n    await user.selectOptions(restaurant(), 'Lantern Grill');\n    await user.tab();\n    expect(document.activeElement).toBe(date());\n    await user.selectOptions(date(), FRIDAY);\n    await user.tab();\n    expect(document.activeElement).toBe(party());\n    await user.keyboard('4');\n\n    await user.tab();\n    expect(document.activeElement).toBe(radio(/5:30 PM, 4 seats left/i));\n    await user.keyboard('{ArrowDown}');\n    expect(document.activeElement).toBe(radio(/6:00 PM, 8 seats left/i));\n    expect((radio(/6:00 PM, 8 seats left/i) as HTMLInputElement).checked).toBe(true);\n\n    await user.tab();\n    expect(document.activeElement).toBe(box(/wheelchair-accessible table/i));\n    await user.keyboard(' ');\n    await user.tab();\n    expect(document.activeElement).toBe(box(/allergen-free kitchen/i));\n    await user.keyboard(' ');\n    await user.tab();\n    expect(document.activeElement).toBe(box(/vegetarian menu/i));\n    await user.tab();\n    expect(document.activeElement).toBe(box(/high chair/i));\n    await user.tab();\n    expect(document.activeElement).toBe(box(/quiet seating area/i));\n    await user.tab();\n    expect(document.activeElement).toBe(notes());\n    await user.tab();\n    expect(document.activeElement).toBe(reserve());\n    await user.keyboard('{Enter}');\n\n    const dialog = await screen.findByRole('dialog', { name: /reservation confirmed/i });\n    const text = dialog.textContent ?? '';\n    expect(text).toMatch(/confirmation number:?\\s*HL-0001/i);\n    expect(text).toMatch(/restaurant:?\\s*Lantern Grill/i);\n    expect(text).toMatch(/date:?\\s*Friday, January 8, 2027/i);\n    expect(text).toMatch(/time:?\\s*6:00 PM/i);\n    expect(text).toMatch(/party size:?\\s*4/i);\n    expect(text).toMatch(/needs:?\\s*Wheelchair-accessible table,\\s*Allergen-free kitchen/i);\n    expect(text).toMatch(/other notes:?\\s*None/i);\n    expect(screen.queryByRole('heading', { name: /there is a problem/i })).toBeNull();\n  });\n\n  it('AC2: the dialog keeps focus on Done, and closing it resets the form and returns focus', async () => {\n    const user = setup();\n    await choose(user, 'Lantern Grill', FRIDAY, '4');\n    await user.click(radio(/6:00 PM, 8 seats left/i));\n    await user.click(box(/high chair/i));\n    await user.type(notes(), 'Window please');\n    await user.click(reserve());\n\n    const dialog = await screen.findByRole('dialog', { name: /reservation confirmed/i });\n    const done = within(dialog).getByRole('button', { name: /done/i });\n    expect(document.activeElement).toBe(done);\n    await user.tab();\n    expect(document.activeElement).toBe(done);\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(done);\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect((restaurant() as HTMLSelectElement).value).toBe('');\n    expect((date() as HTMLSelectElement).value).toBe('');\n    expect((party() as HTMLInputElement).value).toBe('');\n    expect((notes() as HTMLTextAreaElement).value).toBe('');\n    for (const checkbox of screen.getAllByRole('checkbox')) {\n      expect((checkbox as HTMLInputElement).checked).toBe(false);\n    }\n    expect(within(timeGroup()).getByText(/choose a restaurant, date and party size to see available times/i)).toBeTruthy();\n    expect(document.activeElement).toBe(reserve());\n  });\n\n  it('AC3: an empty submit focuses the error summary and marks the four invalid fields', async () => {\n    const user = setup();\n    reserve().focus();\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    const expected = [\n      /choose a restaurant from the list/i,\n      /choose a date from the list/i,\n      /enter a party size from 1 to 8/i,\n      /choose an available time/i,\n    ];\n    const links = summaryLinks();\n    expect(links.length).toBe(4);\n    expected.forEach((message, i) => expect(links[i].textContent).toMatch(message));\n\n    [restaurant(), date(), party(), timeGroup()].forEach((field, i) => {\n      expect(field.getAttribute('aria-invalid')).toBe('true');\n      expect(description(field)).toMatch(/error:\\s*/i);\n      expect(description(field)).toMatch(expected[i]);\n    });\n  });\n\n  it('AC4: error links move focus to their fields and entered values are kept', async () => {\n    const user = setup();\n    const long = 'a'.repeat(214);\n    await choose(user, 'Lantern Grill', FRIDAY, '9');\n    await user.click(box(/vegetarian menu/i));\n    await user.click(notes());\n    await user.paste(long);\n    await user.click(reserve());\n\n    const links = summaryLinks();\n    expect(links.length).toBe(3);\n    expect(links[0].textContent).toMatch(/whole number from 1 to 8.*extension 4100/i);\n    expect(links[1].textContent).toMatch(/choose an available time/i);\n    expect(links[2].textContent).toMatch(/200 characters or fewer.*214/i);\n\n    links[0].focus();\n    await user.keyboard('{Enter}');\n    expect(document.activeElement).toBe(party());\n\n    links[1].focus();\n    await user.keyboard('{Enter}');\n    const radios = within(timeGroup()).queryAllByRole('radio');\n    expect(document.activeElement).toBe(radios[0] ?? timeGroup());\n\n    links[2].focus();\n    await user.keyboard('{Enter}');\n    expect(document.activeElement).toBe(notes());\n\n    expect((party() as HTMLInputElement).value).toBe('9');\n    expect((notes() as HTMLTextAreaElement).value).toBe(long);\n    expect((box(/vegetarian menu/i) as HTMLInputElement).checked).toBe(true);\n    expect(restaurant().getAttribute('aria-invalid')).not.toBe('true');\n    expect(date().getAttribute('aria-invalid')).not.toBe('true');\n  });\n\n  it('AC5: typing a party size lists times, announces them and keeps focus', async () => {\n    const user = setup();\n    await choose(user, 'Lantern Grill', FRIDAY);\n    await user.type(party(), '4');\n\n    expect(await within(screen.getByRole('status')).findByText(/2 times available/i)).toBeTruthy();\n    const radios = within(timeGroup()).getAllByRole('radio');\n    expect(radios.length).toBe(2);\n    expect(radios[0]).toBe(radio(/5:30 PM, 4 seats left/i));\n    expect(radios[1]).toBe(radio(/6:00 PM, 8 seats left/i));\n    radios.forEach((r) => expect((r as HTMLInputElement).checked).toBe(false));\n    expect(document.activeElement).toBe(party());\n  });\n\n  it('AC6: no available times is explained before and after submitting', async () => {\n    const user = setup();\n    await choose(user, 'Tidepool Table', SATURDAY, '6');\n    const message = /no times for 6 guests at Tidepool Table on Saturday, January 9, 2027\\. try a smaller party/i;\n\n    expect(screen.queryAllByRole('radio').length).toBe(0);\n    expect(within(timeGroup()).getByText(message)).toBeTruthy();\n    expect(await within(screen.getByRole('status')).findByText(message)).toBeTruthy();\n\n    await user.click(reserve());\n    expect(screen.queryByRole('dialog')).toBeNull();\n    const links = summaryLinks();\n    expect(links.length).toBe(1);\n    expect(links[0].textContent).toMatch(/no time can be selected/i);\n    links[0].focus();\n    await user.keyboard('{Enter}');\n    expect(document.activeElement).toBe(timeGroup());\n  });\n\n  it('AC7: a selected time that becomes unavailable is cleared and announced', async () => {\n    const user = setup();\n    await choose(user, 'Lantern Grill', FRIDAY, '2');\n    await user.click(radio(/7:00 PM, 2 seats left/i));\n    await user.type(party(), '4', { initialSelectionStart: 0, initialSelectionEnd: 1 });\n\n    expect((party() as HTMLInputElement).value).toBe('4');\n    expect(\n      await within(screen.getByRole('status')).findByText(\n        /your 7:00 PM time is no longer available\\. choose another time\\. 2 times available/i,\n      ),\n    ).toBeTruthy();\n    expect(screen.queryByRole('radio', { name: /7:00 PM/i })).toBeNull();\n    screen.getAllByRole('radio').forEach((r) => expect((r as HTMLInputElement).checked).toBe(false));\n\n    await user.keyboard('{Enter}');\n    expect(screen.queryByRole('dialog')).toBeNull();\n    const links = summaryLinks();\n    expect(links.length).toBe(1);\n    expect(links[0].textContent).toMatch(/choose an available time/i);\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": "*,\n*::before,\n*::after {\n  box-sizing: border-box;\n}\n\nbody {\n  color: #14232e;\n  background: #fff;\n  line-height: 1.5;\n  overflow-wrap: anywhere;\n}\n\nmain {\n  max-width: 34rem;\n  margin: 0 auto;\n  padding: 1rem;\n}\n\n.brand {\n  margin: 0;\n  font-weight: 700;\n  color: #0b5566;\n}\n\nh1 {\n  margin-top: 0.25rem;\n  font-size: 1.75rem;\n}\n\nh2 {\n  font-size: 1.25rem;\n  line-height: 1.3;\n}\n\n.field {\n  min-width: 0;\n  margin: 0 0 1.5rem;\n}\n\nfieldset.field {\n  border: 0;\n  padding: 0;\n}\n\nlabel:not(.choice),\n.label,\nlegend {\n  display: block;\n  padding: 0;\n  font-weight: 700;\n}\n\n.hint,\n.error {\n  margin: 0 0 0.25rem;\n}\n\n.hint {\n  color: #46545e;\n}\n\n.error {\n  color: #a3141c;\n  font-weight: 700;\n}\n\nselect,\ninput[type='text'],\ntextarea {\n  display: block;\n  width: 100%;\n  min-height: 2.75rem;\n  padding: 0.5rem;\n  font: inherit;\n  color: inherit;\n  background-color: #fff;\n  border: 2px solid #4a5a66;\n  border-radius: 4px;\n}\n\ntextarea {\n  resize: vertical;\n}\n\n[aria-invalid='true']:not([role='radiogroup']) {\n  border-color: #a3141c;\n}\n\n.slots {\n  border-radius: 4px;\n}\n\n.slots[aria-invalid='true'] {\n  border-left: 4px solid #a3141c;\n  padding-left: 0.75rem;\n}\n\n.choice {\n  display: flex;\n  align-items: center;\n  gap: 0.75rem;\n  min-height: 2.75rem;\n  cursor: pointer;\n}\n\n.choice input {\n  flex: none;\n  width: 1.5rem;\n  height: 1.5rem;\n  margin: 0;\n}\n\nbutton {\n  min-height: 2.75rem;\n  padding: 0.5rem 1.25rem;\n  font: inherit;\n  font-weight: 700;\n  color: #fff;\n  background: #0b5566;\n  border: 2px solid #0b5566;\n  border-radius: 4px;\n  cursor: pointer;\n}\n\n:focus-visible,\n.summary:focus,\n.slots:focus {\n  outline: 3px solid #b35c00;\n  outline-offset: 2px;\n}\n\n.summary {\n  margin-bottom: 1.5rem;\n  padding: 0 1rem;\n  border: 3px solid #a3141c;\n  border-radius: 4px;\n}\n\n.summary ul {\n  padding-left: 1.25rem;\n}\n\n.summary a {\n  display: inline-block;\n  min-height: 1.5rem;\n  padding: 0.25rem 0;\n  color: #a3141c;\n}\n\n.notice {\n  margin: 0.5rem 0 0;\n  font-weight: 700;\n}\n\n.visually-hidden {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  margin: -1px;\n  overflow: hidden;\n  clip-path: inset(50%);\n  white-space: nowrap;\n}\n\ndialog {\n  position: fixed;\n  inset: 0;\n  width: calc(100% - 1rem);\n  max-width: 28rem;\n  height: fit-content;\n  max-height: calc(100% - 1rem);\n  margin: auto;\n  padding: 1rem;\n  overflow-x: hidden;\n  overflow-y: auto;\n  color: inherit;\n  background: #fff;\n  border: 3px solid #0b5566;\n  border-radius: 8px;\n}\n\ndialog::backdrop {\n  background: rgb(0 0 0 / 0.6);\n}\n\ndialog h2 {\n  margin-top: 0;\n}\n",
+  "src/App.tsx": "import { useRef, useState, type FormEvent, type MouseEvent } from 'react';\nimport { flushSync } from 'react-dom';\nimport { ConfirmationDialog } from './ConfirmationDialog';\nimport { DATES, NEEDS, RESTAURANTS } from './data';\nimport {\n  availableSlots,\n  EMPTY,\n  FIELDS,\n  noTimesMessage,\n  validate,\n  type Field,\n  type Values,\n} from './reservation';\nimport './app.css';\n\nconst PROMPT = 'Choose a restaurant, date and party size to see available times.';\n\nfunction FieldError({ field, message }: { field: Field; message?: string }) {\n  if (!message) return null;\n  return (\n    <p className=\"error\" id={`${field}-error`}>\n      {`Error: ${message}`}\n    </p>\n  );\n}\n\nexport function App() {\n  const [values, setValues] = useState<Values>(EMPTY);\n  // Fields that had an error at the last submit. Their messages follow the current values.\n  const [flagged, setFlagged] = useState<Field[]>([]);\n  const [status, setStatus] = useState({ text: '', lost: false });\n  const [confirmation, setConfirmation] = useState<string[] | null>(null);\n  const [count, setCount] = useState(0);\n  const summaryRef = useRef<HTMLDivElement>(null);\n  const submitRef = useRef<HTMLButtonElement>(null);\n\n  const current = validate(values);\n  const errors: Partial<Record<Field, string>> = {};\n  for (const field of flagged) errors[field] = current[field];\n  const summary = FIELDS.filter((field) => errors[field]);\n  const slots = availableSlots(values);\n\n  /** For the fields that decide which times exist. */\n  function changeSearch(patch: Partial<Values>) {\n    const next = { ...values, ...patch };\n    const nextSlots = availableSlots(next);\n    let text = '';\n    let lost = false;\n    if (nextSlots) {\n      text =\n        nextSlots.length === 0\n          ? noTimesMessage(next)\n          : `${nextSlots.length} ${nextSlots.length === 1 ? 'time' : 'times'} available.`;\n      // The choice is kept while the party size is incomplete, and dropped only once it cannot fit.\n      if (next.time && !nextSlots.some((s) => s.time === next.time)) {\n        text = `Your ${next.time} time is no longer available. Choose another time. ${text}`;\n        lost = true;\n        next.time = '';\n      }\n    }\n    setValues(next);\n    setStatus({ text, lost });\n  }\n\n  function handleSubmit(event: FormEvent) {\n    event.preventDefault();\n    const found = FIELDS.filter((field) => current[field]);\n    if (found.length > 0) {\n      flushSync(() => setFlagged(found));\n      summaryRef.current?.focus();\n      return;\n    }\n    const number = count + 1;\n    const needs = NEEDS.filter((need) => values.needs.includes(need));\n    setCount(number);\n    setFlagged([]);\n    setConfirmation([\n      `Confirmation number: HL-${String(number).padStart(4, '0')}`,\n      `Restaurant: ${values.restaurant}`,\n      `Date: ${values.date}`,\n      `Time: ${values.time}`,\n      `Party size: ${Number(values.party)}`,\n      `Needs: ${needs.join(', ') || 'None'}`,\n      `Other notes: ${values.notes.trim() || 'None'}`,\n    ]);\n  }\n\n  function closeDialog() {\n    flushSync(() => {\n      setConfirmation(null);\n      setValues(EMPTY);\n      setStatus({ text: '', lost: false });\n    });\n    submitRef.current?.focus();\n  }\n\n  function focusField(event: MouseEvent, field: Field) {\n    event.preventDefault();\n    document.getElementById(field)?.focus();\n  }\n\n  function fieldProps(field: Field, hintId?: string) {\n    const describedBy = [hintId, errors[field] ? `${field}-error` : undefined].filter(Boolean);\n    return {\n      id: field,\n      'aria-invalid': errors[field] ? true : undefined,\n      'aria-describedby': describedBy.join(' ') || undefined,\n    };\n  }\n\n  const timeMessage = !slots ? PROMPT : slots.length === 0 ? noTimesMessage(values) : null;\n\n  return (\n    <>\n      <main>\n        <p className=\"brand\">Harborlight Resort</p>\n        <h1>Reserve a table</h1>\n\n        {summary.length > 0 && (\n          <div\n            className=\"summary\"\n            ref={summaryRef}\n            tabIndex={-1}\n            role=\"group\"\n            aria-labelledby=\"summary-title\"\n          >\n            <h2 id=\"summary-title\">There is a problem with your reservation</h2>\n            <ul>\n              {summary.map((field) => (\n                <li key={field}>\n                  <a href={`#${field}`} onClick={(event) => focusField(event, field)}>\n                    {errors[field]}\n                  </a>\n                </li>\n              ))}\n            </ul>\n          </div>\n        )}\n\n        <form noValidate onSubmit={handleSubmit}>\n          <div className=\"field\">\n            <label htmlFor=\"restaurant\">Restaurant</label>\n            <FieldError field=\"restaurant\" message={errors.restaurant} />\n            <select\n              {...fieldProps('restaurant')}\n              value={values.restaurant}\n              onChange={(event) => changeSearch({ restaurant: event.target.value })}\n            >\n              <option value=\"\">Select a restaurant</option>\n              {RESTAURANTS.map((name) => (\n                <option key={name}>{name}</option>\n              ))}\n            </select>\n          </div>\n\n          <div className=\"field\">\n            <label htmlFor=\"date\">Date</label>\n            <FieldError field=\"date\" message={errors.date} />\n            <select\n              {...fieldProps('date')}\n              value={values.date}\n              onChange={(event) => changeSearch({ date: event.target.value })}\n            >\n              <option value=\"\">Select a date</option>\n              {DATES.map((date) => (\n                <option key={date}>{date}</option>\n              ))}\n            </select>\n          </div>\n\n          <div className=\"field\">\n            <label htmlFor=\"party\">Party size</label>\n            <p className=\"hint\" id=\"party-hint\">\n              Enter a number from 1 to 8.\n            </p>\n            <FieldError field=\"party\" message={errors.party} />\n            <input\n              {...fieldProps('party', 'party-hint')}\n              type=\"text\"\n              inputMode=\"numeric\"\n              autoComplete=\"off\"\n              value={values.party}\n              onChange={(event) => changeSearch({ party: event.target.value })}\n            />\n          </div>\n\n          <div className=\"field\">\n            <div className=\"label\" id=\"time-label\">\n              Time\n            </div>\n            <FieldError field=\"time\" message={errors.time} />\n            <div\n              {...fieldProps('time', timeMessage ? 'time-message' : undefined)}\n              className=\"slots\"\n              role=\"radiogroup\"\n              aria-labelledby=\"time-label\"\n              tabIndex={-1}\n            >\n              {timeMessage ? (\n                <p className=\"hint\" id=\"time-message\">\n                  {timeMessage}\n                </p>\n              ) : (\n                slots?.map((s) => (\n                  <label className=\"choice\" key={s.time}>\n                    <input\n                      type=\"radio\"\n                      name=\"time\"\n                      value={s.time}\n                      checked={values.time === s.time}\n                      onChange={() => setValues({ ...values, time: s.time })}\n                    />\n                    <span>{`${s.time}, ${s.seats} seats left`}</span>\n                  </label>\n                ))\n              )}\n            </div>\n            <p role=\"status\" className={status.lost ? 'notice' : 'visually-hidden'}>\n              {status.text}\n            </p>\n          </div>\n\n          <fieldset className=\"field\">\n            <legend>Dietary and accessibility needs</legend>\n            {NEEDS.map((need) => (\n              <label className=\"choice\" key={need}>\n                <input\n                  type=\"checkbox\"\n                  checked={values.needs.includes(need)}\n                  onChange={(event) =>\n                    setValues({\n                      ...values,\n                      needs: event.target.checked\n                        ? [...values.needs, need]\n                        : values.needs.filter((n) => n !== need),\n                    })\n                  }\n                />\n                <span>{need}</span>\n              </label>\n            ))}\n          </fieldset>\n\n          <div className=\"field\">\n            <label htmlFor=\"notes\">Other notes (optional)</label>\n            <p className=\"hint\" id=\"notes-hint\">\n              Up to 200 characters.\n            </p>\n            <FieldError field=\"notes\" message={errors.notes} />\n            <textarea\n              {...fieldProps('notes', 'notes-hint')}\n              rows={4}\n              value={values.notes}\n              onChange={(event) => setValues({ ...values, notes: event.target.value })}\n            />\n          </div>\n\n          <button ref={submitRef} type=\"submit\">\n            Reserve table\n          </button>\n        </form>\n      </main>\n\n      {confirmation && <ConfirmationDialog lines={confirmation} onClose={closeDialog} />}\n    </>\n  );\n}\n",
+  "src/ConfirmationDialog.tsx": "import { useEffect, useRef, type KeyboardEvent } from 'react';\n\ninterface Props {\n  lines: string[];\n  onClose: () => void;\n}\n\nexport function ConfirmationDialog({ lines, onClose }: Props) {\n  const dialogRef = useRef<HTMLDialogElement>(null);\n  const doneRef = useRef<HTMLButtonElement>(null);\n\n  useEffect(() => {\n    const dialog = dialogRef.current;\n    if (dialog && !dialog.open) {\n      // Fall back to the open attribute where showModal is not implemented.\n      if (typeof dialog.showModal === 'function') dialog.showModal();\n      else dialog.setAttribute('open', '');\n    }\n    doneRef.current?.focus();\n  }, []);\n\n  function handleKeyDown(event: KeyboardEvent) {\n    if (event.key === 'Escape') {\n      event.preventDefault();\n      onClose();\n    } else if (event.key === 'Tab') {\n      // \"Done\" is the only focusable control, so focus stays on it.\n      event.preventDefault();\n      doneRef.current?.focus();\n    }\n  }\n\n  return (\n    <dialog\n      ref={dialogRef}\n      aria-modal=\"true\"\n      aria-labelledby=\"confirmation-title\"\n      aria-describedby=\"confirmation-details\"\n      onKeyDown={handleKeyDown}\n      onCancel={(event) => {\n        event.preventDefault();\n        onClose();\n      }}\n    >\n      <h2 id=\"confirmation-title\">Reservation confirmed</h2>\n      <div id=\"confirmation-details\">\n        {lines.map((line) => (\n          <p key={line}>{line}</p>\n        ))}\n      </div>\n      <button ref={doneRef} type=\"button\" onClick={onClose}>\n        Done\n      </button>\n    </dialog>\n  );\n}\n",
+  "src/data.ts": "export const RESTAURANTS = ['Lantern Grill', 'Tidepool Table', 'Saltmarsh Pantry'] as const;\n\nconst FRI = 'Friday, January 8, 2027';\nconst SAT = 'Saturday, January 9, 2027';\nconst SUN = 'Sunday, January 10, 2027';\n\nexport const DATES = [FRI, SAT, SUN] as const;\n\nexport const NEEDS = [\n  'Wheelchair-accessible table',\n  'Allergen-free kitchen',\n  'Vegetarian menu',\n  'High chair',\n  'Quiet seating area',\n] as const;\n\nexport interface Slot {\n  time: string;\n  seats: number;\n}\n\nconst slot = (time: string, seats: number): Slot => ({ time, seats });\n\nexport const SLOTS: Record<string, Record<string, Slot[]>> = {\n  'Lantern Grill': {\n    [FRI]: [slot('5:30 PM', 4), slot('6:00 PM', 8), slot('7:00 PM', 2)],\n    [SAT]: [slot('5:30 PM', 6), slot('8:00 PM', 3)],\n    [SUN]: [slot('6:00 PM', 8), slot('7:30 PM', 5)],\n  },\n  'Tidepool Table': {\n    [FRI]: [slot('6:00 PM', 4), slot('7:00 PM', 6)],\n    [SAT]: [slot('5:00 PM', 2), slot('7:30 PM', 4)],\n    [SUN]: [slot('5:00 PM', 6)],\n  },\n  'Saltmarsh Pantry': {\n    [FRI]: [slot('12:00 PM', 8), slot('12:30 PM', 6)],\n    [SAT]: [slot('12:00 PM', 4)],\n    [SUN]: [],\n  },\n};\n",
+  "src/index.css": "body { margin: 0; font-family: system-ui, sans-serif; }\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './index.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/Reservation.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from './App';\n\nasync function setup(restaurant = 'Lantern Grill', date = 'Friday, January 8, 2027') {\n  const user = userEvent.setup();\n  render(<App />);\n  await user.selectOptions(screen.getByRole('combobox', { name: 'Restaurant' }), restaurant);\n  await user.selectOptions(screen.getByRole('combobox', { name: 'Date' }), date);\n  return user;\n}\n\nconst party = () => screen.getByRole('textbox', { name: 'Party size' });\nconst reserve = () => screen.getByRole('button', { name: 'Reserve table' });\n\ndescribe('Reserve a table', () => {\n  it('shows linked errors and focuses the summary on an empty submit', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.click(reserve());\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(screen.getAllByRole('link')).toHaveLength(4);\n    expect(document.activeElement).toHaveAccessibleName('There is a problem with your reservation');\n    await user.click(screen.getByRole('link', { name: 'Choose an available time.' }));\n    expect(screen.getByRole('radiogroup', { name: 'Time' })).toHaveFocus();\n  });\n\n  it('confirms a reservation, then resets and restores focus', async () => {\n    const user = await setup();\n    await user.type(party(), '4');\n    await user.click(screen.getByRole('radio', { name: '6:00 PM, 8 seats left' }));\n    await user.click(reserve());\n    expect(screen.getByRole('dialog', { name: 'Reservation confirmed' })).toBeInTheDocument();\n    expect(screen.getByText('Confirmation number: HL-0001')).toBeInTheDocument();\n    const done = screen.getByRole('button', { name: 'Done' });\n    expect(done).toHaveFocus();\n    await user.tab();\n    expect(done).toHaveFocus();\n    await user.keyboard('{Escape}');\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(party()).toHaveValue('');\n    expect(reserve()).toHaveFocus();\n  });\n\n  it('drops a time that no longer fits and says so', async () => {\n    const user = await setup();\n    await user.type(party(), '2');\n    await user.click(screen.getByRole('radio', { name: '7:00 PM, 2 seats left' }));\n    await user.clear(party());\n    await user.type(party(), '4');\n    expect(screen.queryByRole('radio', { name: /7:00 PM/ })).not.toBeInTheDocument();\n    for (const radio of screen.getAllByRole('radio')) expect(radio).not.toBeChecked();\n    expect(screen.getByRole('status')).toHaveTextContent(\n      'Your 7:00 PM time is no longer available. Choose another time. 2 times available.',\n    );\n  });\n\n  it('explains when no times fit the party', async () => {\n    const user = await setup('Tidepool Table', 'Saturday, January 9, 2027');\n    await user.type(party(), '6');\n    expect(screen.queryByRole('radio')).not.toBeInTheDocument();\n    expect(screen.getByRole('status')).toHaveTextContent('No times for 6 guests at Tidepool Table');\n    await user.click(reserve());\n    expect(screen.getAllByRole('link')).toHaveLength(1);\n  });\n});\n",
+  "src/reservation.ts": "import { SLOTS, type Slot } from './data';\n\nexport const NOTES_LIMIT = 200;\n\nexport interface Values {\n  restaurant: string;\n  date: string;\n  party: string;\n  time: string;\n  needs: string[];\n  notes: string;\n}\n\nexport const EMPTY: Values = { restaurant: '', date: '', party: '', time: '', needs: [], notes: '' };\n\nexport type Field = 'restaurant' | 'date' | 'party' | 'time' | 'notes';\n\nexport const FIELDS: Field[] = ['restaurant', 'date', 'party', 'time', 'notes'];\n\nexport function parseParty(text: string): number | null {\n  const trimmed = text.trim();\n  const size = Number(trimmed);\n  return /^\\d+$/.test(trimmed) && size >= 1 && size <= 8 ? size : null;\n}\n\n/** Slots that fit the party, or null while there is not yet enough information. */\nexport function availableSlots({ restaurant, date, party }: Values): Slot[] | null {\n  const size = parseParty(party);\n  if (!restaurant || !date || size === null) return null;\n  return (SLOTS[restaurant]?.[date] ?? []).filter((s) => s.seats >= size);\n}\n\nexport function noTimesMessage({ restaurant, date, party }: Values): string {\n  const size = parseParty(party);\n  const guests = size === 1 ? 'guest' : 'guests';\n  return `No times for ${size} ${guests} at ${restaurant} on ${date}. Try a smaller party, another date or another restaurant.`;\n}\n\nexport function validate(values: Values): Partial<Record<Field, string>> {\n  const errors: Partial<Record<Field, string>> = {};\n  if (!values.restaurant) errors.restaurant = 'Choose a restaurant from the list.';\n  if (!values.date) errors.date = 'Choose a date from the list.';\n  if (!values.party.trim()) {\n    errors.party = 'Enter a party size from 1 to 8.';\n  } else if (parseParty(values.party) === null) {\n    errors.party =\n      'Party size must be a whole number from 1 to 8. For 9 or more guests, call the dining desk at extension 4100.';\n  }\n  const slots = availableSlots(values);\n  if (slots?.length === 0) {\n    errors.time = 'No time can be selected. Change the restaurant, date or party size.';\n  } else if (!slots?.some((s) => s.time === values.time)) {\n    errors.time = 'Choose an available time.';\n  }\n  if (values.notes.length > NOTES_LIMIT) {\n    errors.notes = `Shorten other notes to ${NOTES_LIMIT} characters or fewer. You entered ${values.notes.length}.`;\n  }\n  return errors;\n}\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 68,
+  "verified": true,
+  "head": "5eeaa34c61595d8fc727110e954ae25684cf0e4c11e8df9f1840be4393ffcb91",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

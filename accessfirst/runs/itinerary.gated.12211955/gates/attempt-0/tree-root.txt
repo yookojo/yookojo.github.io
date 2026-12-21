@@ -1,0 +1,45 @@
+- RootWebArea "Harborlight Resort"
+  - link "Skip to main content"
+    - text "Skip to main content"
+  - banner
+    - text "Harborlight Resort"
+  - main
+    - heading "Day Planner" [level=1]
+      - text "Day Planner"
+    - heading "Activities" [level=2]
+      - text "Activities"
+    - list "Activities"
+      - listitem [level=1]
+        - text "Pool Cabana"
+        - text "2 h"
+        - button "Add: Pool Cabana"
+          - text "Add"
+      - listitem [level=1]
+        - text "Harbor Cruise"
+        - text "1 h 30 min"
+        - button "Add: Harbor Cruise"
+          - text "Add"
+      - listitem [level=1]
+        - text "Lantern-Making Class"
+        - text "1 h"
+        - button "Add: Lantern-Making Class"
+          - text "Add"
+      - listitem [level=1]
+        - text "Quiet Garden Walk"
+        - text "45 min"
+        - button "Add: Quiet Garden Walk"
+          - text "Add"
+      - listitem [level=1]
+        - text "Evening Show"
+        - text "1 h 15 min"
+        - button "Add: Evening Show"
+          - text "Add"
+    - heading "My day" [level=2]
+      - text "My day"
+    - paragraph
+      - text "Total planned time: 0 min"
+    - paragraph
+      - text "Your day is empty. Add an activity to start planning."
+    - status
+  - contentinfo
+    - text "Harborlight Resort is a fictional resort. All data is synthetic."

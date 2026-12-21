@@ -1,0 +1,207 @@
+{
+  "gate": "keyboard_walk",
+  "passed": false,
+  "duration_ms": 2646,
+  "findings": [
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k42",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k42\"]",
+      "message": "div[role=gridcell] \"1\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k43",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k43\"]",
+      "message": "div[role=gridcell] \"2\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k44",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k44\"]",
+      "message": "div[role=gridcell] \"3\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k45",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k45\"]",
+      "message": "div[role=gridcell] \"4\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k46",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k46\"]",
+      "message": "div[role=gridcell] \"5\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k47",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k47\"]",
+      "message": "div[role=gridcell] \"6\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k48",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k48\"]",
+      "message": "div[role=gridcell] \"7\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k49",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k49\"]",
+      "message": "div[role=gridcell] \"8\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k50",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k50\"]",
+      "message": "div[role=gridcell] \"1\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k51",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k51\"]",
+      "message": "div[role=gridcell] \"2\" is not keyboard focusable",
+      "evidence": {}
+    }
+  ],
+  "severity_counts": {
+    "HIGH": 10,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 1, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 2,
+            "id": "k40",
+            "tag": "button",
+            "role": null,
+            "name": "Clear selection",
+            "focus_visible": true,
+            "rect": {
+              "x": 364,
+              "y": 575,
+              "w": 142,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k41",
+            "tag": "button",
+            "role": null,
+            "name": "Continue",
+            "focus_visible": true,
+            "rect": {
+              "x": 514,
+              "y": 575,
+              "w": 102,
+              "h": 44
+            }
+          },
+          {
+            "step": 4,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "composites": [
+          {
+            "role": "grid",
+            "name": "Seat map",
+            "arrows_move_focus": true
+          }
+        ],
+        "stats": {
+          "route": "/",
+          "tabbable": 3,
+          "composite_members": 39,
+          "pointer_only": 0,
+          "role_not_focusable": 40,
+          "reached": 3,
+          "expected": 43,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 0.06976744186046512
+  }
+}

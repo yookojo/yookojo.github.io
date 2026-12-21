@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AccessFirst: an AI software factory where accessibility is a release gate</title>
+    <meta name="description" content="Watch an AI agent build web features while axe, a keyboard walk and an accessibility-tree check block release until it repairs them. Replays of real recorded runs, with a hash-chained audit log." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d2136" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="AccessFirst: accessibility as a release gate for AI-built software" />
+    <meta property="og:description" content="Replays of real agent runs: intent to code, gates block release, the agent repairs, every step in a hash-chained audit log." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nesu.dev/accessfirst/" />
+    <meta property="og:image" content="https://nesu.dev/accessfirst/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/accessfirst/favicon.svg" type="image/svg+xml" />
+    <script>
+      // apply the saved or system theme before first paint (no flash)
+      try {
+        var t = localStorage.getItem('af-theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    </script>
+    <script type="module" crossorigin src="/accessfirst/assets/index-Bn0F51nm.js"></script>
+    <link rel="stylesheet" crossorigin href="/accessfirst/assets/index-CXXbQ_4Y.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>AccessFirst's replay theater needs JavaScript to play back recorded runs.</noscript>
+  </body>
+</html>

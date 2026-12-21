@@ -1,0 +1,1000 @@
+{
+ "schema": 1,
+ "run_id": "access-services.gated.12211954",
+ "created_at": "2026-12-21T19:59:16.831+00:00",
+ "intent": {
+  "id": "access-services",
+  "title": "Accessibility services request",
+  "text": "A request form for Harborlight Resort's accessibility services: guests pick the services they need (wheelchair or scooter rental, sign-language interpreter for a show, sensory-friendly kit, quiet room booking), choose dates, give contact preferences (email, text, or relay service), review everything in a summary dialog and submit. Each service shows a short description, and errors explain exactly what is missing.",
+  "order": 4
+ },
+ "config": {
+  "name": "gated",
+  "label": "Golden path + gates",
+  "description": "Golden-path template + accessible kit, accessibility-aware spec and plan, every gate enforced, repair loop on any failure.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build",
+   "axe",
+   "keyboard_walk",
+   "a11y_tree",
+   "a11y_judge"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 0,
+ "wall_ms": 258469,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 46594
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 46594,
+   "end_ms": 106453
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 106453,
+   "end_ms": 231047
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 231047,
+   "end_ms": 258453
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 46594,
+   "cost_usd": 0.082955,
+   "input_tokens": 2,
+   "output_tokens": 7843,
+   "cache_read_tokens": 1567,
+   "cache_creation_tokens": 1091,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "architect",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 59842,
+   "cost_usd": 0.124168,
+   "input_tokens": 2,
+   "output_tokens": 9391,
+   "cache_read_tokens": 1740,
+   "cache_creation_tokens": 7520,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "test_writer",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 50375,
+   "cost_usd": 0.113533,
+   "input_tokens": 2,
+   "output_tokens": 8985,
+   "cache_read_tokens": 1153,
+   "cache_creation_tokens": 5891,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "coder",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 102406,
+   "cost_usd": 0.355656,
+   "input_tokens": 10,
+   "output_tokens": 18481,
+   "cache_read_tokens": 109104,
+   "cache_creation_tokens": 39979,
+   "num_turns": 21,
+   "tool_calls": 20
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 4842,
+   "cost_usd": 0.022645,
+   "input_tokens": 2,
+   "output_tokens": 556,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 4240,
+   "stop_reason": "tool_use"
+  }
+ ],
+ "budget": {
+  "calls_used": 5,
+  "calls_max": 14,
+  "repairs_used": 0,
+  "repairs_max": 3,
+  "usd_used": 0.698957,
+  "usd_max": 12.0,
+  "elapsed_s": 258.5,
+  "wall_max_s": 3600.0,
+  "input_tokens": 173510,
+  "output_tokens": 45256
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 14
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 812
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3265
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 8750
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 219
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3318
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1289
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 793
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 4858
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 14
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 812
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3265
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 8750
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 219
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3318
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1289
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 793
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 4858
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 14
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 812
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3265
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 8750
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 219
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3318
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1289
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 793
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 4858
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Harborlight Resort: Accessibility Services Request (one screen with a review dialog)",
+  "problem": "Guests of the fictional Harborlight Resort who need accessibility services have no single, accessible way to ask for them. They need one form where they can understand each service, choose dates and a contact method (email, text or relay service), check everything before sending, and be told exactly what is missing when something is wrong.\n\nShared build contract (applies to all acceptance criteria; all text is exact):\n\nPAGE: document title \"Accessibility services request | Harborlight Resort\"; html lang=\"en\"; one h1 \"Request accessibility services\". All controls are native HTML where possible. No control depends on the system clock.\n\nFORM ORDER:\n(1) Group (fieldset) \"Services\", hint \"Select at least one.\", with four checkboxes, each with its description as its accessible description:\n- \"Wheelchair or scooter rental\": \"Borrow a manual wheelchair or mobility scooter for use around the resort.\"\n- \"Sign-language interpreter for a show\": \"An American Sign Language interpreter at one evening show. We will confirm the night with you.\"\n- \"Sensory-friendly kit\": \"Ear defenders, tinted glasses and fidget items to collect at the front desk.\"\n- \"Quiet room booking\": \"A low-light, low-noise room to rest in for one hour.\"\n\nConditional controls appear immediately after their checkbox only while it is checked:\n- Wheelchair or scooter: radio group \"Equipment type\" with \"Manual wheelchair\" and \"Mobility scooter\".\n- Interpreter: select \"Show\".\n- Quiet room: select \"Quiet room time\".\n\n(2) Group \"Dates\": selects \"First day\" and \"Last day\".\n(3) Group \"Your details\": text input \"Guest name\" (autocomplete=\"name\"); radio group \"Preferred contact method\" with \"Email\", \"Text message\", \"Relay service\". Choosing one shows exactly one input: \"Email address\" (type email, autocomplete=\"email\"), \"Mobile number for texts\" (type tel, autocomplete=\"tel\"), or \"Phone number for relay calls\" (type tel, autocomplete=\"tel\").\n(4) Button \"Review request\".\n\nEvery select starts on the placeholder option \"Select one\". No radio or checkbox is preselected.\n\nVALIDATION: runs only when \"Review request\" is activated. The guest name and contact value are trimmed. A valid email has text, \"@\", text, \".\", text, with no spaces. A valid phone number contains only digits, spaces, hyphens, parentheses and an optional leading \"+\", with at least 10 digits. Hidden conditional fields are never validated and never appear in the summary.\n\nERROR MESSAGES, listed in form order:\nE1 \"Select at least one service.\"\nE2 \"Select an equipment type: manual wheelchair or mobility scooter.\"\nE3 \"Select a show for the sign-language interpreter.\"\nE4 \"Select a time for the quiet room.\"\nE5 \"Select the first day you need services.\"\nE6 \"Select the last day you need services.\"\nE7 \"Last day must be the same as or after the first day.\"\nE8 \"Enter the guest name.\"\nE9 \"Select how we should contact you.\"\nE10 \"Enter your email address.\"\nE11 \"Enter an email address in the format name@example.com.\"\nE12 \"Enter your mobile number.\"\nE13 \"Enter a mobile number with at least 10 digits.\"\nE14 \"Enter the phone number for relay calls.\"\nE15 \"Enter a relay phone number with at least 10 digits.\"\n\nERROR PRESENTATION: an error summary appears above the form with the heading \"There is a problem\" (h2) and one link per error, the link text equal to the message. Focus moves to the summary container (tabindex=\"-1\", labelled by its heading). Activating a link moves focus to the invalid control (for a group: its first control). Each message also appears as visible text next to its control or group and is part of that control's or group's accessible description. Invalid inputs, selects and radios have aria-invalid=\"true\"; for E1 this applies to all four service checkboxes. The summary and messages update only on the next \"Review request\" activation.\n\nREVIEW DIALOG: a modal dialog named \"Review your request\" (role=\"dialog\", aria-modal=\"true\"). It contains a description list with these terms, in this order, omitting those that do not apply: \"Services\" (selected service names as a list, in form order), \"Equipment type\", \"Show\", \"Quiet room time\", \"First day\", \"Last day\", \"Guest name\", \"Contact method\", \"Contact details\". Buttons: \"Edit request\" then \"Submit request\".\n\nCONFIRMATION: replaces the form and dialog with an h2 \"Request sent\", the text \"Your reference is HL-ACC-0427.\", the text \"We will contact you by \" followed by \"email\", \"text message\" or \"relay service\" and \" to confirm.\", and a button \"Start a new request\".",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Rosa, keyboard-only user. She has limited hand dexterity, uses Tab, Shift+Tab, Space, Enter, Escape and arrow keys, and needs a visible focus indicator that is never hidden."
+   },
+   {
+    "id": "P2",
+    "description": "Devon, blind screen-reader user. He needs every control to have a clear name and description, groups to be announced, errors tied to their fields, and focus moved predictably."
+   },
+   {
+    "id": "P3",
+    "description": "Mei, Deaf guest who does not use voice calls. She needs a sign-language interpreter and wants to be contacted by text or relay service."
+   },
+   {
+    "id": "P4",
+    "description": "Sam, guest with cognitive and sensory processing needs who also zooms to 400%. Sam needs plain language, no time limits, a chance to check answers, and a layout without sideways scrolling."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "guest",
+    "want": "to see each accessibility service with a short description and pick the ones I need",
+    "so_that": "I request the right help without having to phone the resort"
+   },
+   {
+    "id": "S2",
+    "as": "Deaf guest",
+    "want": "to choose email, text or relay service as my contact method",
+    "so_that": "the resort reaches me in a way I can use"
+   },
+   {
+    "id": "S3",
+    "as": "guest who makes mistakes or misses a field",
+    "want": "to be told exactly what is missing and be taken to it",
+    "so_that": "I can fix it without guessing"
+   },
+   {
+    "id": "S4",
+    "as": "guest",
+    "want": "to review and edit my request before submitting it",
+    "so_that": "I am confident it is correct and do not have to re-enter anything"
+   },
+   {
+    "id": "S5",
+    "as": "keyboard or screen-reader user",
+    "want": "to complete the whole request with my usual tools",
+    "so_that": "I can do it independently"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "The page has just loaded",
+    "when": "The guest reads the form",
+    "then": "The h1 is \"Request accessibility services\". A group named \"Services\" contains four unchecked checkboxes named \"Wheelchair or scooter rental\", \"Sign-language interpreter for a show\", \"Sensory-friendly kit\" and \"Quiet room booking\", each with its contract description visible and set as its accessible description. Groups \"Dates\" and \"Your details\", selects \"First day\" and \"Last day\" (showing \"Select one\"), input \"Guest name\", radio group \"Preferred contact method\" and button \"Review request\" are present. No controls named \"Equipment type\", \"Show\", \"Quiet room time\", \"Email address\", \"Mobile number for texts\" or \"Phone number for relay calls\" are present, and no error text or dialog is present.",
+    "wcag": [
+     "1.3.1",
+     "2.4.2",
+     "2.4.6",
+     "3.1.1",
+     "3.3.2",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC2",
+    "story": "S1",
+    "given": "The page has just loaded",
+    "when": "The guest checks \"Wheelchair or scooter rental\", \"Sign-language interpreter for a show\" and \"Quiet room booking\", chooses the contact method \"Text message\", then changes it to \"Relay service\", then unchecks \"Quiet room booking\"",
+    "then": "Checking the services reveals the radio group \"Equipment type\", select \"Show\" and select \"Quiet room time\" with the options listed in the fixtures. \"Text message\" shows only \"Mobile number for texts\"; \"Relay service\" replaces it with only \"Phone number for relay calls\". Unchecking \"Quiet room booking\" removes \"Quiet room time\". After each action, focus stays on the control that was operated, and no dialog, error or page change occurs.",
+    "wcag": [
+     "1.3.1",
+     "1.3.5",
+     "3.2.2",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC3",
+    "story": "S3",
+    "given": "The page has just loaded and nothing has been entered",
+    "when": "The guest activates \"Review request\"",
+    "then": "No dialog opens. An error summary headed \"There is a problem\" receives focus and contains exactly these links in order: \"Select at least one service.\", \"Select the first day you need services.\", \"Select the last day you need services.\", \"Enter the guest name.\", \"Select how we should contact you.\". Each message also appears beside its control or group and is in its accessible description; the related controls have aria-invalid=\"true\". Activating \"Enter the guest name.\" moves focus to the \"Guest name\" input.",
+    "wcag": [
+     "1.3.1",
+     "2.4.3",
+     "3.3.1",
+     "3.3.3",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC4",
+    "story": "S3",
+    "given": "The three services with extra options are checked but no option is chosen, \"First day\" is \"Wednesday 10 March 2027\", \"Last day\" is \"Tuesday 9 March 2027\", \"Guest name\" is \"Mei Harper\", the contact method is \"Email\" and \"Email address\" is \"mei.harper\"",
+    "when": "The guest activates \"Review request\"",
+    "then": "No dialog opens and the summary lists exactly, in order: \"Select an equipment type: manual wheelchair or mobility scooter.\", \"Select a show for the sign-language interpreter.\", \"Select a time for the quiet room.\", \"Last day must be the same as or after the first day.\", \"Enter an email address in the format name@example.com.\". All entered values are kept. With the method changed to \"Text message\" or \"Relay service\" and the value \"555\", reviewing again lists \"Enter a mobile number with at least 10 digits.\" or \"Enter a relay phone number with at least 10 digits.\" respectively, in place of the email error. With those fields empty, it lists \"Enter your mobile number.\" or \"Enter the phone number for relay calls.\" (and \"Enter your email address.\" for an empty email).",
+    "wcag": [
+     "3.3.1",
+     "3.3.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC5",
+    "story": "S4",
+    "given": "\"Wheelchair or scooter rental\" (\"Mobility scooter\") and \"Sign-language interpreter for a show\" (\"Tide and Lantern Revue, 19:00\") are selected, dates are \"Monday 8 March 2027\" to \"Wednesday 10 March 2027\", \"Guest name\" is \"Mei Harper\", method is \"Text message\" and the mobile number is \"(555) 010-0142\"",
+    "when": "The guest activates \"Review request\"",
+    "then": "Any earlier error summary and field errors are removed. A modal dialog named \"Review your request\" opens with focus on its heading (tabindex=\"-1\"). It shows Services: \"Wheelchair or scooter rental\", \"Sign-language interpreter for a show\"; Equipment type: \"Mobility scooter\"; Show: \"Tide and Lantern Revue, 19:00\"; First day: \"Monday 8 March 2027\"; Last day: \"Wednesday 10 March 2027\"; Guest name: \"Mei Harper\"; Contact method: \"Text message\"; Contact details: \"(555) 010-0142\". There is no \"Quiet room time\" term. Buttons \"Edit request\" and \"Submit request\" are present.",
+    "wcag": [
+     "1.3.1",
+     "2.4.3",
+     "3.3.4",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S4",
+    "given": "The review dialog from AC5 is open",
+    "when": "The guest uses Tab and Shift+Tab, then presses Escape; reopens the dialog; and activates \"Edit request\"",
+    "then": "Tab and Shift+Tab keep focus within the dialog, cycling through \"Edit request\" and \"Submit request\", and content behind the dialog cannot be focused or reached in the accessibility tree. Both Escape and \"Edit request\" close the dialog, return focus to \"Review request\" and keep every selection and value unchanged. Nothing is submitted.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "3.3.4",
+     "3.3.7"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC7",
+    "story": "S4",
+    "given": "The review dialog from AC5 is open",
+    "when": "The guest activates \"Submit request\"",
+    "then": "The dialog and form are removed. The h2 \"Request sent\" receives focus (tabindex=\"-1\"). The texts \"Your reference is HL-ACC-0427.\" and \"We will contact you by text message to confirm.\" are visible inside a role=\"status\" region that exists in the page before submission. No network request is made. Activating \"Start a new request\" shows the empty form as in AC1 and moves focus to the h1.",
+    "wcag": [
+     "2.4.3",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC8",
+    "story": "S5",
+    "given": "The page has just loaded and only the keyboard is used",
+    "when": "The guest completes and submits a request with all four services and the \"Relay service\" contact method",
+    "then": "Every control is reachable in visual order with Tab and Shift+Tab. Space toggles checkboxes; arrow keys or Space select radios; select values can be chosen with the keyboard; Enter or Space activates \"Review request\", error links (Enter), \"Submit request\" and \"Start a new request\". The request reaches \"Request sent\" without a pointer. Every focused element has a visible focus indicator that is not hidden by other content, and there is no keyboard trap outside the modal dialog, which Escape closes.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "2.4.7",
+     "2.4.11"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC9",
+    "story": "S5",
+    "given": "The initial form, the all-services-expanded form, the error state, the open dialog and the confirmation, each at 1280px and 320px viewport widths",
+    "when": "An axe scan and layout checks run on each state",
+    "then": "There are zero axe violations for WCAG 2.0, 2.1 and 2.2 A and AA rules. At 320px there is no horizontal page scrolling and no clipped text or controls. Text contrast is at least 4.5:1, and control boundaries and focus indicators at least 3:1. Every button, checkbox, radio and select, including its clickable label where applicable, has a target of at least 24 by 24 CSS px. Errors are shown with text, not color alone. There is no time limit.",
+    "wcag": [
+     "1.4.1",
+     "1.4.3",
+     "1.4.10",
+     "1.4.11",
+     "2.2.1",
+     "2.5.8"
+    ],
+    "testable_by": "a11y_gate"
+   }
+  ],
+  "out_of_scope": [
+   "Sending data to a server, confirmation emails or texts, and saving drafts across page reloads",
+   "Sign-in, lookup of an existing reservation, and editing or cancelling a submitted request",
+   "Live availability, inventory, pricing or payment",
+   "Selecting more than one preferred contact method",
+   "Different equipment, show or quiet room time for each day of the stay",
+   "Checking that a show or quiet room is free on particular dates (staff confirm this)",
+   "Calendar date picker and dates outside the fixed 8 to 14 March 2027 window",
+   "Languages other than English and interpreters for sign languages other than American Sign Language"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Service: Wheelchair or scooter rental; options: Manual wheelchair, Mobility scooter",
+    "Service: Sign-language interpreter for a show",
+    "Service: Sensory-friendly kit (no extra options)",
+    "Service: Quiet room booking",
+    "Show option: Tide and Lantern Revue, 19:00",
+    "Show option: Harbor Tales Puppet Hour, 17:30",
+    "Show option: Starlit Pier Concert, 20:15",
+    "Quiet room time: Driftwood Room, 10:00 to 11:00",
+    "Quiet room time: Driftwood Room, 14:00 to 15:00",
+    "Quiet room time: Seaglass Room, 16:00 to 17:00",
+    "First day and Last day options: Monday 8 March 2027, Tuesday 9 March 2027, Wednesday 10 March 2027, Thursday 11 March 2027, Friday 12 March 2027, Saturday 13 March 2027, Sunday 14 March 2027",
+    "Test guest: Mei Harper, mei.harper@example.com, mobile (555) 010-0142, relay (555) 010-0177",
+    "Fixed confirmation reference: HL-ACC-0427"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "A single-page request form at \"/\" with an error summary, a modal review step and an in-place confirmation. It is built on the kit's AppShell, Button, Dialog, TextField and SelectField, with native fieldset, checkbox and radio markup.\n\nOne state machine in App covers form, review and sent. Validation is a pure function that runs only on \"Review request\" and returns errors in form order.\n\nThe coder must read src/kit before writing and confirm these points:\n1. Where Dialog puts initial focus, whether it renders any extra close button, how its Tab trap treats a focused heading, whether it portals, and whether it makes the background inert.\n2. How Field, TextField and SelectField generate ids, take options and compose aria-describedby. Field ids must be predictable or passable so error links can target them.\n3. Whether Button forwards id and type.\n\nIf a kit behaviour conflicts with the spec, work around it in src/ and never edit src/kit.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "The accessibility services request screen: form, error summary, review dialog and confirmation, all as state on one page"
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports App. Renders AppShell with the single h1 (tabIndex -1, ref), owns form values, errors, attempt counter and the view ('form' | 'review' | 'sent'). Sets document.title and document.documentElement.lang in an effect. Holds the always-mounted role=\"status\" region and the confirmation view, and manages focus after close, submit and restart."
+   },
+   {
+    "path": "src/RequestForm.tsx",
+    "purpose": "Error summary plus the <form noValidate>: Services, Dates and Your details fieldsets, conditional controls, checkbox and radio markup, and error-link focusing."
+   },
+   {
+    "path": "src/ReviewDialog.tsx",
+    "purpose": "Kit Dialog titled 'Review your request' with the description list and the 'Edit request' and 'Submit request' buttons. Ensures heading focus, a correct Tab cycle and an inert background."
+   },
+   {
+    "path": "src/requestModel.ts",
+    "purpose": "Types, fixtures (services, descriptions, options, dates), exact error strings E1-E15, field ids and the pure validate() function."
+   },
+   {
+    "path": "src/request.css",
+    "purpose": "Layout with 320px reflow, 24px targets, visible focus, scroll margins and error styling that does not rely on color alone. Imported by App.tsx."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Tests for initial state, conditional reveal, error order and focus, validation edge cases (email, phone, date order), review contents, Escape and Edit returning focus with values kept, submit confirmation and reset."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Button",
+   "Dialog",
+   "TextField",
+   "SelectField"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Request accessibility services",
+    "purpose": "The only h1. Receives focus after 'Start a new request'."
+   },
+   {
+    "role": "checkbox",
+    "name": "Wheelchair or scooter rental",
+    "purpose": "Select rental; reveals 'Equipment type'. Description is its accessible description."
+   },
+   {
+    "role": "checkbox",
+    "name": "Sign-language interpreter for a show",
+    "purpose": "Select interpreter; reveals the 'Show' combobox."
+   },
+   {
+    "role": "checkbox",
+    "name": "Sensory-friendly kit",
+    "purpose": "Select the sensory kit; no extra options."
+   },
+   {
+    "role": "checkbox",
+    "name": "Quiet room booking",
+    "purpose": "Select a quiet room; reveals the 'Quiet room time' combobox."
+   },
+   {
+    "role": "radiogroup",
+    "name": "Equipment type",
+    "purpose": "Conditional. Radios 'Manual wheelchair' and 'Mobility scooter'."
+   },
+   {
+    "role": "combobox",
+    "name": "First day",
+    "purpose": "Native select for the first day, starting on 'Select one'. 'Last day', 'Show' and 'Quiet room time' follow the same pattern."
+   },
+   {
+    "role": "textbox",
+    "name": "Guest name",
+    "purpose": "Guest name input with autocomplete=name."
+   },
+   {
+    "role": "radiogroup",
+    "name": "Preferred contact method",
+    "purpose": "Radios 'Email', 'Text message' and 'Relay service'. Reveals exactly one of 'Email address', 'Mobile number for texts' or 'Phone number for relay calls'."
+   },
+   {
+    "role": "button",
+    "name": "Review request",
+    "purpose": "Validates, then shows the error summary or opens the review dialog."
+   },
+   {
+    "role": "dialog",
+    "name": "Review your request",
+    "purpose": "Modal review with a description list; focus starts on its heading."
+   },
+   {
+    "role": "button",
+    "name": "Edit request",
+    "purpose": "Closes the dialog, keeps all values and returns focus to 'Review request'."
+   },
+   {
+    "role": "button",
+    "name": "Submit request",
+    "purpose": "Shows the confirmation."
+   },
+   {
+    "role": "heading",
+    "name": "Request sent",
+    "purpose": "Confirmation h2 that receives focus. 'Start a new request' button follows the status text."
+   }
+  ],
+  "data_model": "**Types (requestModel.ts)**\n- `ServiceId = 'wheelchair' | 'interpreter' | 'sensory' | 'quiet'`\n- `ContactMethod = 'email' | 'text' | 'relay'`\n- `FormValues`:\n  - `services: Record<ServiceId, boolean>`\n  - `equipment: '' | 'Manual wheelchair' | 'Mobility scooter'`\n  - `show`, `quietTime`, `firstDay`, `lastDay`: string, where `''` is the \"Select one\" placeholder\n  - `guestName: string`\n  - `method: '' | ContactMethod`\n  - `email`, `mobile`, `relay`: string, kept separately so switching method loses nothing\n- `FieldKey = 'services' | 'equipment' | 'show' | 'quietTime' | 'firstDay' | 'lastDay' | 'guestName' | 'method' | 'email' | 'mobile' | 'relay'`\n- `FormError = { field: FieldKey; message: string }`\n\n**Fixtures**\n- All option text is exactly as given in the spec.\n- Days are an ordered array from 'Monday 8 March 2027' to 'Sunday 14 March 2027'. Compare them by array index and never use `Date`.\n\n**validate(values): FormError[]** pushes errors in this order: E1, E2, E3, E4, E5, E6, E7, E8, E9, then one of E10-E15.\n- Conditional fields are checked only when their service or method is active.\n- E7 applies only when both days are chosen, and attaches to `lastDay`.\n- Trim the guest name and contact value.\n- Email: `/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/`.\n- Phone: `/^\\+?[0-9 ()-]+$/` and at least 10 digits after removing non-digits.\n\n**App state**\n- `values`, `errors` (changes only on a \"Review request\" activation or a reset), `attempt` (number, so the summary refocuses on every failed activation) and `view`.\n- A successful review sets `errors` to `[]`.\n- The dialog and summary show trimmed values and omit inactive fields.\n- The reference 'HL-ACC-0427' is a constant.\n- The confirmation method words are 'email', 'text message' and 'relay service'.\n- Nothing is persisted or sent.",
+  "keyboard_plan": [
+   "Tab order on load: kit skip link, any AppShell header links, 'Wheelchair or scooter rental' checkbox, (Equipment type radios if shown), 'Sign-language interpreter for a show', (Show), 'Sensory-friendly kit', 'Quiet room booking', (Quiet room time), First day, Last day, Guest name, Preferred contact method radios, (the one contact input), 'Review request', any footer links. DOM order equals visual order, with no positive tabindex and no CSS reordering. Shift+Tab reverses it.",
+   "Space toggles a checkbox. Revealed controls appear next in Tab order and focus stays on the checkbox.",
+   "Each radio group is one Tab stop (native behaviour). Arrow keys move and select, and Space selects the focused radio. Changing contact method swaps the input after the group without moving focus.",
+   "Selects use native keyboard behaviour (arrows, type-ahead, Enter or Escape for the popup). Changing a value never moves focus or submits.",
+   "Enter or Space on 'Review request' validates. Enter in a text input submits the form and does the same.",
+   "With errors, focus goes to the summary container. Tab moves through the error links in order, then into the form. Enter on a link focuses the invalid control (the first checkbox or radio for a group, the input or select otherwise).",
+   "With no errors, the dialog opens with focus on its heading. Tab goes to 'Edit request', then 'Submit request', then wraps to 'Edit request'. Shift+Tab reverses, and Shift+Tab from the heading goes to 'Submit request'.",
+   "Escape, or Enter/Space on 'Edit request', closes the dialog and focuses 'Review request' with all values kept.",
+   "Enter or Space on 'Submit request' shows the confirmation and focuses the 'Request sent' h2. Tab then reaches 'Start a new request'.",
+   "Enter or Space on 'Start a new request' resets the form and focuses the h1."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Checkbox names absorb the description text, or the description is not programmatically linked.",
+    "mitigation": "Use a native input with a <label> containing only the service name. Put the visible description in a sibling <p id> referenced by the input's aria-describedby, holding only that text. Do not add the E1 message to the individual checkboxes.",
+    "wcag": [
+     "1.3.1",
+     "2.4.6",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Group names, hints and group errors are not announced.",
+    "mitigation": "Use fieldset and legend for Services, Dates and Your details. The Services fieldset has aria-describedby for the hint id plus the E1 id when present. Equipment type and Preferred contact method are <fieldset role=\"radiogroup\" aria-labelledby={legendId} aria-describedby={errorId}> with aria-invalid on the fieldset and on each radio.",
+    "wcag": [
+     "1.3.1",
+     "3.3.2",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Errors are shown by color only, are not linked to their controls, or aria-invalid is missing.",
+    "mitigation": "Each error is visible text with a stable id next to its control or group, with a text or icon cue and a thicker border. Pass error to TextField and SelectField so the kit wires aria-describedby and aria-invalid. Set aria-invalid manually on all four checkboxes for E1 and on radios for E2 and E9. Omit the attributes and ids when there is no error.",
+    "wcag": [
+     "1.4.1",
+     "3.3.1",
+     "3.3.3"
+    ]
+   },
+   {
+    "risk": "The error summary is not announced, is double-announced, or its aria-labelledby is prohibited on a generic div.",
+    "mitigation": "Render <div role=\"group\" tabindex=\"-1\" aria-labelledby=\"error-heading\"> above the form with an h2 and a list of links, without role=alert. Focus it in an effect keyed on the attempt counter.",
+    "wcag": [
+     "2.4.3",
+     "3.3.1",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Error links only scroll, or point at a control that was hidden or swapped after validation.",
+    "mitigation": "Each link has href=\"#controlId\". onClick calls preventDefault, then focus() and scrollIntoView({block:'center'}). If the target is no longer rendered, focus the parent checkbox or the first contact-method radio. Email, mobile and relay have separate field keys and React keys, so an old error never appears on a different input. The summary itself changes only on the next activation.",
+    "wcag": [
+     "2.4.3",
+     "3.3.1"
+    ]
+   },
+   {
+    "risk": "The dialog does not focus its heading, the Tab trap leaks from the heading, or an extra kit button breaks the two-button cycle.",
+    "mitigation": "Read the kit Dialog first. If needed, a useEffect in ReviewDialog (the parent of Dialog, so it runs after the kit's effect) sets tabindex=-1 on the title heading and focuses it. Add a keydown handler so Shift+Tab from the heading goes to 'Submit request'. Test both directions. Report any extra kit close button as a spec conflict and do not edit the kit.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "Content behind the modal stays reachable by screen reader or keyboard.",
+    "mitigation": "Ensure role=dialog and aria-modal=true. If the kit does not handle the background, set inert on the siblings of each dialog ancestor up to body, including the skip link, header and footer. Do this in a useEffect that runs after the kit records the trigger, and remove inert in its cleanup. Never make an ancestor of the dialog inert.",
+    "wcag": [
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Focus is lost to body after closing, submitting or restarting.",
+    "mitigation": "In App effects that run after the view change: on review to form, focus 'Review request' by id (covers Escape, Edit and Enter-from-input). On sent, focus the h2 with tabindex=-1. On restart, focus the h1. Do not focus anything on first load.",
+    "wcag": [
+     "2.4.3",
+     "3.3.7"
+    ]
+   },
+   {
+    "risk": "The confirmation is not announced because the live region is created together with its content.",
+    "mitigation": "Keep one <div role=\"status\"> mounted in App in every view, empty until submission, then fill it with the reference and contact sentences, each as a single string. Keep the h2 and button outside it, and do not also fire a toast.",
+    "wcag": [
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "Revealing or swapping fields disorients users or breaks reading order.",
+    "mitigation": "Conditionally render each control immediately after its trigger in the DOM, never move focus or auto-submit on change, and remove hidden controls entirely rather than hiding them visually.",
+    "wcag": [
+     "1.3.2",
+     "3.2.2"
+    ]
+   },
+   {
+    "risk": "Horizontal scroll or clipping at 320px or 400% zoom, from fieldset min-content width, long select options or long entered values in the dialog.",
+    "mitigation": "Set fieldset min-inline-size:0, inputs and selects to width:100% and max-width:100%, overflow-wrap:anywhere on dt, dd and error text, a single-column layout, and a dialog with max-inline-size calc(100vw - 1rem), max-block-size 90vh and overflow:auto.",
+    "wcag": [
+     "1.4.10"
+    ]
+   },
+   {
+    "risk": "Small targets, weak contrast, or focus hidden behind header or footer content.",
+    "mitigation": "Checkboxes and radios are at least 24x24px, and labels and selects have min-height 24px or more. Use a 3px outline with at least 3:1 contrast on :focus-visible, control borders at least 3:1 and text at least 4.5:1. Add scroll-margin to focusable elements and no sticky overlays. Use no timers.",
+    "wcag": [
+     "1.4.3",
+     "1.4.11",
+     "2.2.1",
+     "2.4.7",
+     "2.4.11",
+     "2.5.8"
+    ]
+   },
+   {
+    "risk": "Page title or language is wrong, or input purpose is not identified.",
+    "mitigation": "Set the exact document.title and lang=\"en\" from App. Use autocomplete name, email and tel with the matching input types. Show 'All questions are required.' above the form, and do not use native required bubbles (the form is noValidate).",
+    "wcag": [
+     "1.3.5",
+     "2.4.2",
+     "3.1.1"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\ntype User = ReturnType<typeof userEvent.setup>;\n\nlet previous: { unmount: () => void } | undefined;\nfunction setup() {\n  previous?.unmount();\n  previous = render(<App />);\n  return userEvent.setup();\n}\n\nconst checkbox = (name: RegExp) => screen.getByRole('checkbox', { name }) as HTMLInputElement;\nconst radio = (name: RegExp) => screen.getByRole('radio', { name }) as HTMLInputElement;\nconst select = (name: RegExp) => screen.getByRole('combobox', { name }) as HTMLSelectElement;\nconst textbox = (name: RegExp) => screen.getByRole('textbox', { name }) as HTMLInputElement;\nconst button = (name: RegExp) => screen.getByRole('button', { name });\n\nconst RENTAL = /wheelchair or scooter rental/i;\nconst INTERPRETER = /sign-language interpreter/i;\nconst KIT = /sensory-friendly kit/i;\nconst QUIET = /quiet room booking/i;\nconst FIRST = 'Monday 8 March 2027';\nconst LAST = 'Wednesday 10 March 2027';\nconst SHOW = 'Tide and Lantern Revue, 19:00';\n\nfunction description(el: HTMLElement) {\n  return (el.getAttribute('aria-describedby') ?? '')\n    .split(/\\s+/)\n    .map((id) => (id ? document.getElementById(id)?.textContent ?? '' : ''))\n    .join(' ')\n    .trim();\n}\n\n// The error summary receives focus, so its links are found inside the focused element.\nfunction summaryMessages() {\n  const focused = document.activeElement as HTMLElement;\n  expect(focused).not.toBe(document.body);\n  expect(focused.contains(screen.getByRole('heading', { name: /there is a problem/i }))).toBe(true);\n  return within(focused).getAllByRole('link').map((a) => (a.textContent ?? '').trim());\n}\n\nasync function fillValidRequest(user: User) {\n  await user.click(checkbox(RENTAL));\n  await user.click(radio(/mobility scooter/i));\n  await user.click(checkbox(INTERPRETER));\n  await user.selectOptions(select(/^show/i), SHOW);\n  await user.selectOptions(select(/first day/i), FIRST);\n  await user.selectOptions(select(/last day/i), LAST);\n  await user.type(textbox(/guest name/i), 'Mei Harper');\n  await user.click(radio(/text message/i));\n  await user.type(textbox(/mobile number/i), '(555) 010-0142');\n}\n\nasync function tabTo(user: User, target: HTMLElement) {\n  for (let i = 0; i < 40 && document.activeElement !== target; i += 1) {\n    await user.tab();\n  }\n  expect(document.activeElement).toBe(target);\n}\n\ndescribe('Accessibility services request', () => {\n  it('AC1: shows the initial form with four described, unchecked services and no conditional fields or errors', () => {\n    setup();\n    expect(screen.getByRole('heading', { level: 1, name: /request accessibility services/i })).toBeTruthy();\n    const services = screen.getByRole('group', { name: /services/i });\n    expect(within(services).getAllByRole('checkbox')).toHaveLength(4);\n    for (const name of [RENTAL, INTERPRETER, KIT, QUIET]) {\n      const box = within(services).getByRole('checkbox', { name }) as HTMLInputElement;\n      expect(box.checked).toBe(false);\n      expect(description(box).length).toBeGreaterThan(0);\n    }\n    expect(screen.getByRole('group', { name: /dates/i })).toBeTruthy();\n    expect(screen.getByRole('group', { name: /your details/i })).toBeTruthy();\n    for (const name of [/first day/i, /last day/i]) {\n      expect(select(name).selectedOptions[0].textContent).toMatch(/select one/i);\n    }\n    expect(textbox(/guest name/i)).toBeTruthy();\n    expect(screen.getByRole('radiogroup', { name: /preferred contact method/i })).toBeTruthy();\n    expect(button(/review request/i)).toBeTruthy();\n    expect(screen.queryByRole('radiogroup', { name: /equipment type/i })).toBeNull();\n    expect(screen.queryByRole('combobox', { name: /^show/i })).toBeNull();\n    expect(screen.queryByRole('combobox', { name: /quiet room time/i })).toBeNull();\n    expect(screen.queryByRole('textbox', { name: /email address|mobile number|phone number/i })).toBeNull();\n    expect(screen.queryByRole('heading', { name: /there is a problem/i })).toBeNull();\n    expect(screen.queryByRole('dialog')).toBeNull();\n  });\n\n  it('AC2: reveals and removes conditional controls without moving focus', async () => {\n    const user = setup();\n    for (const name of [RENTAL, INTERPRETER, QUIET]) {\n      await tabTo(user, checkbox(name));\n      await user.keyboard(' ');\n      expect(checkbox(name).checked).toBe(true);\n      expect(document.activeElement).toBe(checkbox(name));\n    }\n    expect(screen.getByRole('radiogroup', { name: /equipment type/i })).toBeTruthy();\n    expect(select(/^show/i)).toBeTruthy();\n    expect(select(/quiet room time/i)).toBeTruthy();\n\n    await user.click(radio(/text message/i));\n    expect(document.activeElement).toBe(radio(/text message/i));\n    expect(textbox(/mobile number/i)).toBeTruthy();\n    expect(screen.queryByRole('textbox', { name: /email address|relay/i })).toBeNull();\n\n    await user.click(radio(/relay service/i));\n    expect(document.activeElement).toBe(radio(/relay service/i));\n    expect(textbox(/phone number for relay/i)).toBeTruthy();\n    expect(screen.queryByRole('textbox', { name: /mobile number|email address/i })).toBeNull();\n\n    await user.click(checkbox(QUIET));\n    expect(document.activeElement).toBe(checkbox(QUIET));\n    expect(screen.queryByRole('combobox', { name: /quiet room time/i })).toBeNull();\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(screen.queryByRole('heading', { name: /there is a problem/i })).toBeNull();\n  });\n\n  it('AC3: shows a focused, ordered error summary for an empty request and links to the field', async () => {\n    const user = setup();\n    await tabTo(user, button(/review request/i));\n    await user.keyboard('{Enter}');\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(summaryMessages()).toEqual([\n      'Select at least one service.',\n      'Select the first day you need services.',\n      'Select the last day you need services.',\n      'Enter the guest name.',\n      'Select how we should contact you.',\n    ]);\n    expect(description(select(/first day/i))).toContain('Select the first day you need services.');\n    expect(description(select(/last day/i))).toContain('Select the last day you need services.');\n    expect(description(textbox(/guest name/i))).toContain('Enter the guest name.');\n    for (const el of [select(/first day/i), select(/last day/i), textbox(/guest name/i)]) {\n      expect(el.getAttribute('aria-invalid')).toBe('true');\n    }\n    const link = screen.getByRole('link', { name: /enter the guest name/i });\n    await tabTo(user, link);\n    await user.keyboard('{Enter}');\n    expect(document.activeElement).toBe(textbox(/guest name/i));\n  });\n\n  it('AC4: reports option, date order and contact format errors and keeps values', async () => {\n    const user = setup();\n    await user.click(checkbox(RENTAL));\n    await user.click(checkbox(INTERPRETER));\n    await user.click(checkbox(QUIET));\n    await user.selectOptions(select(/first day/i), LAST);\n    await user.selectOptions(select(/last day/i), 'Tuesday 9 March 2027');\n    await user.type(textbox(/guest name/i), 'Mei Harper');\n    await user.click(radio(/^email$/i));\n    await user.type(textbox(/email address/i), 'mei.harper');\n    await user.click(button(/review request/i));\n\n    const shared = [\n      'Select an equipment type: manual wheelchair or mobility scooter.',\n      'Select a show for the sign-language interpreter.',\n      'Select a time for the quiet room.',\n      'Last day must be the same as or after the first day.',\n    ];\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(summaryMessages()).toEqual([...shared, 'Enter an email address in the format name@example.com.']);\n    expect(textbox(/guest name/i).value).toBe('Mei Harper');\n    expect(textbox(/email address/i).value).toBe('mei.harper');\n    expect(select(/first day/i).selectedOptions[0].textContent).toContain(LAST);\n\n    await user.clear(textbox(/email address/i));\n    await user.click(button(/review request/i));\n    expect(summaryMessages()).toEqual([...shared, 'Enter your email address.']);\n\n    await user.click(radio(/text message/i));\n    await user.clear(textbox(/mobile number/i));\n    await user.click(button(/review request/i));\n    expect(summaryMessages()).toEqual([...shared, 'Enter your mobile number.']);\n    await user.type(textbox(/mobile number/i), '555');\n    await user.click(button(/review request/i));\n    expect(summaryMessages()).toEqual([...shared, 'Enter a mobile number with at least 10 digits.']);\n\n    await user.click(radio(/relay service/i));\n    await user.clear(textbox(/phone number for relay/i));\n    await user.click(button(/review request/i));\n    expect(summaryMessages()).toEqual([...shared, 'Enter the phone number for relay calls.']);\n    await user.type(textbox(/phone number for relay/i), '555');\n    await user.click(button(/review request/i));\n    expect(summaryMessages()).toEqual([...shared, 'Enter a relay phone number with at least 10 digits.']);\n  });\n\n  it('AC5: clears earlier errors and opens a review dialog with the entered values', async () => {\n    const user = setup();\n    await user.click(button(/review request/i));\n    await fillValidRequest(user);\n    await user.click(button(/review request/i));\n\n    const dialog = await screen.findByRole('dialog', { name: /review your request/i });\n    const heading = within(dialog).getByRole('heading', { name: /review your request/i });\n    expect(document.activeElement).toBe(heading);\n    expect(heading.getAttribute('tabindex')).toBe('-1');\n    for (const value of [\n      'Wheelchair or scooter rental',\n      'Sign-language interpreter for a show',\n      'Mobility scooter',\n      SHOW,\n      FIRST,\n      LAST,\n      'Mei Harper',\n      'Text message',\n      '(555) 010-0142',\n    ]) {\n      expect(dialog.textContent).toContain(value);\n    }\n    expect(dialog.textContent).not.toMatch(/quiet room time/i);\n    expect(within(dialog).getByRole('button', { name: /edit request/i })).toBeTruthy();\n    expect(within(dialog).getByRole('button', { name: /submit request/i })).toBeTruthy();\n    expect(screen.queryByText(/there is a problem/i)).toBeNull();\n    expect(screen.queryByText(/enter the guest name/i)).toBeNull();\n  });\n\n  it('AC6: Edit request closes the dialog, restores focus and keeps values', async () => {\n    const user = setup();\n    await fillValidRequest(user);\n    await user.click(button(/review request/i));\n    const dialog = await screen.findByRole('dialog', { name: /review your request/i });\n    await tabTo(user, within(dialog).getByRole('button', { name: /edit request/i }));\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(button(/review request/i));\n    expect(checkbox(RENTAL).checked).toBe(true);\n    expect(checkbox(INTERPRETER).checked).toBe(true);\n    expect(radio(/mobility scooter/i).checked).toBe(true);\n    expect(textbox(/guest name/i).value).toBe('Mei Harper');\n    expect(textbox(/mobile number/i).value).toBe('(555) 010-0142');\n    expect(screen.queryByRole('heading', { name: /request sent/i })).toBeNull();\n  });\n\n  it('AC7: submitting shows the confirmation in an existing status region and can start over', async () => {\n    const user = setup();\n    const regions = screen.getAllByRole('status');\n    await fillValidRequest(user);\n    await user.click(button(/review request/i));\n    await user.click(await screen.findByRole('button', { name: /submit request/i }));\n\n    const heading = await screen.findByRole('heading', { level: 2, name: /request sent/i });\n    expect(document.activeElement).toBe(heading);\n    expect(heading.getAttribute('tabindex')).toBe('-1');\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(screen.queryByRole('button', { name: /review request/i })).toBeNull();\n    await screen.findByText(/HL-ACC-0427/);\n    const announced = regions.map((r) => r.textContent ?? '').join(' ');\n    expect(announced).toContain('Your reference is HL-ACC-0427.');\n    expect(announced).toContain('We will contact you by text message to confirm.');\n\n    await user.click(button(/start a new request/i));\n    expect(document.activeElement).toBe(\n      screen.getByRole('heading', { level: 1, name: /request accessibility services/i }),\n    );\n    expect(checkbox(RENTAL).checked).toBe(false);\n    expect(textbox(/guest name/i).value).toBe('');\n  });\n\n  it('AC8: a request with all four services and relay contact can be completed by keyboard', async () => {\n    const user = setup();\n    await tabTo(user, checkbox(RENTAL));\n    await user.keyboard(' ');\n    await tabTo(user, radio(/manual wheelchair/i));\n    await user.keyboard(' ');\n    for (const name of [INTERPRETER, KIT, QUIET]) {\n      if (name === KIT) {\n        await tabTo(user, select(/^show/i));\n        await user.selectOptions(select(/^show/i), SHOW);\n      }\n      await tabTo(user, checkbox(name));\n      await user.keyboard(' ');\n    }\n    await tabTo(user, select(/quiet room time/i));\n    // Option values are not named in the spec: pick the first real option.\n    await user.selectOptions(select(/quiet room time/i), select(/quiet room time/i).options[1]);\n    await tabTo(user, select(/first day/i));\n    await user.selectOptions(select(/first day/i), FIRST);\n    await tabTo(user, select(/last day/i));\n    await user.selectOptions(select(/last day/i), LAST);\n    await tabTo(user, textbox(/guest name/i));\n    await user.keyboard('Mei Harper');\n    await tabTo(user, radio(/^email$/i));\n    await user.keyboard('{ArrowDown}{ArrowDown}');\n    expect(radio(/relay service/i).checked).toBe(true);\n    await tabTo(user, textbox(/phone number for relay/i));\n    await user.keyboard('5550100142');\n    await tabTo(user, button(/review request/i));\n    await user.keyboard('{Enter}');\n\n    await screen.findByRole('dialog', { name: /review your request/i });\n    await tabTo(user, button(/submit request/i));\n    await user.keyboard('{Enter}');\n    const sent = await screen.findByRole('heading', { name: /request sent/i });\n    expect(document.activeElement).toBe(sent);\n    await user.tab();\n    expect(document.activeElement).toBe(button(/start a new request/i));\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": ".hl-main { overflow-wrap: anywhere; }\n\n.req-group {\n  min-inline-size: 0;\n  margin: 0 0 1.5rem;\n  padding: 1rem;\n  border: 2px solid var(--hl-line);\n  border-radius: var(--hl-radius);\n  background: var(--hl-surface);\n}\n.req-group > legend { font-size: 1.15rem; font-weight: 700; padding: 0 0.25rem; }\n\n.req-sub { min-inline-size: 0; margin: 0.5rem 0 1rem; padding: 0 0 0 0.75rem; border: 0; border-left: 4px solid var(--hl-line); }\n.req-sub > legend { font-weight: 600; padding: 0; }\n\n.req-group--error { border-color: var(--hl-danger); border-width: 2px 2px 2px 6px; }\n.req-sub.req-group--error { border-width: 0 0 0 6px; }\n\n.req-service { margin-bottom: 0.75rem; }\n.req-choice { display: flex; align-items: flex-start; gap: 0.5rem; min-height: 32px; padding: 0.25rem 0; }\n.req-choice input { flex: none; width: 1.5rem; height: 1.5rem; margin: 0; accent-color: var(--hl-harbor); }\n.req-choice label, .req-choice span { min-width: 0; min-height: 24px; }\n.req-service > .req-choice label { font-weight: 600; flex: 1; }\n.req-hint, .req-description { margin: 0 0 0.5rem; color: var(--hl-ink-muted); }\n.req-description { padding-left: 2rem; }\n\n.req-error { margin: 0.25rem 0; color: var(--hl-danger); font-weight: 600; }\n\n.hl-input { width: 100%; max-width: 100%; min-width: 0; }\n.hl-input[aria-invalid='true'] { border-width: 4px; }\n\n.req-summary { margin-bottom: 1.5rem; padding: 0 1rem; border: 4px solid var(--hl-danger); border-radius: var(--hl-radius); background: var(--hl-surface); }\n.req-summary a { display: inline-block; min-height: 24px; padding: 0.125rem 0; }\n\n.hl-backdrop { grid-template-columns: minmax(0, 520px); justify-content: center; }\n.hl-dialog { min-width: 0; overflow-wrap: anywhere; }\n.hl-dialog__title:focus { outline: 3px solid var(--hl-focus); outline-offset: 2px; }\n.req-review dt { font-weight: 700; }\n.req-review dd { margin: 0 0 0.75rem; }\n.req-review ul { margin: 0; padding-left: 1.25rem; }\n.req-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }\n\ninput, select, button, a, h1, h2 { scroll-margin: 1rem; }\n",
+  "src/App.test.tsx": "import { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { describe, it, expect } from 'vitest';\nimport { App } from './App';\n\ntype User = ReturnType<typeof userEvent.setup>;\n\nasync function fillValidRequest(user: User) {\n  await user.click(screen.getByRole('checkbox', { name: 'Sensory-friendly kit' }));\n  await user.selectOptions(screen.getByRole('combobox', { name: 'First day' }), 'Monday 8 March 2027');\n  await user.selectOptions(screen.getByRole('combobox', { name: 'Last day' }), 'Wednesday 10 March 2027');\n  await user.type(screen.getByRole('textbox', { name: 'Guest name' }), '  Mei Harper  ');\n  await user.click(screen.getByRole('radio', { name: 'Text message' }));\n  await user.type(screen.getByRole('textbox', { name: 'Mobile number for texts' }), '(555) 010-0142');\n}\n\nconst review = (user: User) => user.click(screen.getByRole('button', { name: 'Review request' }));\n\ndescribe('Accessibility services request', () => {\n  it('reveals conditional controls only while their service is checked', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    expect(screen.queryByRole('radiogroup', { name: 'Equipment type' })).not.toBeInTheDocument();\n    const rental = screen.getByRole('checkbox', { name: 'Wheelchair or scooter rental' });\n    await user.click(rental);\n    expect(screen.getByRole('radiogroup', { name: 'Equipment type' })).toBeInTheDocument();\n    expect(rental).toHaveFocus();\n    await user.click(rental);\n    expect(screen.queryByRole('radiogroup', { name: 'Equipment type' })).not.toBeInTheDocument();\n  });\n\n  it('lists errors in order, focuses the summary and links to fields', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await review(user);\n    const summary = screen.getByRole('group', { name: 'There is a problem' });\n    expect(summary).toHaveFocus();\n    expect(within(summary).getAllByRole('link').map((a) => a.textContent)).toEqual([\n      'Select at least one service.',\n      'Select the first day you need services.',\n      'Select the last day you need services.',\n      'Enter the guest name.',\n      'Select how we should contact you.',\n    ]);\n    await user.click(within(summary).getByRole('link', { name: 'Enter the guest name.' }));\n    const name = screen.getByRole('textbox', { name: 'Guest name' });\n    expect(name).toHaveFocus();\n    expect(name).toHaveAccessibleDescription('Enter the guest name.');\n    expect(name).toHaveAttribute('aria-invalid', 'true');\n  });\n\n  it('reviews trimmed values and returns focus on Escape with values kept', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await fillValidRequest(user);\n    await review(user);\n    const dialog = screen.getByRole('dialog', { name: 'Review your request' });\n    expect(within(dialog).getByRole('heading', { name: 'Review your request' })).toHaveFocus();\n    expect(within(dialog).getByText('Mei Harper')).toBeInTheDocument();\n    expect(within(dialog).queryByText('Quiet room time')).not.toBeInTheDocument();\n    expect(within(dialog).getAllByRole('button').map((b) => b.textContent)).toEqual(['Edit request', 'Submit request']);\n    await user.tab({ shift: true });\n    expect(within(dialog).getByRole('button', { name: 'Submit request' })).toHaveFocus();\n    await user.tab();\n    expect(within(dialog).getByRole('button', { name: 'Edit request' })).toHaveFocus();\n    await user.keyboard('{Escape}');\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(screen.getByRole('button', { name: 'Review request' })).toHaveFocus();\n    expect(screen.getByRole('checkbox', { name: 'Sensory-friendly kit' })).toBeChecked();\n  });\n\n  it('submits, confirms and starts again', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await fillValidRequest(user);\n    await review(user);\n    const status = screen.getByRole('status', { hidden: true });\n    await user.click(screen.getByRole('button', { name: 'Submit request' }));\n    expect(screen.getByRole('heading', { name: 'Request sent' })).toHaveFocus();\n    expect(status).toHaveTextContent('Your reference is HL-ACC-0427.');\n    expect(status).toHaveTextContent('We will contact you by text message to confirm.');\n    await user.click(screen.getByRole('button', { name: 'Start a new request' }));\n    expect(screen.getByRole('heading', { level: 1 })).toHaveFocus();\n    expect(screen.getByRole('checkbox', { name: 'Sensory-friendly kit' })).not.toBeChecked();\n  });\n});\n",
+  "src/App.tsx": "import { useEffect, useRef, useState } from 'react';\nimport { AppShell, Button } from './kit';\nimport { CONTACT_METHODS, REFERENCE } from './data';\nimport { INITIAL_VALUES, validate, type FormError, type FormValues } from './requestModel';\nimport { RequestForm } from './RequestForm';\nimport { ReviewDialog } from './ReviewDialog';\nimport './app.css';\n\ntype View = 'form' | 'review' | 'sent';\n\nexport function App() {\n  const [values, setValues] = useState<FormValues>(INITIAL_VALUES);\n  const [errors, setErrors] = useState<FormError[]>([]);\n  const [attempt, setAttempt] = useState(0);\n  const [view, setView] = useState<View>('form');\n  const previousView = useRef<View>('form');\n  const titleRef = useRef<HTMLHeadingElement>(null);\n  const sentRef = useRef<HTMLHeadingElement>(null);\n  const reviewRef = useRef<HTMLButtonElement>(null);\n\n  useEffect(() => {\n    document.title = 'Accessibility services request | Harborlight Resort';\n    document.documentElement.lang = 'en';\n  }, []);\n\n  // Move focus only when the view changes, never on first load.\n  useEffect(() => {\n    const previous = previousView.current;\n    previousView.current = view;\n    if (previous === view) return;\n    if (view === 'sent') sentRef.current?.focus();\n    else if (view === 'form') (previous === 'sent' ? titleRef : reviewRef).current?.focus();\n  }, [view]);\n\n  function review() {\n    const found = validate(values);\n    setErrors(found);\n    if (found.length > 0) setAttempt((n) => n + 1);\n    else {\n      setAttempt(0);\n      setView('review');\n    }\n  }\n\n  function restart() {\n    setValues(INITIAL_VALUES);\n    setErrors([]);\n    setAttempt(0);\n    setView('form');\n  }\n\n  const sent = view === 'sent';\n  const method = CONTACT_METHODS.find((m) => m.id === values.method);\n\n  return (\n    <AppShell title=\"Harborlight Resort\">\n      <h1 ref={titleRef} tabIndex={-1}>Request accessibility services</h1>\n      {sent && <h2 ref={sentRef} tabIndex={-1}>Request sent</h2>}\n      {/* Always mounted, so the confirmation is announced when its text arrives. */}\n      <div role=\"status\">\n        {sent && (\n          <>\n            <p>{`Your reference is ${REFERENCE}.`}</p>\n            <p>{`We will contact you by ${method?.words} to confirm.`}</p>\n          </>\n        )}\n      </div>\n      {sent && <Button onClick={restart}>Start a new request</Button>}\n      {!sent && (\n        <RequestForm\n          values={values}\n          errors={errors}\n          attempt={attempt}\n          onChange={(patch) => setValues((current) => ({ ...current, ...patch }))}\n          onReview={review}\n          reviewRef={reviewRef}\n        />\n      )}\n      {view === 'review' && (\n        <ReviewDialog values={values} onEdit={() => setView('form')} onSubmit={() => setView('sent')} />\n      )}\n    </AppShell>\n  );\n}\n",
+  "src/data.ts": "/** Synthetic fixtures for the fictional Harborlight Resort. */\nexport const SERVICES = [\n  {\n    id: 'wheelchair',\n    name: 'Wheelchair or scooter rental',\n    description: 'Borrow a manual wheelchair or mobility scooter for use around the resort.',\n  },\n  {\n    id: 'interpreter',\n    name: 'Sign-language interpreter for a show',\n    description: 'An American Sign Language interpreter at one evening show. We will confirm the night with you.',\n  },\n  {\n    id: 'sensory',\n    name: 'Sensory-friendly kit',\n    description: 'Ear defenders, tinted glasses and fidget items to collect at the front desk.',\n  },\n  {\n    id: 'quiet',\n    name: 'Quiet room booking',\n    description: 'A low-light, low-noise room to rest in for one hour.',\n  },\n] as const;\n\nexport const EQUIPMENT = ['Manual wheelchair', 'Mobility scooter'] as const;\n\nexport const SHOWS = [\n  'Tide and Lantern Revue, 19:00',\n  'Harbor Tales Puppet Hour, 17:30',\n  'Starlit Pier Concert, 20:15',\n] as const;\n\nexport const QUIET_TIMES = [\n  'Driftwood Room, 10:00 to 11:00',\n  'Driftwood Room, 14:00 to 15:00',\n  'Seaglass Room, 16:00 to 17:00',\n] as const;\n\nexport const DAYS = [\n  'Monday 8 March 2027',\n  'Tuesday 9 March 2027',\n  'Wednesday 10 March 2027',\n  'Thursday 11 March 2027',\n  'Friday 12 March 2027',\n  'Saturday 13 March 2027',\n  'Sunday 14 March 2027',\n] as const;\n\nexport const CONTACT_METHODS = [\n  { id: 'email', name: 'Email', words: 'email' },\n  { id: 'text', name: 'Text message', words: 'text message' },\n  { id: 'relay', name: 'Relay service', words: 'relay service' },\n] as const;\n\nexport const REFERENCE = 'HL-ACC-0427';\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './kit/tokens.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/RequestForm.tsx": "import { useEffect, useRef, type FormEvent, type MouseEvent, type Ref } from 'react';\nimport { Button, SelectField, TextField } from './kit';\nimport { CONTACT_METHODS, DAYS, EQUIPMENT, QUIET_TIMES, SERVICES, SHOWS } from './data';\nimport { CONTACT_FIELDS, type FieldKey, type FormError, type FormValues } from './requestModel';\n\ninterface Props {\n  values: FormValues;\n  errors: FormError[];\n  /** Counts failed reviews, so the summary takes focus each time. */\n  attempt: number;\n  onChange: (patch: Partial<FormValues>) => void;\n  onReview: () => void;\n  reviewRef: Ref<HTMLButtonElement>;\n}\n\nconst toOptions = (items: readonly string[]) => [\n  { value: '', label: 'Select one' },\n  ...items.map((item) => ({ value: item, label: item })),\n];\n\nfunction ErrorText({ id, message }: { id: string; message?: string }) {\n  if (!message) return null;\n  return (\n    <p id={id} className=\"req-error\">\n      <span aria-hidden=\"true\">⚠ </span>\n      {message}\n    </p>\n  );\n}\n\n/** Where to send focus if a linked control is no longer on the page. */\nconst FALLBACK: Partial<Record<FieldKey, FieldKey>> = {\n  equipment: 'services',\n  show: 'services',\n  quietTime: 'services',\n  email: 'method',\n  mobile: 'method',\n  relay: 'method',\n};\n\nconst FALLBACK_SERVICE: Partial<Record<FieldKey, string>> = {\n  equipment: 'wheelchair',\n  show: 'interpreter',\n  quietTime: 'quiet',\n};\n\nfunction focusField(event: MouseEvent, field: FieldKey) {\n  event.preventDefault();\n  let target = document.querySelector<HTMLElement>(`#field-${field} :is(input, select)`);\n  if (!target) {\n    const service = FALLBACK_SERVICE[field];\n    target = service\n      ? document.getElementById(`service-${service}`)\n      : document.querySelector<HTMLElement>(`#field-${FALLBACK[field]} input`);\n  }\n  target?.focus();\n  target?.scrollIntoView?.({ block: 'center' });\n}\n\nexport function RequestForm({ values, errors, attempt, onChange, onReview, reviewRef }: Props) {\n  const summaryRef = useRef<HTMLDivElement>(null);\n\n  useEffect(() => {\n    if (attempt > 0) summaryRef.current?.focus();\n  }, [attempt]);\n\n  const errorFor = (field: FieldKey) => errors.find((e) => e.field === field)?.message;\n  const servicesError = errorFor('services');\n  const equipmentError = errorFor('equipment');\n  const methodError = errorFor('method');\n  const contact = values.method ? CONTACT_FIELDS[values.method] : null;\n\n  function submit(event: FormEvent) {\n    event.preventDefault();\n    onReview();\n  }\n\n  return (\n    <>\n      {errors.length > 0 ? (\n        <div ref={summaryRef} className=\"req-summary\" role=\"group\" tabIndex={-1} aria-labelledby=\"error-heading\">\n          <h2 id=\"error-heading\">There is a problem</h2>\n          <ul>\n            {errors.map((e) => (\n              <li key={e.field}>\n                <a href={`#field-${e.field}`} onClick={(event) => focusField(event, e.field)}>\n                  {e.message}\n                </a>\n              </li>\n            ))}\n          </ul>\n        </div>\n      ) : null}\n\n      <form noValidate onSubmit={submit}>\n        <p>All questions are required.</p>\n\n        <fieldset\n          id=\"field-services\"\n          className={servicesError ? 'req-group req-group--error' : 'req-group'}\n          aria-describedby={servicesError ? 'services-hint services-error' : 'services-hint'}\n        >\n          <legend>Services</legend>\n          <p id=\"services-hint\" className=\"req-hint\">Select at least one.</p>\n          <ErrorText id=\"services-error\" message={servicesError} />\n          {SERVICES.map((service) => (\n            <div key={service.id} className=\"req-service\">\n              <div className=\"req-choice\">\n                <input\n                  type=\"checkbox\"\n                  id={`service-${service.id}`}\n                  checked={values.services[service.id]}\n                  aria-describedby={`service-${service.id}-desc`}\n                  aria-invalid={servicesError ? true : undefined}\n                  onChange={(e) => onChange({ services: { ...values.services, [service.id]: e.target.checked } })}\n                />\n                <label htmlFor={`service-${service.id}`}>{service.name}</label>\n              </div>\n              <p id={`service-${service.id}-desc`} className=\"req-description\">{service.description}</p>\n\n              {service.id === 'wheelchair' && values.services.wheelchair ? (\n                <fieldset\n                  id=\"field-equipment\"\n                  role=\"radiogroup\"\n                  className={equipmentError ? 'req-sub req-group--error' : 'req-sub'}\n                  aria-labelledby=\"equipment-legend\"\n                  aria-describedby={equipmentError ? 'equipment-error' : undefined}\n                  aria-invalid={equipmentError ? true : undefined}\n                >\n                  <legend id=\"equipment-legend\">Equipment type</legend>\n                  <ErrorText id=\"equipment-error\" message={equipmentError} />\n                  {EQUIPMENT.map((option) => (\n                    <label key={option} className=\"req-choice\">\n                      <input\n                        type=\"radio\"\n                        name=\"equipment\"\n                        checked={values.equipment === option}\n                        aria-invalid={equipmentError ? true : undefined}\n                        onChange={() => onChange({ equipment: option })}\n                      />\n                      <span>{option}</span>\n                    </label>\n                  ))}\n                </fieldset>\n              ) : null}\n\n              {service.id === 'interpreter' && values.services.interpreter ? (\n                <div id=\"field-show\" className=\"req-sub\">\n                  <SelectField\n                    label=\"Show\"\n                    value={values.show}\n                    error={errorFor('show')}\n                    options={toOptions(SHOWS)}\n                    onChange={(e) => onChange({ show: e.target.value })}\n                  />\n                </div>\n              ) : null}\n\n              {service.id === 'quiet' && values.services.quiet ? (\n                <div id=\"field-quietTime\" className=\"req-sub\">\n                  <SelectField\n                    label=\"Quiet room time\"\n                    value={values.quietTime}\n                    error={errorFor('quietTime')}\n                    options={toOptions(QUIET_TIMES)}\n                    onChange={(e) => onChange({ quietTime: e.target.value })}\n                  />\n                </div>\n              ) : null}\n            </div>\n          ))}\n        </fieldset>\n\n        <fieldset className=\"req-group\">\n          <legend>Dates</legend>\n          {(['firstDay', 'lastDay'] as const).map((key) => (\n            <div key={key} id={`field-${key}`}>\n              <SelectField\n                label={key === 'firstDay' ? 'First day' : 'Last day'}\n                value={values[key]}\n                error={errorFor(key)}\n                options={toOptions(DAYS)}\n                onChange={(e) => onChange({ [key]: e.target.value })}\n              />\n            </div>\n          ))}\n        </fieldset>\n\n        <fieldset className=\"req-group\">\n          <legend>Your details</legend>\n          <div id=\"field-guestName\">\n            <TextField\n              label=\"Guest name\"\n              autoComplete=\"name\"\n              value={values.guestName}\n              error={errorFor('guestName')}\n              onChange={(e) => onChange({ guestName: e.target.value })}\n            />\n          </div>\n\n          <fieldset\n            id=\"field-method\"\n            role=\"radiogroup\"\n            className={methodError ? 'req-sub req-group--error' : 'req-sub'}\n            aria-labelledby=\"method-legend\"\n            aria-describedby={methodError ? 'method-error' : undefined}\n            aria-invalid={methodError ? true : undefined}\n          >\n            <legend id=\"method-legend\">Preferred contact method</legend>\n            <ErrorText id=\"method-error\" message={methodError} />\n            {CONTACT_METHODS.map((method) => (\n              <label key={method.id} className=\"req-choice\">\n                <input\n                  type=\"radio\"\n                  name=\"method\"\n                  checked={values.method === method.id}\n                  aria-invalid={methodError ? true : undefined}\n                  onChange={() => onChange({ method: method.id })}\n                />\n                <span>{method.name}</span>\n              </label>\n            ))}\n          </fieldset>\n\n          {contact ? (\n            <div key={contact.key} id={`field-${contact.key}`}>\n              <TextField\n                label={contact.label}\n                type={contact.type}\n                autoComplete={contact.autoComplete}\n                value={values[contact.key]}\n                error={errorFor(contact.key)}\n                onChange={(e) => onChange({ [contact.key]: e.target.value })}\n              />\n            </div>\n          ) : null}\n        </fieldset>\n\n        <Button ref={reviewRef} type=\"submit\">Review request</Button>\n      </form>\n    </>\n  );\n}\n",
+  "src/requestModel.ts": "import { CONTACT_METHODS, DAYS, SERVICES } from './data';\n\nexport type ServiceId = (typeof SERVICES)[number]['id'];\nexport type ContactMethod = (typeof CONTACT_METHODS)[number]['id'];\n/** The key under which each method's contact value is stored. */\nexport type ContactKey = 'email' | 'mobile' | 'relay';\n\nexport interface FormValues {\n  services: Record<ServiceId, boolean>;\n  equipment: string;\n  show: string;\n  quietTime: string;\n  firstDay: string;\n  lastDay: string;\n  guestName: string;\n  method: '' | ContactMethod;\n  email: string;\n  mobile: string;\n  relay: string;\n}\n\nexport type FieldKey =\n  | 'services'\n  | 'equipment'\n  | 'show'\n  | 'quietTime'\n  | 'firstDay'\n  | 'lastDay'\n  | 'guestName'\n  | 'method'\n  | ContactKey;\n\nexport interface FormError {\n  field: FieldKey;\n  message: string;\n}\n\nexport const INITIAL_VALUES: FormValues = {\n  services: { wheelchair: false, interpreter: false, sensory: false, quiet: false },\n  equipment: '',\n  show: '',\n  quietTime: '',\n  firstDay: '',\n  lastDay: '',\n  guestName: '',\n  method: '',\n  email: '',\n  mobile: '',\n  relay: '',\n};\n\nexport const CONTACT_FIELDS = {\n  email: { key: 'email', label: 'Email address', type: 'email', autoComplete: 'email' },\n  text: { key: 'mobile', label: 'Mobile number for texts', type: 'tel', autoComplete: 'tel' },\n  relay: { key: 'relay', label: 'Phone number for relay calls', type: 'tel', autoComplete: 'tel' },\n} as const;\n\nconst EMAIL = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;\n\nfunction isPhone(value: string): boolean {\n  return /^\\+?[0-9 ()-]+$/.test(value) && value.replace(/\\D/g, '').length >= 10;\n}\n\nconst CONTACT_ERRORS: Record<ContactKey, { empty: string; invalid: string }> = {\n  email: {\n    empty: 'Enter your email address.',\n    invalid: 'Enter an email address in the format name@example.com.',\n  },\n  mobile: {\n    empty: 'Enter your mobile number.',\n    invalid: 'Enter a mobile number with at least 10 digits.',\n  },\n  relay: {\n    empty: 'Enter the phone number for relay calls.',\n    invalid: 'Enter a relay phone number with at least 10 digits.',\n  },\n};\n\n/** Returns every problem, in form order. */\nexport function validate(v: FormValues): FormError[] {\n  const errors: FormError[] = [];\n  const add = (field: FieldKey, message: string) => errors.push({ field, message });\n  const dayIndex = (day: string) => DAYS.findIndex((d) => d === day);\n\n  if (!Object.values(v.services).some(Boolean)) add('services', 'Select at least one service.');\n  if (v.services.wheelchair && !v.equipment) {\n    add('equipment', 'Select an equipment type: manual wheelchair or mobility scooter.');\n  }\n  if (v.services.interpreter && !v.show) add('show', 'Select a show for the sign-language interpreter.');\n  if (v.services.quiet && !v.quietTime) add('quietTime', 'Select a time for the quiet room.');\n  if (!v.firstDay) add('firstDay', 'Select the first day you need services.');\n  if (!v.lastDay) add('lastDay', 'Select the last day you need services.');\n  else if (v.firstDay && dayIndex(v.lastDay) < dayIndex(v.firstDay)) {\n    add('lastDay', 'Last day must be the same as or after the first day.');\n  }\n  if (!v.guestName.trim()) add('guestName', 'Enter the guest name.');\n  if (!v.method) {\n    add('method', 'Select how we should contact you.');\n  } else {\n    const { key } = CONTACT_FIELDS[v.method];\n    const value = v[key].trim();\n    if (!value) add(key, CONTACT_ERRORS[key].empty);\n    else if (!(key === 'email' ? EMAIL.test(value) : isPhone(value))) add(key, CONTACT_ERRORS[key].invalid);\n  }\n  return errors;\n}\n",
+  "src/ReviewDialog.tsx": "import { useEffect, useRef, type ReactNode } from 'react';\nimport { Button, Dialog } from './kit';\nimport { CONTACT_METHODS, SERVICES } from './data';\nimport { CONTACT_FIELDS, type FormValues } from './requestModel';\n\ninterface Props {\n  values: FormValues;\n  onEdit: () => void;\n  onSubmit: () => void;\n}\n\nexport function ReviewDialog({ values, onEdit, onSubmit }: Props) {\n  const bodyRef = useRef<HTMLDivElement>(null);\n  const editRef = useRef<HTMLButtonElement>(null);\n  const submitRef = useRef<HTMLButtonElement>(null);\n\n  // Runs after the kit Dialog's own effect, which has already recorded the trigger.\n  useEffect(() => {\n    const panel = bodyRef.current?.closest<HTMLElement>('[role=\"dialog\"]');\n    if (!panel) return;\n\n    // The spec allows exactly two buttons, so the kit's extra close button is removed from use.\n    const close = panel.querySelector<HTMLElement>('.hl-dialog__header button');\n    close?.setAttribute('hidden', '');\n    close?.setAttribute('inert', '');\n\n    // Keep everything behind the dialog out of reach.\n    const background = Array.from(document.body.children).filter(\n      (el) => !el.contains(panel) && !el.hasAttribute('inert'),\n    );\n    background.forEach((el) => el.setAttribute('inert', ''));\n\n    const heading = panel.querySelector<HTMLElement>('h2');\n    heading?.setAttribute('tabindex', '-1');\n    heading?.focus();\n\n    function onKeyDown(event: KeyboardEvent) {\n      if (event.key !== 'Tab' || event.target !== heading) return;\n      event.preventDefault();\n      (event.shiftKey ? submitRef : editRef).current?.focus();\n    }\n    panel.addEventListener('keydown', onKeyDown);\n\n    return () => {\n      panel.removeEventListener('keydown', onKeyDown);\n      background.forEach((el) => el.removeAttribute('inert'));\n    };\n  }, []);\n\n  const selected = SERVICES.filter((s) => values.services[s.id]);\n  const method = CONTACT_METHODS.find((m) => m.id === values.method);\n  const contactValue = values.method ? values[CONTACT_FIELDS[values.method].key].trim() : '';\n\n  const rows: [string, ReactNode][] = [\n    ['Services', <ul key=\"services\">{selected.map((s) => <li key={s.id}>{s.name}</li>)}</ul>],\n    ['Equipment type', values.services.wheelchair ? values.equipment : ''],\n    ['Show', values.services.interpreter ? values.show : ''],\n    ['Quiet room time', values.services.quiet ? values.quietTime : ''],\n    ['First day', values.firstDay],\n    ['Last day', values.lastDay],\n    ['Guest name', values.guestName.trim()],\n    ['Contact method', method?.name],\n    ['Contact details', contactValue],\n  ];\n\n  return (\n    <Dialog open onClose={onEdit} title=\"Review your request\">\n      <div ref={bodyRef}>\n        <dl className=\"req-review\">\n          {rows\n            .filter(([, value]) => Boolean(value))\n            .map(([term, value]) => (\n              <div key={term}>\n                <dt>{term}</dt>\n                <dd>{value}</dd>\n              </div>\n            ))}\n        </dl>\n        <div className=\"req-actions\">\n          <Button ref={editRef} variant=\"secondary\" onClick={onEdit}>Edit request</Button>\n          <Button ref={submitRef} onClick={onSubmit}>Submit request</Button>\n        </div>\n      </div>\n    </Dialog>\n  );\n}\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 80,
+  "verified": true,
+  "head": "c0b43fa743304551b9626dad5d89c74bc6bd6159984da15d6213f07abd15c036",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

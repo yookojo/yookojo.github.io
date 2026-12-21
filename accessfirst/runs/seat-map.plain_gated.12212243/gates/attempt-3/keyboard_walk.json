@@ -1,0 +1,80 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1765,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 1, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 2,
+            "id": "k40",
+            "tag": "button",
+            "role": null,
+            "name": "Clear selection",
+            "focus_visible": true,
+            "rect": {
+              "x": 364,
+              "y": 575,
+              "w": 142,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k41",
+            "tag": "button",
+            "role": null,
+            "name": "Continue",
+            "focus_visible": true,
+            "rect": {
+              "x": 514,
+              "y": 575,
+              "w": 102,
+              "h": 44
+            }
+          },
+          {
+            "step": 4,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "composites": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 3,
+          "composite_members": 39,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 3,
+          "expected": 3,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

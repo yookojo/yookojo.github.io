@@ -1,0 +1,121 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1106,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "a",
+            "role": null,
+            "name": "Skip to main content",
+            "focus_visible": true,
+            "rect": {
+              "x": 8,
+              "y": 8,
+              "w": 179,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "button",
+            "role": null,
+            "name": "Add: Pool Cabana",
+            "focus_visible": true,
+            "rect": {
+              "x": 1021,
+              "y": 217,
+              "w": 66,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "button",
+            "role": null,
+            "name": "Add: Harbor Cruise",
+            "focus_visible": true,
+            "rect": {
+              "x": 1021,
+              "y": 303,
+              "w": 66,
+              "h": 44
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "button",
+            "role": null,
+            "name": "Add: Lantern-Making Class",
+            "focus_visible": true,
+            "rect": {
+              "x": 1021,
+              "y": 389,
+              "w": 66,
+              "h": 44
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "button",
+            "role": null,
+            "name": "Add: Quiet Garden Walk",
+            "focus_visible": true,
+            "rect": {
+              "x": 1021,
+              "y": 475,
+              "w": 66,
+              "h": 44
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "button",
+            "role": null,
+            "name": "Add: Evening Show",
+            "focus_visible": true,
+            "rect": {
+              "x": 1021,
+              "y": 561,
+              "w": 66,
+              "h": 44
+            }
+          },
+          {
+            "step": 7,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 6,
+          "composite_members": 0,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 6,
+          "expected": 6,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

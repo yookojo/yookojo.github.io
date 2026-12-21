@@ -1,0 +1,158 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 3850,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "a",
+            "role": null,
+            "name": "Skip to main content",
+            "focus_visible": true,
+            "rect": {
+              "x": 8,
+              "y": 8,
+              "w": 179,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "button",
+            "role": null,
+            "name": "Play slideshow",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 153,
+              "w": 142,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "button",
+            "role": null,
+            "name": "View Lagoon View King fullscreen",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 209,
+              "w": 920,
+              "h": 580
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "button",
+            "role": null,
+            "name": "Show Lagoon View King",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 645,
+              "w": 174,
+              "h": 114
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "button",
+            "role": null,
+            "name": "Show Garden Patio Double",
+            "focus_visible": true,
+            "rect": {
+              "x": 366,
+              "y": 645,
+              "w": 174,
+              "h": 114
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "button",
+            "role": null,
+            "name": "Show Tidepool Accessible Queen",
+            "focus_visible": true,
+            "rect": {
+              "x": 553,
+              "y": 645,
+              "w": 174,
+              "h": 114
+            }
+          },
+          {
+            "step": 7,
+            "id": "k6",
+            "tag": "button",
+            "role": null,
+            "name": "Show Lighthouse Loft Suite",
+            "focus_visible": true,
+            "rect": {
+              "x": 739,
+              "y": 645,
+              "w": 174,
+              "h": 114
+            }
+          },
+          {
+            "step": 8,
+            "id": "k7",
+            "tag": "button",
+            "role": null,
+            "name": "Show Boardwalk Family Bunk Room",
+            "focus_visible": true,
+            "rect": {
+              "x": 926,
+              "y": 645,
+              "w": 174,
+              "h": 114
+            }
+          },
+          {
+            "step": 9,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [
+          {
+            "trigger": "View Lagoon View King fullscreen",
+            "focus_moved_in": true,
+            "contained": true,
+            "escape_closes": true,
+            "focus_returned": true
+          }
+        ],
+        "composites": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 8,
+          "composite_members": 0,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 8,
+          "expected": 8,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

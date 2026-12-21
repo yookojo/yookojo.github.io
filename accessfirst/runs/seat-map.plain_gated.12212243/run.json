@@ -1,0 +1,1511 @@
+{
+ "schema": 1,
+ "run_id": "seat-map.plain_gated.12212243",
+ "created_at": "2026-12-21T22:48:14.181+00:00",
+ "intent": {
+  "id": "seat-map",
+  "title": "Theater seat picker",
+  "text": "A seat picker for the evening show at Harborlight Resort's Lantern Theater. It shows a visual map of the seats in rows facing the stage, colored by price tier, with sold-out seats grayed out. Guests click seats to select up to 6, see their selected seats and the total price update, can clear the selection, and press Continue to review the booking.",
+  "order": 7
+ },
+ "config": {
+  "name": "plain_gated",
+  "label": "Plain prompt + gates",
+  "description": "Bare React template with no component kit and a plain developer prompt, but every gate enforced: the accessibility gates and the repair loop have to do all the work.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build",
+   "axe",
+   "keyboard_walk",
+   "a11y_tree",
+   "a11y_judge"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "FAILED_GATES",
+ "verdict": "blocked",
+ "error": null,
+ "repairs": 3,
+ "wall_ms": 298671,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 16
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 32
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 32,
+   "end_ms": 66078
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 66078,
+   "end_ms": 104875
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 1,
+   "start_ms": 104875,
+   "end_ms": 136171
+  },
+  {
+   "name": "GATES",
+   "attempt": 1,
+   "start_ms": 136171,
+   "end_ms": 187296
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 2,
+   "start_ms": 187312,
+   "end_ms": 207719
+  },
+  {
+   "name": "GATES",
+   "attempt": 2,
+   "start_ms": 207719,
+   "end_ms": 237687
+  },
+  {
+   "name": "REPAIR",
+   "attempt": 3,
+   "start_ms": 237703,
+   "end_ms": 259187
+  },
+  {
+   "name": "GATES",
+   "attempt": 3,
+   "start_ms": 259187,
+   "end_ms": 298657
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 43297,
+    "cost_usd": 0.074431,
+    "input_tokens": 2,
+    "output_tokens": 6997,
+    "cache_read_tokens": 1567,
+    "cache_creation_tokens": 1075,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "architect",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 56718,
+    "cost_usd": 0.114914,
+    "input_tokens": 2,
+    "output_tokens": 8856,
+    "cache_read_tokens": 1740,
+    "cache_creation_tokens": 6544,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "test_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 45172,
+    "cost_usd": 0.105795,
+    "input_tokens": 2,
+    "output_tokens": 8090,
+    "cache_read_tokens": 1153,
+    "cache_creation_tokens": 6194,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "coder_plain",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 66016,
+   "cost_usd": 0.17404,
+   "input_tokens": 10,
+   "output_tokens": 10341,
+   "cache_read_tokens": 54141,
+   "cache_creation_tokens": 16299,
+   "num_turns": 9,
+   "tool_calls": 8
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 8765,
+   "cost_usd": 0.036739,
+   "input_tokens": 2,
+   "output_tokens": 1099,
+   "cache_read_tokens": 1208,
+   "cache_creation_tokens": 6406,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 31282,
+   "cost_usd": 0.078551,
+   "input_tokens": 12,
+   "output_tokens": 3512,
+   "cache_read_tokens": 57833,
+   "cache_creation_tokens": 9406,
+   "num_turns": 6,
+   "tool_calls": 5
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 16514,
+   "cost_usd": 0.047369,
+   "input_tokens": 2,
+   "output_tokens": 2274,
+   "cache_read_tokens": 1208,
+   "cache_creation_tokens": 6126,
+   "stop_reason": "tool_use"
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 20391,
+   "cost_usd": 0.070942,
+   "input_tokens": 12,
+   "output_tokens": 2487,
+   "cache_read_tokens": 61081,
+   "cache_creation_tokens": 9985,
+   "num_turns": 7,
+   "tool_calls": 6
+  },
+  {
+   "agent": "a11y_judge",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 16514,
+    "cost_usd": 0.047369,
+    "input_tokens": 2,
+    "output_tokens": 2274,
+    "cache_read_tokens": 1208,
+    "cache_creation_tokens": 6126,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "repair",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 21467,
+   "cost_usd": 0.074118,
+   "input_tokens": 12,
+   "output_tokens": 2741,
+   "cache_read_tokens": 61522,
+   "cache_creation_tokens": 10133,
+   "num_turns": 9,
+   "tool_calls": 8
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 11297,
+   "cost_usd": 0.033399,
+   "input_tokens": 2,
+   "output_tokens": 1409,
+   "cache_read_tokens": 1208,
+   "cache_creation_tokens": 4796,
+   "stop_reason": "tool_use"
+  }
+ ],
+ "budget": {
+  "calls_used": 7,
+  "calls_max": 14,
+  "repairs_used": 3,
+  "repairs_max": 3,
+  "usd_used": 0.515158,
+  "usd_max": 12.0,
+  "elapsed_s": 298.7,
+  "wall_max_s": 3600.0,
+  "input_tokens": 301404,
+  "output_tokens": 23863
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 15
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 655
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1594
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3515
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 234
+    },
+    {
+     "gate": "axe",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2272
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 10,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2651
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 785
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 1
+     },
+     "duration_ms": 8780
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 1,
+    "axe_serious_critical": 1,
+    "axe_nodes": 33,
+    "axe_rules": [
+     "label-content-name-mismatch"
+    ],
+    "keyboard_high": 10,
+    "keyboard_reachability": 0.06976744186046512,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": false,
+    "functional_passed": true
+   }
+  },
+  {
+   "attempt": 1,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 641
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1625
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 7155
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 219
+    },
+    {
+     "gate": "axe",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2260
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 10,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3546
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 802
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 2
+     },
+     "duration_ms": 16514
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 1,
+    "axe_serious_critical": 1,
+    "axe_nodes": 33,
+    "axe_rules": [
+     "label-content-name-mismatch"
+    ],
+    "keyboard_high": 10,
+    "keyboard_reachability": 0.5121951219512195,
+    "tree_high": 0,
+    "judge_high": 1,
+    "a11y_passed": false,
+    "functional_passed": false
+   }
+  },
+  {
+   "attempt": 2,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 15
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 609
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1625
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 2,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3375
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 233
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2204
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 10,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2646
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 794
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 2
+     },
+     "duration_ms": 0
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 10,
+    "keyboard_reachability": 0.06976744186046512,
+    "tree_high": 0,
+    "judge_high": 1,
+    "a11y_passed": false,
+    "functional_passed": false
+   }
+  },
+  {
+   "attempt": 3,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 16
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 592
+    },
+    {
+     "gate": "unit_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1532
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": false,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 2,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2905
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 219
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2131
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1765
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 799
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 3,
+      "LOW": 0
+     },
+     "duration_ms": 11297
+    }
+   ],
+   "enforced_passed": false,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": false
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 15
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 655
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1594
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3515
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 234
+   },
+   {
+    "gate": "axe",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2272
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 10,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2651
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 785
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 1,
+     "LOW": 1
+    },
+    "duration_ms": 8780
+   }
+  ],
+  "enforced_passed": false,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 1,
+   "axe_serious_critical": 1,
+   "axe_nodes": 33,
+   "axe_rules": [
+    "label-content-name-mismatch"
+   ],
+   "keyboard_high": 10,
+   "keyboard_reachability": 0.06976744186046512,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": false,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 3,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 16
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 592
+   },
+   {
+    "gate": "unit_tests",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 1,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1532
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": false,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 2,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2905
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 219
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2131
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1765
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 799
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 3,
+     "LOW": 0
+    },
+    "duration_ms": 11297
+   }
+  ],
+  "enforced_passed": false,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": false
+  }
+ },
+ "spec": {
+  "title": "Lantern Theater Seat Picker: evening show seat selection and booking review",
+  "problem": "Harborlight Resort guests need to choose seats for the Lantern Theater evening show, see what each seat costs, and check their choice before booking. A visual seat map that relies on color and mouse clicks shuts out keyboard, screen-reader and low-vision guests. The screen must show the map facing the stage, with price tiers and sold-out seats. It must let guests select up to 6 seats with a live total, clear the selection, and review it, and every state and action must be perceivable and operable without a mouse, sight or color vision.\n\nShared build contract (coder and test writer use these exact strings):\n\nPAGE: one h1 \"Choose your seats\". Below it, the text \"The Lantern Voyage · Lantern Theater · 19:30\" and \"Select up to 6 seats.\" A visible \"Stage\" label sits above the map, and row A is nearest the stage.\n\nLEGEND: the visible items \"G Gold $48\", \"S Silver $36\", \"B Bronze $24\", \"✓ Selected\", \"× Sold out\".\n\nMAP: an element with role=\"grid\" and accessible name \"Seat map\", containing 5 rows (role=\"row\") A to E. Each row has a rowheader with the row letter and 8 gridcells. Each gridcell holds one button.\n- Available seat button name: \"Row {row} seat {n}, {Tier}, ${price}\".\n- Sold seat button name: the same plus \", sold out\". It has aria-disabled=\"true\", stays focusable and has no aria-pressed.\n- Available seats have aria-pressed=\"false\" or \"true\". The name does not change when selected.\n- Visible seat content: the seat number plus G, S or B when available; ✓ is added when selected; a sold seat shows the number and ×, grayed.\n\nSUMMARY: h2 \"Your seats\"; the counter \"{count} of 6 seats selected\"; when empty, the text \"No seats selected yet.\"; otherwise a list named \"Selected seats\" with items \"Row {row}, seat {n}, {Tier}, ${price}\", ordered by row then seat number; the text \"Total: ${total}\"; buttons \"Clear selection\" and \"Continue\".\n\nMESSAGES: one role=\"status\" region, present and empty on load. Messages use \"1 seat\" for one and \"{count} seats\" otherwise.\n\nNo timers and no automatic selection changes.",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Marisol, keyboard-only user. Uses Tab, Shift+Tab, arrow keys, Enter, Space and Escape. Needs a visible focus indicator and does not want to Tab through 40 seats."
+   },
+   {
+    "id": "P2",
+    "description": "Devon, blind screen-reader user. Needs each seat's row, number, tier, price and availability in its accessible name, selected state exposed programmatically, and changes to the total announced."
+   },
+   {
+    "id": "P3",
+    "description": "Priya, low vision and red-green color vision deficiency. Zooms heavily and cannot rely on color to tell tiers, selected seats or sold seats apart."
+   },
+   {
+    "id": "P4",
+    "description": "Walter, has a hand tremor and some short-term memory difficulty. Needs adequately sized targets, a persistent list of chosen seats, plain messages and an easy way to undo mistakes."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "guest",
+    "want": "to see the seats arranged in rows facing the stage, with price tier and availability shown by more than color",
+    "so_that": "I can pick a location and price that suit me"
+   },
+   {
+    "id": "S2",
+    "as": "keyboard-only or screen-reader guest",
+    "want": "to move around the seat map with arrow keys and select or remove seats",
+    "so_that": "I can choose seats independently"
+   },
+   {
+    "id": "S3",
+    "as": "guest",
+    "want": "to see my selected seats and total price update, with a clear limit of 6",
+    "so_that": "I know what I am booking and what it costs"
+   },
+   {
+    "id": "S4",
+    "as": "guest",
+    "want": "to clear my selection in one action",
+    "so_that": "I can start over without removing seats one by one"
+   },
+   {
+    "id": "S5",
+    "as": "guest",
+    "want": "to review my seats and total after pressing Continue, then return if needed",
+    "so_that": "I can catch mistakes before booking"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "The app has just loaded",
+    "when": "The page is rendered",
+    "then": "The h1 \"Choose your seats\", the text \"The Lantern Voyage · Lantern Theater · 19:30\", \"Select up to 6 seats.\", \"Stage\" and all five legend items are visible. The grid \"Seat map\" has rows A to E with 8 seat buttons each (40 total). Exactly 7 (A4, A5, B1, C6, C7, D3, E8) have aria-disabled=\"true\" and names ending \", sold out\"; the other 33 have aria-pressed=\"false\". Buttons named \"Row A seat 1, Gold, $48\", \"Row C seat 1, Silver, $36\" and \"Row E seat 1, Bronze, $24\" exist. The summary shows \"0 of 6 seats selected\", \"No seats selected yet.\" and \"Total: $0\". The status region is empty.",
+    "wcag": [
+     "1.1.1",
+     "1.3.1",
+     "1.3.2",
+     "2.4.6",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC2",
+    "story": "S3",
+    "given": "No seats are selected",
+    "when": "The guest clicks \"Row C seat 1, Silver, $36\", then \"Row A seat 1, Gold, $48\", then \"Row E seat 1, Bronze, $24\", then clicks \"Row C seat 1, Silver, $36\" again",
+    "then": "After the third click, the list \"Selected seats\" reads in order \"Row A, seat 1, Gold, $48\", \"Row C, seat 1, Silver, $36\", \"Row E, seat 1, Bronze, $24\", with \"3 of 6 seats selected\" and \"Total: $108\", and the status reads \"Row E seat 1 added. 3 seats selected. Total $108.\" After the fourth click, C1 has aria-pressed=\"false\" and is gone from the list, the summary shows \"2 of 6 seats selected\" and \"Total: $72\", and the status reads \"Row C seat 1 removed. 2 seats selected. Total $72.\" Selected seats have aria-pressed=\"true\" and show ✓.",
+    "wcag": [
+     "1.4.1",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC3",
+    "story": "S2",
+    "given": "The page has just loaded and focus is at the start of the document",
+    "when": "The guest uses only the keyboard: Tab; ArrowRight; ArrowDown; End; Home; Control+End; Control+Home; Enter; Space; Enter; Tab; Shift+Tab",
+    "then": "Focus goes in this order: Tab to A1; ArrowRight to A2; ArrowDown to B2; End to B8; Home to B1 (sold, still focusable); Control+End to E8; Control+Home to A1. The first Enter selects A1 (\"Total: $48\"), Space removes it (\"Total: $0\"), and the second Enter selects it again. Tab then leaves the grid for the \"Clear selection\" button, and Shift+Tab returns to A1. At all times exactly one seat button has tabindex=\"0\" and the other 39 have tabindex=\"-1\". Arrow keys do not wrap: ArrowLeft or ArrowUp on A1 keeps focus on A1. Arrow, Home and End keys pressed in the grid do not scroll the page. The focused element always has a visible focus indicator that is not hidden by other content.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "2.4.7",
+     "2.4.11"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC4",
+    "story": "S2",
+    "given": "\"Row A seat 3, Gold, $48\" is selected and focused",
+    "when": "The guest presses ArrowRight to reach \"Row A seat 4, Gold, $48, sold out\" and presses Enter, then Space, or clicks it",
+    "then": "Focus is on A4, which shows × and is grayed. Nothing is added: the list still contains only \"Row A, seat 3, Gold, $48\", with \"1 of 6 seats selected\" and \"Total: $48\". The status reads \"Row A seat 4 is sold out.\"",
+    "wcag": [
+     "1.4.1",
+     "2.1.1",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC5",
+    "story": "S3",
+    "given": "Seats E1, E2, E3, E4, E5 and E6 are selected (\"6 of 6 seats selected\", \"Total: $144\")",
+    "when": "The guest activates \"Row E seat 7, Bronze, $24\" by click, Enter or Space",
+    "then": "E7 keeps aria-pressed=\"false\", the list still has 6 items and \"Total: $144\", and the status reads \"You can select up to 6 seats. Remove one to choose another.\" The same message is visible on screen. No dialog opens and focus stays on E7. If the guest then removes E1 and activates E7, E7 is selected and the summary shows \"6 of 6 seats selected\" and \"Total: $144\".",
+    "wcag": [
+     "2.1.1",
+     "3.3.1",
+     "3.3.3",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S4",
+    "given": "Seats A1 and C1 are selected (\"Total: $84\")",
+    "when": "The guest moves focus to \"Clear selection\" and presses Enter",
+    "then": "All available seats have aria-pressed=\"false\", the list is replaced by \"No seats selected yet.\", the summary shows \"0 of 6 seats selected\" and \"Total: $0\", and the status reads \"Selection cleared. 0 seats selected. Total $0.\" Focus stays on \"Clear selection\", which now has aria-disabled=\"true\" and remains focusable. It also has aria-disabled=\"true\" on initial load, and activating it then changes nothing.",
+    "wcag": [
+     "2.1.1",
+     "2.4.3",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC7",
+    "story": "S5",
+    "given": "No seats are selected",
+    "when": "The guest activates \"Continue\" by click, Enter or Space",
+    "then": "No dialog opens. An element with role=\"alert\" shows \"Select at least one seat to continue.\", the \"Continue\" button's accessible description is that text, and focus stays on \"Continue\". When the guest then selects any available seat, the error text and the button's description are removed. \"Continue\" is never disabled.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.3",
+     "2.1.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC8",
+    "story": "S5",
+    "given": "Seats A1 and C1 are selected and focus is on \"Continue\"",
+    "when": "The guest presses Enter, then Tab and Shift+Tab, then Escape; then presses Enter again and activates \"Back to seats\"",
+    "then": "A modal dialog named \"Review your booking\" opens showing \"The Lantern Voyage · Lantern Theater · 19:30\", \"2 seats\", \"Row A, seat 1, Gold, $48\", \"Row C, seat 1, Silver, $36\" and \"Total: $84\". Its only button is \"Back to seats\", which receives focus on open. Tab and Shift+Tab do not move focus to the page behind, and that content is not reachable by assistive technology. Escape and \"Back to seats\" each close the dialog, return focus to \"Continue\" and keep A1 and C1 selected with \"Total: $84\".",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC9",
+    "story": "S1",
+    "given": "The page is shown at a 320 CSS px wide viewport, with A1 selected, and also with the review dialog open",
+    "when": "Automated accessibility checks and layout measurements run",
+    "then": "axe reports zero violations in both states. The page has no horizontal scrolling and no clipped text or controls. Every seat button and other button is at least 32 by 32 CSS px. Text has at least 4.5:1 contrast, including the content of sold seats. Seat boundaries, the ✓ and × marks and the focus indicator have at least 3:1 contrast. Available seats show G, S or B, selected seats show ✓ and sold seats show ×, so every state can be identified without color.",
+    "wcag": [
+     "1.4.1",
+     "1.4.3",
+     "1.4.10",
+     "1.4.11",
+     "2.5.8"
+    ],
+    "testable_by": "a11y_gate"
+   }
+  ],
+  "out_of_scope": [
+   "Payment, final booking confirmation, confirmation numbers and email receipts",
+   "Choosing other shows, dates or times",
+   "Real-time availability, seat holds, countdown timers and any backend or network calls",
+   "Saving the selection across page reloads",
+   "Accessible or wheelchair seating, companion seats and assistive listening or captioning requests (important follow-up features that need their own spec)",
+   "Best-available or automatic seat suggestions and adjacent-seat rules",
+   "Discounts, taxes, fees, promo codes and currencies other than US dollars",
+   "Map pan or zoom controls, drag selection and custom theater layouts",
+   "Sign-in, guest details and languages other than English"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Show: \"The Lantern Voyage\", Lantern Theater, Harborlight Resort, 19:30",
+    "Gold tier (code G): rows A and B, $48 per seat",
+    "Silver tier (code S): rows C and D, $36 per seat",
+    "Bronze tier (code B): row E, $24 per seat",
+    "Layout: rows A, B, C, D, E with seats 1-8 each (40 seats); row A is nearest the stage",
+    "Row A: seats 4 and 5 sold; 1, 2, 3, 6, 7, 8 available (Gold, $48)",
+    "Row B: seat 1 sold; 2, 3, 4, 5, 6, 7, 8 available (Gold, $48)",
+    "Row C: seats 6 and 7 sold; 1, 2, 3, 4, 5, 8 available (Silver, $36)",
+    "Row D: seat 3 sold; 1, 2, 4, 5, 6, 7, 8 available (Silver, $36)",
+    "Row E: seat 8 sold; 1, 2, 3, 4, 5, 6, 7 available (Bronze, $24)",
+    "Initial state: no seats selected; maximum selection 6"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "A single-screen seat picker at \"/\". It has an h1 and show details, a legend, a visible \"Stage\" label, a 5×8 \"Seat map\" grid with one roving tab stop, a \"Your seats\" summary with Clear selection and Continue, one visible status line, and a \"Review your booking\" dialog. State lives in App, rules are pure functions in seats.ts, and no timers are used (so no toasts).\n\nThe coder must check these against src/kit first, because this plan was written from the kit descriptions, not its source:\n1. LiveRegion renders a visible role=\"status\" element that stays mounted while empty. If it does not, use one plain <p role=\"status\"> instead. Never render two status regions.\n2. Button passes through aria-*, tabIndex, className and onClick.\n3. Dialog adds no extra close button, can focus \"Back to seats\" on open, and hides the background from assistive technology. It must end up with exactly one button, named \"Back to seats\".\n4. AppShell's skip link and any header controls come before the grid in Tab order.\n\nOn point 4: AC3's \"Tab to A1\" from the start of the document cannot be literally true with AppShell's skip link. Tests should use the skip link (Tab, Enter, Tab) or Tab until A1 is reached.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "Choose Lantern Theater seats for the 19:30 show, see the selection and total, and review it in a dialog."
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`. Wraps the page in AppShell with the single h1, show line, \"Select up to 6 seats.\", legend, \"Stage\", SeatMap, BookingSummary, the one status region and the review Dialog. Owns selection, status message, Continue error and dialog-open state. Imports seatpicker.css."
+   },
+   {
+    "path": "src/seats.ts",
+    "purpose": "Fixtures and pure helpers: rows, tiers, sold set, MAX=6, seatName(), listText(), sortSeats(), total(), seatsWord() (\"1 seat\" / \"{n} seats\"), toggleSeat() returning the next selection and message, and nextPosition() for grid key movement."
+   },
+   {
+    "path": "src/SeatMap.tsx",
+    "purpose": "role=\"grid\" \"Seat map\" with 5 rows, rowheaders, gridcells and native seat buttons. Handles roving tabindex and arrow, Home, End and Ctrl+Home/End keys."
+   },
+   {
+    "path": "src/BookingSummary.tsx",
+    "purpose": "h2 \"Your seats\", counter, empty text or \"Selected seats\" list, total, Clear selection and Continue (kit Button), and the Continue error alert."
+   },
+   {
+    "path": "src/seatpicker.css",
+    "purpose": "320px reflow, seat sizing of at least 32×32px, state styles, contrast-safe colors and focus indicator."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Covers initial state (40 seats, 7 sold, empty status), add and remove with ordered list, totals and messages, sold-seat and 7th-seat refusal, roving tabindex and arrow/Home/End movement, Clear selection, the Continue error, and the dialog's content, close and focus return."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Button",
+   "Dialog",
+   "LiveRegion"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Choose your seats",
+    "purpose": "The only h1. Below it are the visible texts \"The Lantern Voyage · Lantern Theater · 19:30\" and \"Select up to 6 seats.\""
+   },
+   {
+    "role": "grid",
+    "name": "Seat map",
+    "purpose": "5 rows (A to E), each with a rowheader holding the row letter and 8 gridcells holding one button each. No column header row. The visible \"Stage\" text precedes it."
+   },
+   {
+    "role": "button",
+    "name": "Row A seat 1, Gold, $48",
+    "purpose": "Available Gold seat and the initial tab stop. aria-pressed false or true; name never changes. Visible \"1\" and \"G\", plus \"✓\" when selected. All available seats follow \"Row {row} seat {n}, {Tier}, ${price}\"."
+   },
+   {
+    "role": "button",
+    "name": "Row A seat 4, Gold, $48, sold out",
+    "purpose": "Sold seat: aria-disabled=\"true\", focusable, no aria-pressed, shows \"4\" and \"×\". Activating it sets status \"Row A seat 4 is sold out.\" Sold seats are A4, A5, B1, C6, C7, D3, E8."
+   },
+   {
+    "role": "button",
+    "name": "Row C seat 1, Silver, $36",
+    "purpose": "Available Silver seat (rows C and D)."
+   },
+   {
+    "role": "button",
+    "name": "Row E seat 1, Bronze, $24",
+    "purpose": "Available Bronze seat (row E)."
+   },
+   {
+    "role": "heading",
+    "name": "Your seats",
+    "purpose": "h2 of the summary. Under it: \"{count} of 6 seats selected\", then \"No seats selected yet.\" or the list, then \"Total: ${total}\"."
+   },
+   {
+    "role": "list",
+    "name": "Selected seats",
+    "purpose": "Present only when seats are selected. Items read \"Row {row}, seat {n}, {Tier}, ${price}\", ordered by row then seat number."
+   },
+   {
+    "role": "button",
+    "name": "Clear selection",
+    "purpose": "Empties the selection and keeps focus. aria-disabled=\"true\" (still focusable, no-op) when the count is 0. Sets status \"Selection cleared. 0 seats selected. Total $0.\""
+   },
+   {
+    "role": "button",
+    "name": "Continue",
+    "purpose": "Never disabled. With 0 seats it shows the error and is described by it; otherwise it opens the review dialog."
+   },
+   {
+    "role": "status",
+    "name": "",
+    "purpose": "The single polite, visible message region (no accessible name), empty on load. Messages: \"Row {row} seat {n} added. {count} seats selected. Total ${total}.\"; the same with \"removed\" (\"1 seat\" for one); sold out; \"You can select up to 6 seats. Remove one to choose another.\"; cleared."
+   },
+   {
+    "role": "alert",
+    "name": "",
+    "purpose": "Rendered only after Continue with 0 seats: \"Select at least one seat to continue.\" Removed when a seat is selected."
+   },
+   {
+    "role": "dialog",
+    "name": "Review your booking",
+    "purpose": "Modal showing \"The Lantern Voyage · Lantern Theater · 19:30\", \"{count} seats\" or \"1 seat\", the ordered seat items and \"Total: ${total}\"."
+   },
+   {
+    "role": "button",
+    "name": "Back to seats",
+    "purpose": "The dialog's only button, focused on open. Closes the dialog, returns focus to Continue and keeps the selection."
+   }
+  ],
+  "data_model": "type Row = 'A'|'B'|'C'|'D'|'E'; type SeatId = `${Row}${number}`.\nTIERS: A,B -> {name:'Gold', code:'G', price:48}; C,D -> {name:'Silver', code:'S', price:36}; E -> {name:'Bronze', code:'B', price:24}.\nSEATS_PER_ROW = 8; SOLD = new Set(['A4','A5','B1','C6','C7','D3','E8']); MAX = 6.\n\nState in App:\n- selected: SeatId[] (kept sorted by row, then seat number)\n- message: {id:number; text:string}, initially {id:0, text:''}. Render the text in <span key={id}> inside the status region so that an identical repeated message (same sold seat, limit reached twice) is announced again.\n- continueError: {shown:boolean; attempt:number}. Key the alert's content by attempt so repeat presses re-announce.\n- reviewOpen: boolean\n\nState in SeatMap: active: {row:number; col:number}, initially {0,0}; updated by key movement and by each button's onFocus, so clicks move the tab stop too.\n\nDerived, never stored: count, total, sorted list.\n\ntoggleSeat(selected, id), checked in this order:\n1. Sold -> unchanged, sold-out message.\n2. Already selected -> remove, \"removed\" message.\n3. count === MAX -> unchanged, limit message.\n4. Otherwise -> add, \"added\" message, and clear continueError.\n\nCompute from the current state in the event handler and call the setters separately. Do not call setters inside another setter's updater, which would double-run in StrictMode.",
+  "keyboard_plan": [
+   "Tab from the document start: AppShell skip link (Enter jumps to main), then any header controls, then the single seat tab stop (A1 initially). The legend, Stage label and rowheaders are not focusable.",
+   "Arrow keys in the grid: Left/Right change seat within a row, Up/Down change row in the same column. No wrapping; at an edge, focus stays. Sold seats are never skipped.",
+   "Home / End: seat 1 / seat 8 of the current row. Ctrl+Home / Ctrl+End: A1 / E8.",
+   "Call preventDefault for every Arrow, Home and End key handled in the grid, including at edges, so the page does not scroll. Ignore Alt and Meta combinations so browser shortcuts still work.",
+   "Roving tabindex: exactly one seat button has tabIndex 0 and the other 39 have -1. Move focus with a container ref and a data-seat attribute lookup.",
+   "Enter or Space on a seat: native button click only (no custom keydown handler, to avoid double toggling). It adds or removes the seat, or reports sold out or the limit. Focus stays on the seat.",
+   "Tab from the grid: Clear selection, then Continue (both always focusable). Shift+Tab from Clear selection returns to the last active seat.",
+   "Enter or Space on Clear selection: clears and keeps focus on the button. Does nothing when nothing is selected.",
+   "Enter or Space on Continue: with 0 seats, shows the error and keeps focus on Continue; otherwise opens the dialog with focus on Back to seats.",
+   "In the dialog: Tab and Shift+Tab stay on Back to seats; Enter or Space on it, or Escape, closes the dialog and returns focus to Continue. Escape does nothing elsewhere."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "Tier, selection and sold state conveyed by color alone.",
+    "mitigation": "Visible G/S/B codes, ✓ for selected and × for sold, matching the legend. The accessible name carries tier and sold out; aria-pressed carries selection. Selected also has a heavier border or fill, and the marks remain in forced-colors mode.",
+    "wcag": [
+     "1.4.1",
+     "1.1.1",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Grid semantics lost or wrong: missing row and cell roles, an extra header row, or table elements restyled with CSS.",
+    "mitigation": "Use div elements with explicit role grid, row, rowheader and gridcell, aria-label \"Seat map\", exactly 5 rows, and a native button in each cell. Row A comes first in the DOM, after \"Stage\", so reading order matches the visual order.",
+    "wcag": [
+     "1.3.1",
+     "1.3.2",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "40 tab stops, a lost tab stop after clicking, or a keyboard trap in the grid.",
+    "mitigation": "Roving tabindex kept in step through onFocus. Tab is never intercepted. Sold seats use aria-disabled, not disabled, so arrow movement never lands on an unfocusable cell.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "At 320px, 8 seats plus the row letter overflow, or seats shrink below 32px; kit button padding or min-width makes it worse.",
+    "mitigation": "Each row uses grid-template-columns: 1rem repeat(8, minmax(32px, 1fr)) with 2px gaps (286px total), box-sizing border-box, zero seat padding and small side padding around the map so it fits within the AppShell gutters. Seats are at least 44px tall, with number and marks on two lines so \"G✓\" is not clipped. Verify there is no horizontal scroll with A1 selected.",
+    "wcag": [
+     "1.4.10",
+     "2.5.8",
+     "1.4.4"
+    ]
+   },
+   {
+    "risk": "Low contrast on grayed sold seats, aria-disabled Clear selection, borders, marks or focus ring; focus ring hidden by neighboring seats.",
+    "mitigation": "No opacity for graying. Sold: #444 text on #e6e6e6 with a #595959 border. Seat borders are at least 3:1 against the page. Selected: white on a dark fill. Disabled-looking Clear keeps at least 4.5:1 text. Focus: 3px high-contrast outline with a contrasting inner ring, position:relative and z-index on :focus-visible, no overflow:hidden, no sticky overlays.",
+    "wcag": [
+     "1.4.3",
+     "1.4.11",
+     "2.4.7",
+     "2.4.11"
+    ]
+   },
+   {
+    "risk": "Changes to selection and total go unannounced, repeated messages stay silent, or duplicate live regions announce twice.",
+    "mitigation": "One status region mounted from load, with content re-keyed per message. The counter and total are not live. No toasts and no timers, so messages persist, which also makes the limit message visible on screen.",
+    "wcag": [
+     "4.1.3",
+     "3.3.1",
+     "3.3.3"
+    ]
+   },
+   {
+    "risk": "Continue error not associated with the button or not announced.",
+    "mitigation": "Render a role=\"alert\" element with an id only while the error applies, set aria-describedby on Continue to that id only then, and remove both on the next successful seat selection. Never disable Continue.",
+    "wcag": [
+     "3.3.1",
+     "3.3.3",
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "The dialog leaks focus or screen-reader access to the page, gains a second close button, or fails to restore focus.",
+    "mitigation": "Use the kit Dialog and confirm the points listed in the summary. If it does not hide the background, make the content outside it inert while open (the dialog must not sit inside the inert subtree), and remove inert before focus returns to Continue.",
+    "wcag": [
+     "2.1.2",
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Focused Clear selection disappears or becomes unfocusable after clearing.",
+    "mitigation": "Always render it and use aria-disabled with a guarded handler instead of the disabled attribute.",
+    "wcag": [
+     "2.4.3",
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "The selected-seat list loses list semantics when bullets are removed, or users forget their choices.",
+    "mitigation": "A persistent ul with role=\"list\" and aria-label \"Selected seats\", in row and seat order, plus one-action Clear and toggling a seat to undo.",
+    "wcag": [
+     "1.3.1",
+     "3.3.4"
+    ]
+   },
+   {
+    "risk": "Speech-input users see only \"1 G\" on a seat whose name starts with the row and seat.",
+    "mitigation": "Keep the spec's exact names, keep the row letter visible as the rowheader, and show the seat number and tier code so the visible cues match the name's parts. This is a known limit for label-in-name in compact seat grids.",
+    "wcag": [
+     "2.5.3"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\nlet unmountPrevious: (() => void) | undefined;\n\nfunction setup() {\n  unmountPrevious?.();\n  const user = userEvent.setup();\n  unmountPrevious = render(<App />).unmount;\n  return user;\n}\n\nconst clean = (value: string | null | undefined) => (value ?? '').replace(/\\s+/g, ' ').trim();\nconst pageText = () => clean(document.body.textContent);\n\nfunction seat(row: string, n: number) {\n  return screen.getByRole('button', { name: new RegExp(`row ${row} seat ${n},`, 'i') });\n}\n\n// Allows a short delay (under 1 s) before a live region is updated.\nasync function expectStatus(pattern: RegExp) {\n  for (let i = 0; i < 20; i++) {\n    if (pattern.test(clean(screen.getByRole('status').textContent))) break;\n    await new Promise((resolve) => setTimeout(resolve, 25));\n  }\n  expect(clean(screen.getByRole('status').textContent)).toMatch(pattern);\n}\n\nasync function tabTo(user: ReturnType<typeof userEvent.setup>, target: HTMLElement) {\n  for (let i = 0; i < 60 && document.activeElement !== target; i++) {\n    await user.tab();\n  }\n  expect(document.activeElement).toBe(target);\n}\n\nfunction selectedItems() {\n  const list = screen.getByRole('list', { name: /selected seats/i });\n  return within(list).getAllByRole('listitem').map((item) => clean(item.textContent));\n}\n\ndescribe('Lantern Theater seat picker', () => {\n  it('AC1: shows the heading, 40-seat map with 7 sold seats and an empty summary on load', () => {\n    setup();\n\n    expect(screen.getByRole('heading', { level: 1, name: /choose your seats/i })).toBeTruthy();\n    expect(pageText()).toMatch(/the lantern voyage.*lantern theater.*19:30/i);\n    expect(pageText()).toMatch(/select up to 6 seats/i);\n    expect(pageText()).toMatch(/stage/i);\n\n    const grid = screen.getByRole('grid', { name: /seat map/i });\n    const buttons = within(grid).getAllByRole('button');\n    expect(buttons.length).toBe(40);\n    expect(buttons.filter((b) => b.getAttribute('aria-disabled') === 'true').length).toBe(7);\n    expect(buttons.filter((b) => b.getAttribute('aria-pressed') === 'false').length).toBe(33);\n\n    for (const id of ['a 4', 'a 5', 'b 1', 'c 6', 'c 7', 'd 3', 'e 8']) {\n      const [row, n] = id.split(' ');\n      const sold = within(grid).getByRole('button', {\n        name: new RegExp(`row ${row} seat ${n},.*sold out$`, 'i'),\n      });\n      expect(sold.getAttribute('aria-disabled')).toBe('true');\n    }\n\n    expect(screen.getByRole('button', { name: /row a seat 1, gold, \\$48/i })).toBeTruthy();\n    expect(screen.getByRole('button', { name: /row c seat 1, silver, \\$36/i })).toBeTruthy();\n    expect(screen.getByRole('button', { name: /row e seat 1, bronze, \\$24/i })).toBeTruthy();\n\n    expect(pageText()).toMatch(/0 of 6 seats selected/i);\n    expect(pageText()).toMatch(/no seats selected yet/i);\n    expect(pageText()).toMatch(/total: ?\\$0/i);\n    expect(clean(screen.getByRole('status').textContent)).toBe('');\n  });\n\n  it('AC2: keeps the selected list ordered and announces additions and removals', async () => {\n    const user = setup();\n\n    await user.click(seat('c', 1));\n    await user.click(seat('a', 1));\n    await user.click(seat('e', 1));\n\n    let items = selectedItems();\n    expect(items.length).toBe(3);\n    expect(items[0]).toMatch(/row a, seat 1, gold, \\$48/i);\n    expect(items[1]).toMatch(/row c, seat 1, silver, \\$36/i);\n    expect(items[2]).toMatch(/row e, seat 1, bronze, \\$24/i);\n    expect(pageText()).toMatch(/3 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$108/i);\n    await expectStatus(/row e seat 1 added\\. 3 seats selected\\. total \\$108/i);\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(seat('c', 1).textContent).toContain('\\u2713');\n\n    await user.click(seat('c', 1));\n\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('false');\n    items = selectedItems();\n    expect(items.length).toBe(2);\n    expect(items.join(' ')).not.toMatch(/row c/i);\n    expect(pageText()).toMatch(/2 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$72/i);\n    await expectStatus(/row c seat 1 removed\\. 2 seats selected\\. total \\$72/i);\n  });\n\n  it('AC3: supports grid navigation and selection with the keyboard only', async () => {\n    const user = setup();\n    const expectSingleTabStop = () => {\n      const buttons = within(screen.getByRole('grid', { name: /seat map/i })).getAllByRole('button');\n      expect(buttons.filter((b) => b.getAttribute('tabindex') === '0').length).toBe(1);\n      expect(buttons.filter((b) => b.getAttribute('tabindex') === '-1').length).toBe(39);\n    };\n\n    expectSingleTabStop();\n    await tabTo(user, seat('a', 1));\n\n    await user.keyboard('{ArrowLeft}');\n    expect(document.activeElement).toBe(seat('a', 1));\n    await user.keyboard('{ArrowUp}');\n    expect(document.activeElement).toBe(seat('a', 1));\n\n    const moves: Array<[string, string, number]> = [\n      ['{ArrowRight}', 'a', 2],\n      ['{ArrowDown}', 'b', 2],\n      ['{End}', 'b', 8],\n      ['{Home}', 'b', 1],\n      ['{Control>}{End}{/Control}', 'e', 8],\n      ['{Control>}{Home}{/Control}', 'a', 1],\n    ];\n    for (const [keys, row, n] of moves) {\n      await user.keyboard(keys);\n      expect(document.activeElement).toBe(seat(row, n));\n      expectSingleTabStop();\n    }\n\n    await user.keyboard('{Enter}');\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(pageText()).toMatch(/total: ?\\$48/i);\n    await user.keyboard(' ');\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('false');\n    expect(pageText()).toMatch(/total: ?\\$0/i);\n    await user.keyboard('{Enter}');\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('true');\n\n    await user.tab();\n    expect(document.activeElement).toBe(screen.getByRole('button', { name: /clear selection/i }));\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(seat('a', 1));\n  });\n\n  it('AC4: a sold seat is focusable but cannot be selected', async () => {\n    const user = setup();\n\n    await user.click(seat('a', 3));\n    await user.keyboard('{ArrowRight}');\n    const sold = seat('a', 4);\n    expect(document.activeElement).toBe(sold);\n    expect(sold.textContent).toContain('\\u00d7');\n\n    await user.keyboard('{Enter}');\n    await user.keyboard(' ');\n    await user.click(sold);\n\n    const items = selectedItems();\n    expect(items.length).toBe(1);\n    expect(items[0]).toMatch(/row a, seat 3, gold, \\$48/i);\n    expect(pageText()).toMatch(/1 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$48/i);\n    await expectStatus(/row a seat 4 is sold out/i);\n  });\n\n  it('AC5: refuses a seventh seat with a message and allows it after one is removed', async () => {\n    const user = setup();\n\n    for (let n = 1; n <= 6; n++) {\n      await user.click(seat('e', n));\n    }\n    expect(pageText()).toMatch(/6 of 6 seats selected/i);\n\n    const seventh = seat('e', 7);\n    await user.click(seventh);\n    await user.keyboard('{Enter}');\n\n    expect(seventh.getAttribute('aria-pressed')).toBe('false');\n    expect(selectedItems().length).toBe(6);\n    expect(pageText()).toMatch(/total: ?\\$144/i);\n    await expectStatus(/you can select up to 6 seats\\. remove one to choose another/i);\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(seventh);\n\n    await user.click(seat('e', 1));\n    await user.click(seat('e', 7));\n\n    expect(seat('e', 7).getAttribute('aria-pressed')).toBe('true');\n    expect(pageText()).toMatch(/6 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$144/i);\n  });\n\n  it('AC6: Clear selection empties the selection from the keyboard and keeps focus', async () => {\n    const user = setup();\n    const clear = screen.getByRole('button', { name: /clear selection/i });\n    expect(clear.getAttribute('aria-disabled')).toBe('true');\n\n    await user.click(clear);\n    expect(clean(screen.getByRole('status').textContent)).toBe('');\n\n    await user.click(seat('a', 1));\n    await user.click(seat('c', 1));\n    expect(pageText()).toMatch(/total: ?\\$84/i);\n\n    await tabTo(user, clear);\n    await user.keyboard('{Enter}');\n\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('false');\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('false');\n    expect(screen.queryByRole('list', { name: /selected seats/i })).toBeNull();\n    expect(pageText()).toMatch(/no seats selected yet/i);\n    expect(pageText()).toMatch(/0 of 6 seats selected/i);\n    expect(pageText()).toMatch(/total: ?\\$0/i);\n    await expectStatus(/selection cleared\\. 0 seats selected\\. total \\$0/i);\n    expect(document.activeElement).toBe(clear);\n    expect(clear.getAttribute('aria-disabled')).toBe('true');\n  });\n\n  it('AC7: Continue with no seats shows an error that describes the button', async () => {\n    const user = setup();\n    const proceed = screen.getByRole('button', { name: /continue/i });\n\n    await tabTo(user, proceed);\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    const alert = await screen.findByRole('alert');\n    expect(clean(alert.textContent)).toMatch(/select at least one seat to continue/i);\n    const description = (proceed.getAttribute('aria-describedby') ?? '')\n      .split(/\\s+/)\n      .map((id) => document.getElementById(id)?.textContent ?? '')\n      .join(' ');\n    expect(clean(description)).toMatch(/select at least one seat to continue/i);\n    expect(document.activeElement).toBe(proceed);\n    expect(proceed.hasAttribute('disabled')).toBe(false);\n    expect(proceed.getAttribute('aria-disabled')).not.toBe('true');\n\n    await user.click(seat('a', 1));\n\n    expect(pageText()).not.toMatch(/select at least one seat to continue/i);\n    const describedAfter = (proceed.getAttribute('aria-describedby') ?? '')\n      .split(/\\s+/)\n      .map((id) => document.getElementById(id)?.textContent ?? '')\n      .join(' ');\n    expect(describedAfter).not.toMatch(/select at least one seat/i);\n  });\n\n  it('AC8: Continue opens the review dialog and Back to seats returns focus and keeps seats', async () => {\n    const user = setup();\n\n    await user.click(seat('c', 1));\n    await user.click(seat('a', 1));\n    const proceed = screen.getByRole('button', { name: /continue/i });\n    await tabTo(user, proceed);\n    await user.keyboard('{Enter}');\n\n    const dialog = await screen.findByRole('dialog', { name: /review your booking/i });\n    const text = clean(dialog.textContent);\n    expect(text).toMatch(/the lantern voyage.*lantern theater.*19:30/i);\n    expect(text).toMatch(/2 seats/i);\n    expect(text).toMatch(/row a, seat 1, gold, \\$48.*row c, seat 1, silver, \\$36/i);\n    expect(text).toMatch(/total: ?\\$84/i);\n\n    const buttons = within(dialog).getAllByRole('button');\n    expect(buttons.length).toBe(1);\n    const back = within(dialog).getByRole('button', { name: /back to seats/i });\n    expect(document.activeElement).toBe(back);\n\n    await user.keyboard('{Enter}');\n\n    expect(screen.queryByRole('dialog')).toBeNull();\n    expect(document.activeElement).toBe(proceed);\n    expect(seat('a', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(seat('c', 1).getAttribute('aria-pressed')).toBe('true');\n    expect(pageText()).toMatch(/total: ?\\$84/i);\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": "* { box-sizing: border-box; }\nbody { color: #111827; background: #fff; }\n.page { max-width: 560px; margin: 0 auto; padding: 8px 4px 24px; overflow-x: hidden; }\nh1 { font-size: 1.5rem; margin: 0.5rem 0; }\nh2 { font-size: 1.15rem; margin: 0.5rem 0; }\np { margin: 0.3rem 0; }\n.show { font-weight: 600; }\n.legend { list-style: none; padding: 0; margin: 0.6rem 0; display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 0.85rem; }\n.legend li { display: flex; align-items: center; gap: 4px; }\n.swatch { display: inline-flex; width: 22px; height: 22px; align-items: center; justify-content: center; border: 2px solid; border-radius: 4px; font-size: 0.75rem; font-weight: 700; }\n.tier-G { background: #fde68a; border-color: #7a5b00; color: #1f1500; }\n.tier-S { background: #e2e8f0; border-color: #475569; color: #0f172a; }\n.tier-B { background: #fed7aa; border-color: #9a3412; color: #2b1000; }\n.picked { background: #1e3a8a !important; border-color: #1e3a8a !important; color: #fff !important; }\n.sold { background: #d1d5db; border-color: #6b7280; color: #374151; }\n.stage { margin: 0.8rem 0 0.5rem; padding: 4px; text-align: center; background: #111827; color: #fff; border-radius: 4px; font-weight: 600; }\n.grid { display: flex; flex-direction: column; gap: 6px; }\n.row { display: flex; gap: 3px; align-items: center; }\n.rowhead { width: 20px; flex: none; font-weight: 700; text-align: center; }\n.cell { flex: 1 1 0; min-width: 32px; }\n.seat { width: 100%; min-width: 32px; min-height: 42px; padding: 1px 0; border: 2px solid; border-radius: 4px; font: inherit; font-size: 0.75rem; line-height: 1.1; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; position: relative; }\n.seat .num { font-weight: 700; }\n.seat .mark { font-weight: 700; }\n.seat .mark[data-mark]::before { content: attr(data-mark); }\n.seat.sold { cursor: not-allowed; }\nbutton:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 1px; z-index: 2; }\n.seat.picked:focus-visible { outline-color: #1d4ed8; }\n.status { min-height: 1.5rem; margin: 0.6rem 0; font-weight: 600; }\n.summary ul { margin: 0.3rem 0; padding-left: 1.2rem; }\n.total { font-weight: 700; }\n.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 0.5rem; }\nbutton { font: inherit; }\n.actions button, .dialog button { min-width: 44px; min-height: 44px; padding: 0 16px; border: 2px solid #1e3a8a; border-radius: 6px; background: #fff; color: #1e3a8a; font-weight: 600; cursor: pointer; }\n.actions button[aria-disabled='true'] { border-color: #6b7280; color: #4b5563; cursor: not-allowed; }\n.actions .primary, .dialog button { background: #1e3a8a; color: #fff; }\n.error { color: #b91c1c; font-weight: 600; }\n.overlay { position: fixed; inset: 0; background: rgba(17, 24, 39, 0.7); display: flex; align-items: center; justify-content: center; padding: 8px; overflow: auto; }\n.dialog { background: #fff; color: #111827; border-radius: 8px; padding: 16px; width: 100%; max-width: 420px; max-height: 100%; overflow: auto; }\n.dialog ul { padding-left: 1.2rem; }\n",
+  "src/App.tsx": "import { useEffect, useRef, useState } from 'react';\nimport type { KeyboardEvent } from 'react';\nimport './app.css';\nimport {\n  MAX_SEATS,\n  ROWS,\n  SEATS,\n  SEATS_PER_ROW,\n  SEAT_BY_ID,\n  SHOW_LINE,\n  TIERS,\n} from './data';\nimport type { Seat } from './data';\n\nfunction seatLabel(s: Seat) {\n  return `Row ${s.row} seat ${s.num}, ${s.tier.name}, $${s.tier.price}${s.sold ? ', sold out' : ''}`;\n}\n\nfunction itemLabel(s: Seat) {\n  return `Row ${s.row}, seat ${s.num}, ${s.tier.name}, $${s.tier.price}`;\n}\n\nfunction plural(n: number) {\n  return n === 1 ? '1 seat' : `${n} seats`;\n}\n\nexport function App() {\n  const [selected, setSelected] = useState<string[]>([]);\n  const [active, setActive] = useState<[number, number]>([0, 0]);\n  const [status, setStatus] = useState('');\n  const [showError, setShowError] = useState(false);\n  const [open, setOpen] = useState(false);\n  const refs = useRef<Record<string, HTMLButtonElement | null>>({});\n  const continueRef = useRef<HTMLButtonElement | null>(null);\n  const backRef = useRef<HTMLButtonElement | null>(null);\n  const restoreFocus = useRef(false);\n\n  const seats = selected.map((id) => SEAT_BY_ID[id]).sort(\n    (a, b) => a.rowIndex - b.rowIndex || a.num - b.num,\n  );\n  const count = seats.length;\n  const total = seats.reduce((sum, s) => sum + s.tier.price, 0);\n\n  useEffect(() => {\n    if (open) backRef.current?.focus();\n    else if (restoreFocus.current) {\n      restoreFocus.current = false;\n      continueRef.current?.focus();\n    }\n  }, [open]);\n\n  function activate(seat: Seat) {\n    setActive([seat.rowIndex, seat.num - 1]);\n    if (seat.sold) {\n      setStatus(`Row ${seat.row} seat ${seat.num} is sold out.`);\n      return;\n    }\n    if (selected.includes(seat.id)) {\n      const n = count - 1;\n      const t = total - seat.tier.price;\n      setSelected(selected.filter((id) => id !== seat.id));\n      setStatus(`Row ${seat.row} seat ${seat.num} removed. ${plural(n)} selected. Total $${t}.`);\n      return;\n    }\n    if (count >= MAX_SEATS) {\n      setStatus('You can select up to 6 seats. Remove one to choose another.');\n      return;\n    }\n    const n = count + 1;\n    const t = total + seat.tier.price;\n    setSelected([...selected, seat.id]);\n    setShowError(false);\n    setStatus(`Row ${seat.row} seat ${seat.num} added. ${plural(n)} selected. Total $${t}.`);\n  }\n\n  function moveTo(r: number, c: number) {\n    setActive([r, c]);\n    refs.current[`${ROWS[r]}${c + 1}`]?.focus();\n  }\n\n  function onGridKey(e: KeyboardEvent<HTMLDivElement>) {\n    const [r, c] = active;\n    const last = SEATS_PER_ROW - 1;\n    const lastRow = ROWS.length - 1;\n    let next: [number, number] | null = null;\n    switch (e.key) {\n      case 'ArrowRight':\n        next = [r, Math.min(c + 1, last)];\n        break;\n      case 'ArrowLeft':\n        next = [r, Math.max(c - 1, 0)];\n        break;\n      case 'ArrowDown':\n        next = [Math.min(r + 1, lastRow), c];\n        break;\n      case 'ArrowUp':\n        next = [Math.max(r - 1, 0), c];\n        break;\n      case 'Home':\n        next = e.ctrlKey ? [0, 0] : [r, 0];\n        break;\n      case 'End':\n        next = e.ctrlKey ? [lastRow, last] : [r, last];\n        break;\n      default:\n        return;\n    }\n    e.preventDefault();\n    moveTo(next[0], next[1]);\n  }\n\n  function clear() {\n    if (count === 0) return;\n    setSelected([]);\n    setStatus('Selection cleared. 0 seats selected. Total $0.');\n  }\n\n  function onContinue() {\n    if (count === 0) {\n      setShowError(true);\n      return;\n    }\n    restoreFocus.current = true;\n    setOpen(true);\n  }\n\n  function closeDialog() {\n    setOpen(false);\n  }\n\n  function onDialogKey(e: KeyboardEvent<HTMLDivElement>) {\n    if (e.key === 'Escape') {\n      e.preventDefault();\n      closeDialog();\n    } else if (e.key === 'Tab') {\n      e.preventDefault();\n      backRef.current?.focus();\n    }\n  }\n\n  const errorShown = showError && count === 0;\n\n  return (\n    <>\n      <div className=\"page\" inert={open} aria-hidden={open ? true : undefined}>\n        <main>\n          <h1>Choose your seats</h1>\n          <p className=\"show\">{SHOW_LINE}</p>\n          <p>Select up to 6 seats.</p>\n\n          <ul className=\"legend\">\n            {TIERS.map((t) => (\n              <li key={t.code}>\n                <span className={`swatch tier-${t.code}`} aria-hidden=\"true\">\n                  {t.code}\n                </span>\n                {t.name} ${t.price}\n              </li>\n            ))}\n            <li>\n              <span className=\"swatch picked\" aria-hidden=\"true\">\n                ✓\n              </span>\n              Selected\n            </li>\n            <li>\n              <span className=\"swatch sold\" aria-hidden=\"true\">\n                ×\n              </span>\n              Sold out\n            </li>\n          </ul>\n\n          <div className=\"stage\">Stage</div>\n          <div role=\"group\" aria-label=\"Seat map\" className=\"grid\" onKeyDown={onGridKey}>\n            {SEATS.map((row, r) => (\n              <div className=\"row\" key={ROWS[r]}>\n                <div className=\"rowhead\">\n                  {ROWS[r]}\n                </div>\n                {row.map((seat, c) => {\n                  const isSel = selected.includes(seat.id);\n                  const cls = seat.sold\n                    ? 'seat sold'\n                    : `seat tier-${seat.tier.code}${isSel ? ' picked' : ''}`;\n                  return (\n                    <div className=\"cell\" key={seat.id}>\n                      <button\n                        type=\"button\"\n                        ref={(el) => {\n                          refs.current[seat.id] = el;\n                        }}\n                        className={cls}\n                        aria-label={seatLabel(seat)}\n                        aria-disabled={seat.sold ? true : undefined}\n                        aria-pressed={seat.sold ? undefined : isSel}\n                        tabIndex={active[0] === r && active[1] === c ? 0 : -1}\n                        onFocus={() => setActive([r, c])}\n                        onClick={() => activate(seat)}\n                      >\n                        <span className=\"num\">{seat.num}</span>\n                        {seat.sold ? (\n                          <span className=\"mark\" aria-hidden=\"true\">\n                            ×\n                          </span>\n                        ) : isSel ? (\n                          <span className=\"mark\" aria-hidden=\"true\">\n                            ✓\n                          </span>\n                        ) : (\n                          <span className=\"mark\" aria-hidden=\"true\" data-mark={seat.tier.code} />\n                        )}\n                      </button>\n                    </div>\n                  );\n                })}\n              </div>\n            ))}\n          </div>\n\n          <div role=\"status\" className=\"status\">\n            {status}\n          </div>\n\n          <section className=\"summary\">\n            <h2>Your seats</h2>\n            <p>{count} of 6 seats selected</p>\n            {count === 0 ? (\n              <p>No seats selected yet.</p>\n            ) : (\n              <ul aria-label=\"Selected seats\">\n                {seats.map((s) => (\n                  <li key={s.id}>{itemLabel(s)}</li>\n                ))}\n              </ul>\n            )}\n            <p className=\"total\">Total: ${total}</p>\n            <div className=\"actions\">\n              <button type=\"button\" aria-disabled={count === 0} onClick={clear}>\n                Clear selection\n              </button>\n              <button\n                type=\"button\"\n                ref={continueRef}\n                className=\"primary\"\n                aria-describedby={errorShown ? 'continue-error' : undefined}\n                onClick={onContinue}\n              >\n                Continue\n              </button>\n            </div>\n            {errorShown && (\n              <p role=\"alert\" id=\"continue-error\" className=\"error\">\n                Select at least one seat to continue.\n              </p>\n            )}\n          </section>\n        </main>\n      </div>\n\n      {open && (\n        <div className=\"overlay\">\n          <div\n            role=\"dialog\"\n            aria-modal=\"true\"\n            aria-labelledby=\"review-title\"\n            className=\"dialog\"\n            onKeyDown={onDialogKey}\n          >\n            <h2 id=\"review-title\">Review your booking</h2>\n            <p>{SHOW_LINE}</p>\n            <p>{plural(count)}</p>\n            <ul>\n              {seats.map((s) => (\n                <li key={s.id}>{itemLabel(s)}</li>\n              ))}\n            </ul>\n            <p className=\"total\">Total: ${total}</p>\n            <button type=\"button\" ref={backRef} onClick={closeDialog}>\n              Back to seats\n            </button>\n          </div>\n        </div>\n      )}\n    </>\n  );\n}\n",
+  "src/data.ts": "export type Tier = { code: 'G' | 'S' | 'B'; name: 'Gold' | 'Silver' | 'Bronze'; price: number };\n\nexport const SHOW_LINE = 'The Lantern Voyage · Lantern Theater · 19:30';\nexport const MAX_SEATS = 6;\nexport const ROWS = ['A', 'B', 'C', 'D', 'E'] as const;\nexport const SEATS_PER_ROW = 8;\n\nconst GOLD: Tier = { code: 'G', name: 'Gold', price: 48 };\nconst SILVER: Tier = { code: 'S', name: 'Silver', price: 36 };\nconst BRONZE: Tier = { code: 'B', name: 'Bronze', price: 24 };\n\nexport const TIERS: Tier[] = [GOLD, SILVER, BRONZE];\n\nconst TIER_BY_ROW: Record<string, Tier> = { A: GOLD, B: GOLD, C: SILVER, D: SILVER, E: BRONZE };\n\nexport const SOLD = new Set(['A4', 'A5', 'B1', 'C6', 'C7', 'D3', 'E8']);\n\nexport type Seat = {\n  id: string;\n  row: string;\n  rowIndex: number;\n  num: number;\n  tier: Tier;\n  sold: boolean;\n};\n\nexport const SEATS: Seat[][] = ROWS.map((row, rowIndex) =>\n  Array.from({ length: SEATS_PER_ROW }, (_, i) => {\n    const id = `${row}${i + 1}`;\n    return { id, row, rowIndex, num: i + 1, tier: TIER_BY_ROW[row], sold: SOLD.has(id) };\n  }),\n);\n\nexport const SEAT_BY_ID: Record<string, Seat> = Object.fromEntries(\n  SEATS.flat().map((s) => [s.id, s]),\n);\n",
+  "src/index.css": "body { margin: 0; font-family: system-ui, sans-serif; }\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './index.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/SeatPicker.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from './App';\n\ndescribe('Seat picker', () => {\n  it('renders 40 seats with 7 sold', () => {\n    render(<App />);\n    const grid = screen.getByRole('grid', { name: 'Seat map' });\n    expect(grid.querySelectorAll('button')).toHaveLength(40);\n    expect(grid.querySelectorAll('[aria-disabled=\"true\"]')).toHaveLength(7);\n    expect(screen.getByText('0 of 6 seats selected')).toBeInTheDocument();\n  });\n\n  it('selects and deselects seats with status', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.click(screen.getByRole('button', { name: 'Row C seat 1, Silver, $36' }));\n    await user.click(screen.getByRole('button', { name: 'Row A seat 1, Gold, $48' }));\n    expect(screen.getByText('Total: $84')).toBeInTheDocument();\n    expect(screen.getByRole('status')).toHaveTextContent(\n      'Row A seat 1 added. 2 seats selected. Total $84.',\n    );\n  });\n\n  it('reports sold seats', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.click(screen.getByRole('button', { name: 'Row A seat 4, Gold, $48, sold out' }));\n    expect(screen.getByRole('status')).toHaveTextContent('Row A seat 4 is sold out.');\n  });\n\n  it('shows an error on Continue with no seats and opens review otherwise', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.click(screen.getByRole('button', { name: 'Continue' }));\n    expect(screen.getByRole('alert')).toHaveTextContent('Select at least one seat to continue.');\n    await user.click(screen.getByRole('button', { name: 'Row A seat 1, Gold, $48' }));\n    expect(screen.queryByRole('alert')).not.toBeInTheDocument();\n    await user.click(screen.getByRole('button', { name: 'Continue' }));\n    expect(screen.getByRole('dialog', { name: 'Review your booking' })).toBeInTheDocument();\n    await user.keyboard('{Escape}');\n    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();\n    expect(screen.getByRole('button', { name: 'Continue' })).toHaveFocus();\n  });\n\n  it('navigates the grid with arrow keys', async () => {\n    const user = userEvent.setup();\n    render(<App />);\n    await user.tab();\n    await user.keyboard('{ArrowRight}{ArrowDown}');\n    expect(screen.getByRole('button', { name: 'Row B seat 2, Gold, $48' })).toHaveFocus();\n  });\n});\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 163,
+  "verified": true,
+  "head": "05bdf27da02a5a56fb608b82ebd17c99363e989856df49e25a83f324ff5b0cec",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

@@ -1,0 +1,192 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 6444,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 317,
+              "y": 127,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 431,
+              "y": 127,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 584,
+              "y": 127,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 761,
+              "y": 127,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "button",
+            "role": "tab",
+            "name": "Tidewater Theater",
+            "focus_visible": true,
+            "rect": {
+              "x": 304,
+              "y": 196,
+              "w": 169,
+              "h": 45
+            }
+          },
+          {
+            "step": 6,
+            "id": "k7",
+            "tag": "button",
+            "role": null,
+            "name": "Details for The Lamp Keeper's Tale, 11:00",
+            "focus_visible": true,
+            "rect": {
+              "x": 892,
+              "y": 373,
+              "w": 84,
+              "h": 44
+            }
+          },
+          {
+            "step": 7,
+            "id": "k8",
+            "tag": "button",
+            "role": null,
+            "name": "Details for Voices of the Salt Marsh, 13:00",
+            "focus_visible": true,
+            "rect": {
+              "x": 892,
+              "y": 482,
+              "w": 84,
+              "h": 44
+            }
+          },
+          {
+            "step": 8,
+            "id": "k9",
+            "tag": "button",
+            "role": null,
+            "name": "Details for The Lamp Keeper's Tale, 15:00",
+            "focus_visible": true,
+            "rect": {
+              "x": 892,
+              "y": 591,
+              "w": 84,
+              "h": 44
+            }
+          },
+          {
+            "step": 9,
+            "id": "k10",
+            "tag": "button",
+            "role": null,
+            "name": "Details for Voices of the Salt Marsh, 16:30",
+            "focus_visible": true,
+            "rect": {
+              "x": 892,
+              "y": 700,
+              "w": 84,
+              "h": 44
+            }
+          },
+          {
+            "step": 10,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [
+          {
+            "trigger": "Details for The Lamp Keeper's Tale, 11:00",
+            "focus_moved_in": true,
+            "contained": true,
+            "escape_closes": true,
+            "focus_returned": true
+          },
+          {
+            "trigger": "Details for Voices of the Salt Marsh, 13:00",
+            "focus_moved_in": true,
+            "contained": true,
+            "escape_closes": true,
+            "focus_returned": true
+          },
+          {
+            "trigger": "Details for The Lamp Keeper's Tale, 15:00",
+            "focus_moved_in": true,
+            "contained": true,
+            "escape_closes": true,
+            "focus_returned": true
+          },
+          {
+            "trigger": "Details for Voices of the Salt Marsh, 16:30",
+            "focus_moved_in": true,
+            "contained": true,
+            "escape_closes": true,
+            "focus_returned": true
+          }
+        ],
+        "stats": {
+          "route": "/",
+          "tabbable": 9,
+          "composite_members": 2,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 9,
+          "expected": 9,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

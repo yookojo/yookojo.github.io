@@ -1,0 +1,384 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 15,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 750,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1937,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 4,
+   "passed": 4,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "DayPlanner.test.tsx",
+     "name": "Day Planner adds an activity once and announces it",
+     "status": "passed",
+     "duration_ms": 152
+    },
+    {
+     "file": "DayPlanner.test.tsx",
+     "name": "Day Planner reorders by button and keeps focus",
+     "status": "passed",
+     "duration_ms": 197
+    },
+    {
+     "file": "DayPlanner.test.tsx",
+     "name": "Day Planner moves focus predictably on removal",
+     "status": "passed",
+     "duration_ms": 233
+    },
+    {
+     "file": "DayPlanner.test.tsx",
+     "name": "Day Planner reorders by drag and drop",
+     "status": "passed",
+     "duration_ms": 172
+    }
+   ],
+   "feature_tests": 4
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 5953,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC1: shows headings, the five activities in order and the empty state on load",
+     "status": "passed",
+     "duration_ms": 80
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC2: adds activities by keyboard, keeps focus and ignores repeat activation",
+     "status": "passed",
+     "duration_ms": 343
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC3: reorders with Move up and Move down by keyboard and keeps focus",
+     "status": "passed",
+     "duration_ms": 556
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC4: boundary Move buttons are aria-disabled, focusable and announce why",
+     "status": "passed",
+     "duration_ms": 249
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC5: removing by keyboard moves focus to the next, then the previous, Remove button",
+     "status": "passed",
+     "duration_ms": 569
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC6: removing the only item restores the empty state and focuses the My day heading",
+     "status": "passed",
+     "duration_ms": 123
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC7: the drag result can also be reached by clicking Move up twice",
+     "status": "passed",
+     "duration_ms": 297
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC8: Tab and Shift+Tab visit every button in order without a trap",
+     "status": "passed",
+     "duration_ms": 2607
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 234,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 224197,
+   "js_bytes": 222381
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 1973,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1064,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Pool Cabana",
+       "focus_visible": true,
+       "rect": {
+        "x": 543,
+        "y": 179,
+        "w": 72,
+        "h": 44
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Harbor Cruise",
+       "focus_visible": true,
+       "rect": {
+        "x": 543,
+        "y": 265,
+        "w": 72,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Lantern-Making Class",
+       "focus_visible": true,
+       "rect": {
+        "x": 543,
+        "y": 351,
+        "w": 72,
+        "h": 44
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Quiet Garden Walk",
+       "focus_visible": true,
+       "rect": {
+        "x": 543,
+        "y": 437,
+        "w": 72,
+        "h": 44
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Evening Show",
+       "focus_visible": true,
+       "rect": {
+        "x": 543,
+        "y": 523,
+        "w": 72,
+        "h": 44
+       }
+      },
+      {
+       "step": 6,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 5,
+      "composite_members": 0,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 5,
+      "expected": 5,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 791,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Day Planner"
+      },
+      {
+       "level": 2,
+       "name": "Activities"
+      },
+      {
+       "level": 2,
+       "name": "My day"
+      }
+     ],
+     "nodes": 22
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 4546,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "I found no semantic accessibility problems in the one state provided (root, the empty plan). It matches AC1: the h1 and both h2 headings are there, the \"Activities\" list has five items in the specified order with the right durations, and each has a distinct \"Add: {name}\" button. The empty-state message says what to do next, the total reads 0 min, there is no \"My day\" list, and the status region is empty. No tree was supplied for a populated plan, so this review does not cover the added, reordered, removed or dragged states in AC2\u2013AC7, or the populated-plan checks in AC8\u2013AC9. That includes control names inside \"My day\", status message wording and disabled button states."
+  }
+ }
+]

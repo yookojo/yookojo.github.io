@@ -1,0 +1,68 @@
+- RootWebArea "Harborlight Resort"
+  - main
+    - heading "Today's shows and talks" [level=1]
+      - text "Today's shows and talks"
+    - group "Filter by access feature"
+      - Legend
+        - text "Filter by access feature"
+      - LabelText
+        - checkbox "Captions" [checked=false]
+        - text "Captions"
+      - LabelText
+        - checkbox "Sign language" [checked=false]
+        - text "Sign language"
+      - LabelText
+        - checkbox "Audio description" [checked=false]
+        - text "Audio description"
+      - LabelText
+        - checkbox "Relaxed performance" [checked=false]
+        - text "Relaxed performance"
+    - tablist "Venues"
+      - tab "Tidewater Theater"
+        - text "Tidewater Theater"
+      - tab "Lantern Pavilion"
+        - text "Lantern Pavilion"
+      - tab "Driftwood Stage"
+        - text "Driftwood Stage"
+    - status
+      - text "4 performances shown"
+    - tabpanel "Tidewater Theater"
+      - heading "Tidewater Theater" [level=2]
+        - text "Tidewater Theater"
+      - list
+        - listitem [level=1]
+          - paragraph
+            - text "11:00"
+          - heading "The Lamp Keeper's Tale" [level=3]
+            - text "The Lamp Keeper's Tale"
+          - paragraph
+            - text "Access: Captions, Sign language"
+          - button "Details for The Lamp Keeper's Tale, 11:00"
+            - text "Details"
+        - listitem [level=1]
+          - paragraph
+            - text "13:00"
+          - heading "Voices of the Salt Marsh" [level=3]
+            - text "Voices of the Salt Marsh"
+          - paragraph
+            - text "Access: Captions"
+          - button "Details for Voices of the Salt Marsh, 13:00"
+            - text "Details"
+        - listitem [level=1]
+          - paragraph
+            - text "15:00"
+          - heading "The Lamp Keeper's Tale" [level=3]
+            - text "The Lamp Keeper's Tale"
+          - paragraph
+            - text "Access: Captions, Audio description"
+          - button "Details for The Lamp Keeper's Tale, 15:00"
+            - text "Details"
+        - listitem [level=1]
+          - paragraph
+            - text "16:30"
+          - heading "Voices of the Salt Marsh" [level=3]
+            - text "Voices of the Salt Marsh"
+          - paragraph
+            - text "Access: Captions, Relaxed performance"
+          - button "Details for Voices of the Salt Marsh, 16:30"
+            - text "Details"

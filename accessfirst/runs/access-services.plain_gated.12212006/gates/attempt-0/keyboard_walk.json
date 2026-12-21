@@ -1,0 +1,163 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1244,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "input",
+            "role": null,
+            "name": "services",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 147,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "input",
+            "role": null,
+            "name": "service-interpreter",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 207,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "input",
+            "role": null,
+            "name": "service-sensory",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 267,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "input",
+            "role": null,
+            "name": "service-quiet",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 327,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "select",
+            "role": null,
+            "name": "Select oneMonday 8 March 2027Tuesday 9 March 2027Wednesday 1",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 476,
+              "w": 574,
+              "h": 44
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "select",
+            "role": null,
+            "name": "Select oneMonday 8 March 2027Tuesday 9 March 2027Wednesday 1",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 560,
+              "w": 574,
+              "h": 44
+            }
+          },
+          {
+            "step": 7,
+            "id": "k6",
+            "tag": "input",
+            "role": null,
+            "name": "guestName",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 721,
+              "w": 574,
+              "h": 44
+            }
+          },
+          {
+            "step": 8,
+            "id": "k7",
+            "tag": "input",
+            "role": null,
+            "name": "method",
+            "focus_visible": true,
+            "rect": {
+              "x": 353,
+              "y": 813,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 9,
+            "id": "k10",
+            "tag": "button",
+            "role": null,
+            "name": "Review request",
+            "focus_visible": true,
+            "rect": {
+              "x": 336,
+              "y": 768,
+              "w": 158,
+              "h": 44
+            }
+          },
+          {
+            "step": 10,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 9,
+          "composite_members": 2,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 9,
+          "expected": 9,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

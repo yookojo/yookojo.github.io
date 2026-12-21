@@ -1,0 +1,489 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 15,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 765,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2469,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 9,
+   "passed": 9,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "Reservation.test.tsx",
+     "name": "Reserve a table books a table, then resets and returns focus on close",
+     "status": "passed",
+     "duration_ms": 558
+    },
+    {
+     "file": "Reservation.test.tsx",
+     "name": "Reserve a table shows a focused error summary whose links move to the fields",
+     "status": "passed",
+     "duration_ms": 104
+    },
+    {
+     "file": "Reservation.test.tsx",
+     "name": "Reserve a table announces when a chosen time is no longer available",
+     "status": "passed",
+     "duration_ms": 337
+    },
+    {
+     "file": "Reservation.test.tsx",
+     "name": "Reserve a table explains when no times fit the party",
+     "status": "passed",
+     "duration_ms": 291
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 91
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 289
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 45
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 4
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 56
+    }
+   ],
+   "feature_tests": 4
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 4265,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 7,
+   "passed": 7,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC1: a keyboard-driven reservation follows the tab order and opens the confirmation",
+     "status": "passed",
+     "duration_ms": 932
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC2: the dialog keeps focus on Done, and closing it resets the form and returns focus",
+     "status": "passed",
+     "duration_ms": 777
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC3: an empty submit focuses the error summary and marks the four invalid fields",
+     "status": "passed",
+     "duration_ms": 47
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC4: error links move focus to their fields and entered values are kept",
+     "status": "passed",
+     "duration_ms": 542
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC5: typing a party size lists times, announces them and keeps focus",
+     "status": "passed",
+     "duration_ms": 233
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC6: no available times is explained before and after submitting",
+     "status": "passed",
+     "duration_ms": 339
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Reserve a table AC7: a selected time that becomes unavailable is cleared and announced",
+     "status": "passed",
+     "duration_ms": 415
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 234004,
+   "js_bytes": 228649
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 3277,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "form 1 submitted empty"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1349,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "select",
+       "role": null,
+       "name": "Select a restaurantLantern GrillTidepool TableSaltmarsh Pant",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 181,
+        "w": 512,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "select",
+       "role": null,
+       "name": "Select a dateFriday, January 8, 2027Saturday, January 9, 202",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 269,
+        "w": 512,
+        "h": 44
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "input",
+       "role": null,
+       "name": "_r_3_",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 383,
+        "w": 512,
+        "h": 44
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 545,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 593,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 7,
+       "id": "k6",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 641,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 8,
+       "id": "k7",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 689,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 9,
+       "id": "k8",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 737,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 10,
+       "id": "k9",
+       "tag": "textarea",
+       "role": null,
+       "name": "_r_4_",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 827,
+        "w": 512,
+        "h": 116
+       }
+      },
+      {
+       "step": 11,
+       "id": "k10",
+       "tag": "button",
+       "role": null,
+       "name": "Reserve table",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 714,
+        "w": 133,
+        "h": 44
+       }
+      },
+      {
+       "step": 12,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 11,
+      "composite_members": 0,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 11,
+      "expected": 11,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 798,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Reserve a table"
+      }
+     ],
+     "nodes": 41
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "No semantic problems found in the initial (root) state. Control names are distinct and descriptive, the dietary checkboxes are grouped under a legend, and the empty Time group explains what to choose first. The names AC8 lists for this state are all present, as is one main landmark and one level-1 heading.\n\nOnly the root state's tree was supplied. The times-listed, no-times, error-summary and confirmation-dialog states were not judged, so their error and status wording, radio names and dialog content are unverified. Keyboard behaviour, hint-to-field description links, target sizes, reflow and axe results also can't be confirmed from this tree."
+  }
+ }
+]

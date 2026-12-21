@@ -1,0 +1,1156 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 641,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1625,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 5,
+   "passed": 5,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker renders 40 seats with 7 sold",
+     "status": "passed",
+     "duration_ms": 64
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker selects and deselects seats with status",
+     "status": "passed",
+     "duration_ms": 138
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker reports sold seats",
+     "status": "passed",
+     "duration_ms": 74
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker shows an error on Continue with no seats and opens review otherwise",
+     "status": "passed",
+     "duration_ms": 204
+    },
+    {
+     "file": "SeatPicker.test.tsx",
+     "name": "Seat picker navigates the grid with arrow keys",
+     "status": "passed",
+     "duration_ms": 105
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": false,
+  "enforced": true,
+  "duration_ms": 7155,
+  "findings": [
+   {
+    "id": "TEST-FAILED",
+    "severity": "HIGH",
+    "wcag": [],
+    "route": null,
+    "selector": "acceptance.test.tsx",
+    "message": "Lantern Theater seat picker AC3: supports grid navigation and selection with the keyboard only: AssertionError: expected 40 to be 1 // Object.is equality\n    at expectSingleTabStop (C:/Users/natha/af-runs/w/seat-map.plain_gated.12212243/hidden-tests/acceptance.test.tsx:109:80)\n    at C:/Users/natha/af-runs/w/seat-map.plain_gated.12212243/hidden-tests/acceptance.test.tsx:113:5\n    at file:///C:/Users/natha/af-runs/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///C:/Users/natha/af-runs/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at file:///C:/Users/natha/af-runs/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///C:/Users/natha/af-runs/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 7,
+   "failed": 1,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC1: shows the heading, 40-seat map with 7 sold seats and an empty summary on load",
+     "status": "passed",
+     "duration_ms": 86
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC2: keeps the selected list ordered and announces additions and removals",
+     "status": "passed",
+     "duration_ms": 233
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC3: supports grid navigation and selection with the keyboard only",
+     "status": "failed",
+     "duration_ms": 13
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC4: a sold seat is focusable but cannot be selected",
+     "status": "passed",
+     "duration_ms": 214
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC5: refuses a seventh seat with a message and allows it after one is removed",
+     "status": "passed",
+     "duration_ms": 540
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC6: Clear selection empties the selection from the keyboard and keeps focus",
+     "status": "passed",
+     "duration_ms": 1129
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC7: Continue with no seats shows an error that describes the button",
+     "status": "passed",
+     "duration_ms": 1910
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Lantern Theater seat picker AC8: Continue opens the review dialog and Back to seats returns focus and keeps seats",
+     "status": "passed",
+     "duration_ms": 2033
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 226752,
+   "js_bytes": 223722
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "duration_ms": 2260,
+  "findings": [
+   {
+    "id": "AXE-label-content-name-mismatch",
+    "rule": "label-content-name-mismatch",
+    "severity": "HIGH",
+    "impact": "serious",
+    "wcag": [
+     "2.5.3"
+    ],
+    "route": "/",
+    "state": "initial",
+    "selector": "button[aria-label=\"Row A seat 1, Gold, $48\"]",
+    "nodes": 33,
+    "message": "Elements must have their visible text as part of their accessible name",
+    "evidence": {
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "targets": [
+      "button[aria-label=\"Row A seat 1, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 2, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 3, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 6, Gold, $48\"]",
+      "button[aria-label=\"Row A seat 7, Gold, $48\"]"
+     ],
+     "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": false,
+  "duration_ms": 3546,
+  "findings": [
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k42",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k42\"]",
+    "message": "div[role=gridcell] \"1G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k43",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k43\"]",
+    "message": "div[role=gridcell] \"2G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k44",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k44\"]",
+    "message": "div[role=gridcell] \"3G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k45",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k45\"]",
+    "message": "div[role=gridcell] \"4\u00d7\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k46",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k46\"]",
+    "message": "div[role=gridcell] \"5\u00d7\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k47",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k47\"]",
+    "message": "div[role=gridcell] \"6G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k48",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k48\"]",
+    "message": "div[role=gridcell] \"7G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k49",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k49\"]",
+    "message": "div[role=gridcell] \"8G\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k50",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k50\"]",
+    "message": "div[role=gridcell] \"1\u00d7\" is not keyboard focusable",
+    "evidence": {}
+   },
+   {
+    "id": "KB-ROLE-NOT-FOCUSABLE-k51",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "/",
+    "selector": "[data-af-id=\"k51\"]",
+    "message": "div[role=gridcell] \"2G\" is not keyboard focusable",
+    "evidence": {}
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 10,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 1, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 387,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 2, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 454,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 3, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 520,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 4, Gold, $48, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 587,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 5, Gold, $48, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 653,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 6, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 720,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 7,
+       "id": "k6",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 7, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 786,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 8,
+       "id": "k7",
+       "tag": "button",
+       "role": null,
+       "name": "Row A seat 8, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 853,
+        "y": 184,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 9,
+       "id": "k8",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 1, Gold, $48, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 387,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 10,
+       "id": "k9",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 2, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 454,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 11,
+       "id": "k10",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 3, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 520,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 12,
+       "id": "k11",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 4, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 587,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 13,
+       "id": "k12",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 5, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 653,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 14,
+       "id": "k13",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 6, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 720,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 15,
+       "id": "k14",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 7, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 786,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 16,
+       "id": "k15",
+       "tag": "button",
+       "role": null,
+       "name": "Row B seat 8, Gold, $48",
+       "focus_visible": true,
+       "rect": {
+        "x": 853,
+        "y": 232,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 17,
+       "id": "k16",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 1, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 387,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 18,
+       "id": "k17",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 2, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 454,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 19,
+       "id": "k18",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 3, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 520,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 20,
+       "id": "k19",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 4, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 587,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 21,
+       "id": "k20",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 5, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 653,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 22,
+       "id": "k21",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 6, Silver, $36, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 720,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 23,
+       "id": "k22",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 7, Silver, $36, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 786,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 24,
+       "id": "k23",
+       "tag": "button",
+       "role": null,
+       "name": "Row C seat 8, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 853,
+        "y": 280,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 25,
+       "id": "k24",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 1, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 387,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 26,
+       "id": "k25",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 2, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 454,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 27,
+       "id": "k26",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 3, Silver, $36, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 520,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 28,
+       "id": "k27",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 4, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 587,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 29,
+       "id": "k28",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 5, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 653,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 30,
+       "id": "k29",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 6, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 720,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 31,
+       "id": "k30",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 7, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 786,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 32,
+       "id": "k31",
+       "tag": "button",
+       "role": null,
+       "name": "Row D seat 8, Silver, $36",
+       "focus_visible": true,
+       "rect": {
+        "x": 853,
+        "y": 328,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 33,
+       "id": "k32",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 1, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 387,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 34,
+       "id": "k33",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 2, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 454,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 35,
+       "id": "k34",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 3, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 520,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 36,
+       "id": "k35",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 4, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 587,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 37,
+       "id": "k36",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 5, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 653,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 38,
+       "id": "k37",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 6, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 720,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 39,
+       "id": "k38",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 7, Bronze, $24",
+       "focus_visible": true,
+       "rect": {
+        "x": 786,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 40,
+       "id": "k39",
+       "tag": "button",
+       "role": null,
+       "name": "Row E seat 8, Bronze, $24, sold out",
+       "focus_visible": true,
+       "rect": {
+        "x": 853,
+        "y": 376,
+        "w": 64,
+        "h": 42
+       }
+      },
+      {
+       "step": 41,
+       "id": "k40",
+       "tag": "button",
+       "role": null,
+       "name": "Clear selection",
+       "focus_visible": true,
+       "rect": {
+        "x": 364,
+        "y": 575,
+        "w": 142,
+        "h": 44
+       }
+      },
+      {
+       "step": 42,
+       "id": "k41",
+       "tag": "button",
+       "role": null,
+       "name": "Continue",
+       "focus_visible": true,
+       "rect": {
+        "x": 514,
+        "y": 575,
+        "w": 102,
+        "h": 44
+       }
+      },
+      {
+       "step": 43,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "composites": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 42,
+      "composite_members": 0,
+      "pointer_only": 0,
+      "role_not_focusable": 40,
+      "reached": 42,
+      "expected": 82,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 0.5121951219512195,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 802,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Choose your seats"
+      },
+      {
+       "level": 2,
+       "name": "Your seats"
+      }
+     ],
+     "nodes": 109
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": false,
+  "enforced": true,
+  "duration_ms": 16514,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "HIGH",
+    "wcag": [
+     "2.1.1",
+     "4.1.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "Sold-out seats are natively disabled, so they are not focusable. AC3 and AC4 require them to stay focusable with aria-disabled=\"true\". Arrow-key navigation would skip or lose B1, A4 and the other sold seats. Keyboard and screen-reader users could never reach them to hear \"Row A seat 4 is sold out.\"",
+    "evidence": {
+     "quote": "button \"Row A seat 4, Gold, $48, sold out\" [disabled]",
+     "grounded": true,
+     "suggestion": "Use aria-disabled=\"true\" instead of the disabled attribute on sold seats. Keep them in the roving tabindex set (tabindex -1, or 0 when current) and have activation announce \"sold out\" in the status region."
+    }
+   },
+   {
+    "id": "JUDGE-2",
+    "severity": "MEDIUM",
+    "wcag": [
+     "2.1.1",
+     "2.4.3",
+     "4.1.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "\"Clear selection\" is natively disabled. AC6 says it must stay focusable with aria-disabled=\"true\". After a clear, focus would be lost from the button the user just pressed.",
+    "evidence": {
+     "quote": "button \"Clear selection\" [disabled]",
+     "grounded": true,
+     "suggestion": "Use aria-disabled=\"true\" and make activation a no-op while no seats are selected. Do not use the disabled attribute."
+    }
+   },
+   {
+    "id": "JUDGE-3",
+    "severity": "MEDIUM",
+    "wcag": [
+     "4.1.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "Seat buttons show no toggle state (pressed) in the tree. AC1 requires aria-pressed=\"false\" on the 33 available seats. The name has no \"selected\" text, so a screen-reader user can't tell whether a seat is chosen.",
+    "evidence": {
+     "quote": "button \"Row A seat 1, Gold, $48\"",
+     "grounded": true,
+     "suggestion": "Set aria-pressed=\"true\" or \"false\" on every available seat button and update it on each toggle."
+    }
+   },
+   {
+    "id": "JUDGE-4",
+    "severity": "MEDIUM",
+    "wcag": [
+     "2.4.2"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The document title \"Harborlight Resort\" doesn't describe this page, which is the Lantern Theater seat picker. It misleads users who rely on the tab title or window list.",
+    "evidence": {
+     "quote": "RootWebArea \"Harborlight Resort\"",
+     "grounded": true,
+     "suggestion": "Set the title to something like \"Choose your seats \u2013 The Lantern Voyage \u2013 Lantern Theater\"."
+    }
+   },
+   {
+    "id": "JUDGE-5",
+    "severity": "LOW",
+    "wcag": [
+     "1.3.1"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The legend list has no label or heading. The price is split into separate text nodes (\"$\", \"48\"). The \"Selected\" and \"Sold out\" entries have no letter or symbol text in the tree, so they might rely on a visual swatch alone.",
+    "evidence": {
+     "quote": "listitem [level=1]\n        - text \"Gold\"\n        - text \"$\"\n        - text \"48\"",
+     "grounded": true,
+     "suggestion": "Label the legend (for example aria-label=\"Seat legend\"). Make each entry read as one phrase, such as \"Gold, $48\". Include the G, S, B, \u2713 and \u00d7 marks in the legend text."
+    }
+   },
+   {
+    "id": "JUDGE-6",
+    "severity": "LOW",
+    "wcag": [
+     "1.3.1"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "Each gridcell repeats the full name of the button inside it, so screen readers may announce every seat twice.",
+    "evidence": {
+     "quote": "gridcell \"Row A seat 1, Gold, $48\"\n          - button \"Row A seat 1, Gold, $48\"",
+     "grounded": true,
+     "suggestion": "Remove the aria-label from the gridcell wrappers and let the button carry the name."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 3,
+   "LOW": 2
+  },
+  "meta": {
+   "summary": "The tree has one keyboard-blocking problem. Sold-out seats and \"Clear selection\" use native `disabled`, so they can't take focus. The spec requires them to stay focusable with aria-disabled. Smaller issues: the seat toggle state isn't exposed, the page title doesn't match the app, and the legend and grid cells are redundant or unlabeled."
+  }
+ }
+]

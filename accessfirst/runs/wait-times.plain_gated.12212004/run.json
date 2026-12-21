@@ -1,0 +1,977 @@
+{
+ "schema": 1,
+ "run_id": "wait-times.plain_gated.12212004",
+ "created_at": "2026-12-21T20:06:10.489+00:00",
+ "intent": {
+  "id": "wait-times",
+  "title": "Attraction wait-time board",
+  "text": "A live board of attraction wait times at Harborlight Resort. It lists each attraction with its current wait, status (open, delayed, closed) and whether it has a step-free entrance, refreshes the times every 30 seconds, lets guests filter to step-free attractions and sort by shortest wait, and announces updates without stealing focus. Status must never be shown by color alone.",
+  "order": 3
+ },
+ "config": {
+  "name": "plain_gated",
+  "label": "Plain prompt + gates",
+  "description": "Bare React template with no component kit and a plain developer prompt, but every gate enforced: the accessibility gates and the repair loop have to do all the work.",
+  "enforced_gates": [
+   "deps",
+   "security",
+   "typecheck",
+   "unit_tests",
+   "acceptance_tests",
+   "build",
+   "axe",
+   "keyboard_walk",
+   "a11y_tree",
+   "a11y_judge"
+  ]
+ },
+ "engine": "claude_cli",
+ "final_state": "HUMAN_REVIEW",
+ "verdict": "release_candidate",
+ "error": null,
+ "repairs": 0,
+ "wall_ms": 71343,
+ "stages": [
+  {
+   "name": "SPEC",
+   "attempt": 0,
+   "start_ms": 0,
+   "end_ms": 16
+  },
+  {
+   "name": "PLAN",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 16
+  },
+  {
+   "name": "BUILD",
+   "attempt": 0,
+   "start_ms": 16,
+   "end_ms": 56530
+  },
+  {
+   "name": "GATES",
+   "attempt": 0,
+   "start_ms": 56530,
+   "end_ms": 71328
+  }
+ ],
+ "llm_calls": [
+  {
+   "agent": "spec_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 41093,
+    "cost_usd": 0.074363,
+    "input_tokens": 2,
+    "output_tokens": 6987,
+    "cache_read_tokens": 1567,
+    "cache_creation_tokens": 1083,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "architect",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 45407,
+    "cost_usd": 0.095826,
+    "input_tokens": 2,
+    "output_tokens": 7068,
+    "cache_read_tokens": 1740,
+    "cache_creation_tokens": 6242,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "test_writer",
+   "model": "claude-sonnet-5-5",
+   "cached": true,
+   "duration_ms": 0,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "original": {
+    "model": "claude-sonnet-5-5",
+    "duration_ms": 25547,
+    "cost_usd": 0.065405,
+    "input_tokens": 2,
+    "output_tokens": 4475,
+    "cache_read_tokens": 1153,
+    "cache_creation_tokens": 5134,
+    "stop_reason": "tool_use"
+   }
+  },
+  {
+   "agent": "coder_plain",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 56485,
+   "cost_usd": 0.16987,
+   "input_tokens": 8,
+   "output_tokens": 10225,
+   "cache_read_tokens": 38080,
+   "cache_creation_tokens": 15949,
+   "num_turns": 16,
+   "tool_calls": 15
+  },
+  {
+   "agent": "a11y_judge",
+   "cached": false,
+   "model": "claude-sonnet-5-5",
+   "duration_ms": 3796,
+   "cost_usd": 0.019353,
+   "input_tokens": 2,
+   "output_tokens": 372,
+   "cache_read_tokens": 1207,
+   "cache_creation_tokens": 3877,
+   "stop_reason": "tool_use"
+  }
+ ],
+ "budget": {
+  "calls_used": 2,
+  "calls_max": 14,
+  "repairs_used": 0,
+  "repairs_max": 3,
+  "usd_used": 0.189223,
+  "usd_max": 12.0,
+  "elapsed_s": 71.3,
+  "wall_max_s": 3600.0,
+  "input_tokens": 59123,
+  "output_tokens": 10597
+ },
+ "attempts": [
+  {
+   "attempt": 0,
+   "gates": [
+    {
+     "gate": "deps",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "security",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 0
+    },
+    {
+     "gate": "typecheck",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 655
+    },
+    {
+     "gate": "unit_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1141
+    },
+    {
+     "gate": "acceptance_tests",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 2000
+    },
+    {
+     "gate": "build",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 233
+    },
+    {
+     "gate": "axe",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 1928
+    },
+    {
+     "gate": "keyboard_walk",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 972
+    },
+    {
+     "gate": "a11y_tree",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 808
+    },
+    {
+     "gate": "a11y_judge",
+     "passed": true,
+     "enforced": true,
+     "severity_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+     },
+     "duration_ms": 3796
+    }
+   ],
+   "enforced_passed": true,
+   "a11y": {
+    "measured": true,
+    "axe_violations": 0,
+    "axe_serious_critical": 0,
+    "axe_nodes": 0,
+    "axe_rules": [],
+    "keyboard_high": 0,
+    "keyboard_reachability": 1,
+    "tree_high": 0,
+    "judge_high": 0,
+    "a11y_passed": true,
+    "functional_passed": true
+   }
+  }
+ ],
+ "first_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 655
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1141
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2000
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 233
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1928
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 972
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 808
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3796
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "final_attempt": {
+  "attempt": 0,
+  "gates": [
+   {
+    "gate": "deps",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "security",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 0
+   },
+   {
+    "gate": "typecheck",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 655
+   },
+   {
+    "gate": "unit_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1141
+   },
+   {
+    "gate": "acceptance_tests",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 2000
+   },
+   {
+    "gate": "build",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 233
+   },
+   {
+    "gate": "axe",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 1928
+   },
+   {
+    "gate": "keyboard_walk",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 972
+   },
+   {
+    "gate": "a11y_tree",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 808
+   },
+   {
+    "gate": "a11y_judge",
+    "passed": true,
+    "enforced": true,
+    "severity_counts": {
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0
+    },
+    "duration_ms": 3796
+   }
+  ],
+  "enforced_passed": true,
+  "a11y": {
+   "measured": true,
+   "axe_violations": 0,
+   "axe_serious_critical": 0,
+   "axe_nodes": 0,
+   "axe_rules": [],
+   "keyboard_high": 0,
+   "keyboard_reachability": 1,
+   "tree_high": 0,
+   "judge_high": 0,
+   "a11y_passed": true,
+   "functional_passed": true
+  }
+ },
+ "spec": {
+  "title": "Harborlight Resort: Live Attraction Wait Times Board",
+  "problem": "Guests need to choose what to ride next from current wait times, statuses and entrance access. A board that refreshes itself can move focus, chatter at screen-reader users, reorder content while someone is reading it, or signal status only by color. This single screen must show fresh data every 30 seconds, let guests filter and sort it, and stay fully usable by keyboard, screen reader and low-vision guests.\n\nShared build contract (applies to all acceptance criteria):\n(1) Page: one h1 \"Attraction wait times\". Below it, the visible text \"Last updated: HH:MM:SS\"; a button \"Pause updates\"; a native checkbox \"Step-free entrance only\" (unchecked by default); a radio group with legend \"Sort by\" and native radios \"Park order\" (default) and \"Shortest wait\"; and a list with accessible name \"Attractions\". DOM and Tab order is button, checkbox, radio group.\n(2) Each list item has an h2 with the attraction name and these exact visible texts: \"Status: Open\", \"Status: Delayed\" or \"Status: Closed\"; \"Wait: N min\", or \"Wait: Not available\" when closed; \"Step-free entrance: Yes\" or \"Step-free entrance: No\". Each status also has its own icon shape (Open: circle with check; Delayed: triangle; Closed: square with cross), marked aria-hidden=\"true\".\n(3) Exactly one live region, role=\"status\", present and empty on first render, visually hidden or visible. Each new message replaces its contents. No other element is a live region, and no role=\"alert\" is used.\n(4) Time is simulated and never read from the system clock. The starting time is 10:00:00. Refresh attempts happen every 30 seconds of unpaused time (setInterval/setTimeout, so fake timers can drive them), and each attempt advances the simulated time by 30 seconds. Attempts follow a repeating cycle: attempt 1 = Snapshot B, attempt 2 = Snapshot C, attempt 3 = simulated failure, attempt 4 = Snapshot A, attempt 5 = Snapshot B, and so on.\n(5) \"Last updated\" shows the simulated time of the last successful attempt.\n(6) The \"N attractions changed\" count compares wait or status against the data shown before the attempt, across all 6 attractions, including ones hidden by the filter.\n(7) Shortest wait means ascending minutes. Delayed attractions sort by their minutes, closed attractions go last, and ties keep park order.\n(8) The filter and sort settings persist across refreshes.",
+  "personas": [
+   {
+    "id": "P1",
+    "description": "Devon, keyboard-only guest with limited hand dexterity. Uses Tab, Shift+Tab, Space and arrow keys, needs a clearly visible focus indicator, and must not lose their place when the board refreshes."
+   },
+   {
+    "id": "P2",
+    "description": "Priya, blind screen-reader user. Navigates by headings, lists and form controls. Wants short, polite update messages rather than the whole board being re-read."
+   },
+   {
+    "id": "P3",
+    "description": "Marco, low-vision guest with red-green color blindness who zooms to 400%. Needs status in words and shapes, strong contrast and no sideways scrolling."
+   },
+   {
+    "id": "P4",
+    "description": "June, guest with attention and processing differences. Content that changes or reorders while she reads is disorienting, so she needs to pause it."
+   }
+  ],
+  "stories": [
+   {
+    "id": "S1",
+    "as": "guest planning the next ride",
+    "want": "to see each attraction's wait, status and step-free access, kept up to date",
+    "so_that": "I can decide where to go without walking there first"
+   },
+   {
+    "id": "S2",
+    "as": "guest who needs a step-free entrance",
+    "want": "to show only step-free attractions and sort them by shortest wait",
+    "so_that": "I can quickly find the best option I can actually use"
+   },
+   {
+    "id": "S3",
+    "as": "screen-reader or keyboard user",
+    "want": "to be told about updates without my focus moving",
+    "so_that": "I stay in control of where I am on the page"
+   },
+   {
+    "id": "S4",
+    "as": "guest who finds changing content distracting",
+    "want": "to pause and resume automatic updates",
+    "so_that": "I can read the board at my own pace"
+   }
+  ],
+  "acceptance_criteria": [
+   {
+    "id": "AC1",
+    "story": "S1",
+    "given": "the app has just loaded",
+    "when": "the screen renders",
+    "then": "The h1 reads \"Attraction wait times\" and the text \"Last updated: 10:00:00\" is visible. The list \"Attractions\" has 6 items in park order: Tidepool Carousel, Gullwing Gliders, Breakwater Coaster, Lantern Cave Boats, Old Beacon Climb, Driftwood Rapids. Each item shows the Snapshot A status, wait and step-free texts exactly (e.g. Tidepool Carousel: \"Status: Open\", \"Wait: 10 min\", \"Step-free entrance: Yes\"; Old Beacon Climb: \"Status: Closed\", \"Wait: Not available\", \"Step-free entrance: No\"). The checkbox is unchecked, \"Park order\" is selected, and the status region is empty.",
+    "wcag": [
+     "1.3.1",
+     "2.4.6",
+     "4.1.2"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC2",
+    "story": "S3",
+    "given": "the app has just loaded and focus is on the checkbox \"Step-free entrance only\"",
+    "when": "30 seconds elapse",
+    "then": "\"Last updated: 10:00:30\" is visible and items show Snapshot B (e.g. Gullwing Gliders \"Wait: 5 min\"; Breakwater Coaster \"Status: Delayed\", \"Wait: 50 min\"). The status region reads exactly \"Wait times updated at 10:00:30. 4 attractions changed.\" Focus is still on the checkbox, the checkbox state is unchanged, and no dialog or alert appears. After another 30 seconds the region reads \"Wait times updated at 10:01:00. 5 attractions changed.\"",
+    "wcag": [
+     "4.1.3",
+     "3.2.5"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC3",
+    "story": "S2",
+    "given": "the app has just loaded and focus is on the checkbox \"Step-free entrance only\"",
+    "when": "the guest presses Space, and later presses Space again",
+    "then": "After the first press the checkbox is checked, the list has exactly 3 items (Tidepool Carousel, Gullwing Gliders, Lantern Cave Boats), the text \"Showing 3 of 6 attractions\" is visible outside the status region, and the status region reads \"Showing 3 of 6 attractions.\" After the second press all 6 items return, the visible text is \"Showing 6 of 6 attractions\", and the status region reads \"Showing 6 of 6 attractions.\" Focus stays on the checkbox both times.",
+    "wcag": [
+     "2.1.1",
+     "3.2.2",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC4",
+    "story": "S2",
+    "given": "the app has just loaded, the step-free checkbox is unchecked and focus is on the \"Park order\" radio",
+    "when": "the guest presses ArrowDown, then 30 seconds elapse, then the guest presses ArrowUp",
+    "then": "After ArrowDown, \"Shortest wait\" is selected and focused, the order is Tidepool Carousel, Driftwood Rapids, Gullwing Gliders, Lantern Cave Boats, Breakwater Coaster, Old Beacon Climb, and the status region reads \"Sorted by shortest wait.\" After the refresh, the order is Gullwing Gliders, Tidepool Carousel, Driftwood Rapids, Lantern Cave Boats, Breakwater Coaster, Old Beacon Climb, and focus is still on \"Shortest wait\". After ArrowUp, \"Park order\" is selected, the list is in park order with Snapshot B values, and the status region reads \"Sorted by park order.\"",
+    "wcag": [
+     "2.1.1",
+     "1.3.2",
+     "3.2.2",
+     "4.1.3"
+    ],
+    "testable_by": "e2e"
+   },
+   {
+    "id": "AC5",
+    "story": "S4",
+    "given": "the app has just loaded and focus is on the button \"Pause updates\"",
+    "when": "the guest presses Enter, waits 90 seconds, presses Space, then waits 30 seconds",
+    "then": "After Enter, the same focused button is named \"Resume updates\", the text \"Automatic updates are paused\" is visible, and the status region reads \"Updates paused.\" During the 90 seconds, \"Last updated: 10:00:00\" and all attraction values are unchanged and the region gets no new message. After Space, the button is named \"Pause updates\", the paused text is gone, and the region reads \"Updates resumed.\" 30 seconds later, Snapshot B is shown with \"Last updated: 10:00:30\". The button keeps focus throughout and has no aria-pressed attribute.",
+    "wcag": [
+     "2.2.2",
+     "2.1.1",
+     "4.1.2",
+     "4.1.3"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC6",
+    "story": "S1",
+    "given": "two refreshes have succeeded, \"Last updated: 10:01:00\" is visible and focus is on any control",
+    "when": "30 more seconds elapse (the simulated failure), then another 30 seconds elapse",
+    "then": "After the failure, the visible text \"Couldn't update. These times are from 10:01:00.\" appears, the status region reads \"Update failed. Showing wait times from 10:01:00.\", all 6 Snapshot C values and \"Last updated: 10:01:00\" remain, and focus does not move. After the next refresh, the failure text is gone, Snapshot A is shown with \"Last updated: 10:02:00\", and the region reads \"Wait times updated at 10:02:00. 6 attractions changed.\"",
+    "wcag": [
+     "3.2.5",
+     "4.1.3",
+     "1.3.1"
+    ],
+    "testable_by": "unit"
+   },
+   {
+    "id": "AC7",
+    "story": "S1",
+    "given": "the board shows Snapshot A or B, which include open, delayed and closed attractions",
+    "when": "the board is inspected in the accessibility tree and viewed in grayscale",
+    "then": "Every list item exposes its status as text (\"Status: Open\", \"Status: Delayed\" or \"Status: Closed\"). Each status has a distinct icon shape with aria-hidden=\"true\". Step-free access is stated in words (\"Yes\" or \"No\"). No status or access information depends on color alone.",
+    "wcag": [
+     "1.4.1",
+     "1.1.1",
+     "1.3.1"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC8",
+    "story": "S3",
+    "given": "the app has just loaded with focus at the start of the document",
+    "when": "the guest presses Tab repeatedly and then Shift+Tab back",
+    "then": "Focus visits \"Pause updates\", then \"Step-free entrance only\", then the selected radio in \"Sort by\", in that order, and reverses with Shift+Tab. Attraction items are not focusable and there is no keyboard trap. Each focused control shows an outline at least 2px thick with at least 3:1 contrast against adjacent colors and is not obscured. The checkbox and radio targets, including their labels, and the button are at least 24 by 24 CSS px.",
+    "wcag": [
+     "2.1.1",
+     "2.1.2",
+     "2.4.3",
+     "2.4.7",
+     "2.4.11",
+     "2.5.8",
+     "1.4.11"
+    ],
+    "testable_by": "a11y_gate"
+   },
+   {
+    "id": "AC9",
+    "story": "S1",
+    "given": "the viewport is 320 CSS px wide",
+    "when": "the board is shown in its initial, filtered, paused and update-failed states",
+    "then": "axe reports zero WCAG A and AA violations in each state. There is no horizontal scrolling, and no text is clipped or overlapping. Text contrast is at least 4.5:1 and icon contrast at least 3:1. The document has lang=\"en\" and the title \"Attraction wait times | Harborlight Resort\".",
+    "wcag": [
+     "1.4.10",
+     "1.4.3",
+     "1.4.11",
+     "2.4.2",
+     "3.1.1"
+    ],
+    "testable_by": "a11y_gate"
+   }
+  ],
+  "out_of_scope": [
+   "Real data, network requests or a backend (the failure is simulated on a fixed cycle)",
+   "A manual \"Refresh now\" or \"Retry\" button",
+   "Adjustable refresh interval",
+   "Maps, directions, ride details, height requirements or reservations",
+   "Search, or filters other than step-free entrance",
+   "Favorites, notifications or wait-time alerts",
+   "Saving preferences between visits",
+   "Multiple languages",
+   "Routing, additional screens or dialogs"
+  ],
+  "data": {
+   "synthetic_fixtures": [
+    "Attraction 1 (park order): Tidepool Carousel, step-free: Yes",
+    "Attraction 2: Gullwing Gliders, step-free: Yes",
+    "Attraction 3: Breakwater Coaster, step-free: No",
+    "Attraction 4: Lantern Cave Boats, step-free: Yes",
+    "Attraction 5: Old Beacon Climb, step-free: No",
+    "Attraction 6: Driftwood Rapids, step-free: No",
+    "Snapshot A (initial, and attempt 4): Tidepool Carousel Open 10; Gullwing Gliders Open 25; Breakwater Coaster Open 45; Lantern Cave Boats Delayed 30; Old Beacon Climb Closed; Driftwood Rapids Open 15",
+    "Snapshot B (attempt 1): Tidepool Carousel Open 15; Gullwing Gliders Open 5; Breakwater Coaster Delayed 50; Lantern Cave Boats Open 20; Old Beacon Climb Closed; Driftwood Rapids Open 15",
+    "Snapshot C (attempt 2): Tidepool Carousel Open 5; Gullwing Gliders Open 20; Breakwater Coaster Open 40; Lantern Cave Boats Open 20; Old Beacon Climb Open 35; Driftwood Rapids Closed",
+    "Attempt 3: simulated update failure, no data change"
+   ]
+  }
+ },
+ "plan": {
+  "summary": "A single-page \"Attraction wait times\" board inside AppShell. In DOM order: h1, \"Last updated\" text, the update-failed and paused texts (only when they apply), the Pause/Resume Button, the \"Step-free entrance only\" checkbox, the \"Sort by\" fieldset with two radios, the \"Showing N of 6 attractions\" text (always shown), the \"Attractions\" list, and one visually hidden status region.\n\nAll state lives in one pure useReducer. A 1-second setInterval, running only while unpaused, dispatches `tick`. Every 30th unpaused tick performs a refresh attempt from the fixed cycle. Simulated time is plain arithmetic; Date and performance.now are never used.\n\nAnnouncements come only from that single status region. The app never moves focus.\n\nCoder checks before building, by reading src/kit:\n(1) Use LiveRegion only if it renders exactly one element with role=\"status\" that is empty when its content is empty. Otherwise render one <div role=\"status\" className=\"visually-hidden\"> in App instead.\n(2) Confirm AppShell adds no live region, alert or extra h1.\n(3) Do not use ToastProvider, which would add a second live region.\n\nindex.html is outside src/, so set document.title = \"Attraction wait times | Harborlight Resort\" and document.documentElement.lang = \"en\" in a useEffect.",
+  "routes": [
+   {
+    "path": "/",
+    "purpose": "The only screen: the live attraction wait times board with pause, step-free filter and sort controls."
+   }
+  ],
+  "files": [
+   {
+    "path": "src/App.tsx",
+    "purpose": "Exports `App`. Renders AppShell with the h1, status texts, controls and single status region. Owns useReducer(boardReducer). A useEffect keyed on `paused` starts setInterval(() => dispatch({type:'tick'}), 1000) only when unpaused and clears it on cleanup. A second effect sets document.title and lang. Imports App.css."
+   },
+   {
+    "path": "src/board.ts",
+    "purpose": "Types, fixtures, the attempt cycle, the pure boardReducer (tick, togglePause, setStepFree, setSort), formatTime, countChanged and selectVisible (filter, then stable sort)."
+   },
+   {
+    "path": "src/AttractionList.tsx",
+    "purpose": "Renders <ul role=\"list\" aria-label=\"Attractions\"> with <li key={id}>. Each li has an h2, the status text with its aria-hidden SVG icon, the wait text and the step-free text. Contains StatusIcon (circle-check, triangle, square-cross)."
+   },
+   {
+    "path": "src/App.css",
+    "purpose": "Single-column responsive layout, high-contrast colors, a focus-visible outline, target sizes of at least 24px (aim for 44px), wrapping at 320px, and the visually-hidden fallback if it is needed."
+   },
+   {
+    "path": "src/App.test.tsx",
+    "purpose": "Vitest and Testing Library tests with fake timers for AC1 to AC6: initial render, refresh messages and focus retention, filter, sort, pause and resume (including a mid-interval pause), failure and recovery, exactly one status region and no alert."
+   }
+  ],
+  "kit_components": [
+   "AppShell",
+   "Button",
+   "LiveRegion"
+  ],
+  "ui_contract": [
+   {
+    "role": "heading",
+    "name": "Attraction wait times",
+    "purpose": "The only h1 on the page."
+   },
+   {
+    "role": "button",
+    "name": "Pause updates",
+    "purpose": "Kit Button that pauses automatic refresh. It is the first tab stop among the board controls and has no aria-pressed."
+   },
+   {
+    "role": "button",
+    "name": "Resume updates",
+    "purpose": "The same DOM button while paused. Activating it resumes the refresh."
+   },
+   {
+    "role": "checkbox",
+    "name": "Step-free entrance only",
+    "purpose": "Native checkbox that filters the list to step-free attractions. Unchecked by default."
+   },
+   {
+    "role": "group",
+    "name": "Sort by",
+    "purpose": "Native fieldset and legend that groups the two sort radios."
+   },
+   {
+    "role": "radio",
+    "name": "Park order",
+    "purpose": "Default sort order."
+   },
+   {
+    "role": "radio",
+    "name": "Shortest wait",
+    "purpose": "Ascending minutes, closed attractions last, ties in park order."
+   },
+   {
+    "role": "list",
+    "name": "Attractions",
+    "purpose": "ul of 6 attractions, or 3 when filtered. Items are not focusable."
+   },
+   {
+    "role": "status",
+    "name": "",
+    "purpose": "The only live region. It has no accessible name, is empty on first render, and each message replaces its text."
+   },
+   {
+    "role": "heading",
+    "name": "Tidepool Carousel",
+    "purpose": "h2 of a list item. All six attractions follow this pattern."
+   },
+   {
+    "role": "heading",
+    "name": "Gullwing Gliders",
+    "purpose": "h2 of a list item, step-free."
+   },
+   {
+    "role": "heading",
+    "name": "Breakwater Coaster",
+    "purpose": "h2 of a list item, not step-free."
+   },
+   {
+    "role": "heading",
+    "name": "Lantern Cave Boats",
+    "purpose": "h2 of a list item, step-free."
+   },
+   {
+    "role": "heading",
+    "name": "Old Beacon Climb",
+    "purpose": "h2 of a list item, closed in Snapshots A and B."
+   }
+  ],
+  "data_model": "type Status = 'Open' | 'Delayed' | 'Closed';\ntype Reading = { status: 'Open' | 'Delayed'; wait: number } | { status: 'Closed'; wait: null };\ntype AttractionId = 'tidepool' | 'gullwing' | 'breakwater' | 'lantern' | 'beacon' | 'driftwood';\nATTRACTIONS: readonly { id: AttractionId; name: string; stepFree: boolean }[] in park order: Tidepool Carousel (Yes), Gullwing Gliders (Yes), Breakwater Coaster (No), Lantern Cave Boats (Yes), Old Beacon Climb (No), Driftwood Rapids (No).\ntype Snapshot = Record<AttractionId, Reading>;\nA = tidepool Open 10, gullwing Open 25, breakwater Open 45, lantern Delayed 30, beacon Closed, driftwood Open 15.\nB = Open 15, Open 5, Delayed 50, Open 20, Closed, Open 15.\nC = Open 5, Open 20, Open 40, Open 20, Open 35, Closed.\nCYCLE: readonly (Snapshot | 'fail')[] = [B, C, 'fail', A].\n\nState = { snapshot: Snapshot (A); attempt: number (0); secondsElapsed: number (0, unpaused seconds since the last attempt); clock: number (36000, simulated seconds since midnight at the latest attempt); lastUpdated: number (36000); failed: boolean; paused: boolean; stepFreeOnly: boolean; sort: 'park' | 'wait'; message: string ('') }.\n\ntick: if paused, return the state unchanged. Otherwise increment secondsElapsed. Below 30, change nothing else. At 30, reset it to 0, set clock += 30, take CYCLE[attempt % 4] and increment attempt.\n- On 'fail': failed = true, keep snapshot and lastUpdated, message = `Update failed. Showing wait times from ${formatTime(lastUpdated)}.`\n- On success: n = number of the 6 attractions whose status or wait differs from the current snapshot (ignoring the filter). Set snapshot, lastUpdated = clock, failed = false, message = `Wait times updated at ${formatTime(clock)}. ${n} ${n === 1 ? 'attraction' : 'attractions'} changed.`\n\ntogglePause: flip paused; message = 'Updates paused.' or 'Updates resumed.'. secondsElapsed is kept, so the 30 seconds count unpaused time (partial seconds under 1s are dropped).\nsetStepFree: message = `Showing ${visibleCount} of 6 attractions.`\nsetSort: message = 'Sorted by shortest wait.' or 'Sorted by park order.'\n\nThe visible list is derived, never stored: filter by stepFree, then, when sort is 'wait', stable-sort a copy by (wait ?? Infinity). Compare without producing NaN for two closed items, for example return 0 when both values are equal.\n\nVisible strings, each built as one template-literal text node in its own element: \"Last updated: HH:MM:SS\", \"Couldn't update. These times are from HH:MM:SS.\" (straight apostrophe), \"Automatic updates are paused\", \"Showing N of 6 attractions\" (no period), \"Status: X\", \"Wait: N min\" or \"Wait: Not available\", \"Step-free entrance: Yes\" or \"Step-free entrance: No\".",
+  "keyboard_plan": [
+   "Tab from the start of the document reaches AppShell's skip link first (and any other focusable header content the kit provides), then the Pause/Resume updates button.",
+   "The next Tab reaches the \"Step-free entrance only\" checkbox.",
+   "The next Tab enters the \"Sort by\" radios at the checked radio. The native group is one tab stop.",
+   "Further Tab leaves the board. Attraction items and their headings are not focusable, and no tabindex is added. Shift+Tab reverses the order.",
+   "Enter or Space on the button toggles pause. The same button element stays focused and only its label changes. Never key or conditionally swap the element.",
+   "Space on the checkbox toggles the filter and focus stays on it. Enter does nothing, which is native behavior.",
+   "ArrowDown or ArrowRight on a radio selects and focuses the next radio. ArrowUp or ArrowLeft selects the previous one. This is native wrapping behavior with no custom key handlers.",
+   "Escape does nothing, since there are no dialogs or popups."
+  ],
+  "a11y_risks": [
+   {
+    "risk": "A refresh or re-sort moves or loses focus.",
+    "mitigation": "Controls are always mounted with stable identity, list items use key={id} and are not focusable, and no code calls focus() or uses autoFocus. Conditional texts are rendered so that they do not remount the controls, using a stable `{cond && <p/>}` slot.",
+    "wcag": [
+     "2.4.3",
+     "3.2.5"
+    ]
+   },
+   {
+    "risk": "Screen readers hear the whole board again, or hear duplicate announcements.",
+    "mitigation": "There is exactly one role=status region holding a short message. The list, timestamp, count, paused and failure texts have no aria-live. No ToastProvider, <output> or role=alert is used. The pure reducer avoids double side effects under StrictMode.",
+    "wcag": [
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "The region is added to the DOM together with its first message and is not announced.",
+    "mitigation": "The region is always mounted and starts empty. Only its text content changes.",
+    "wcag": [
+     "4.1.3"
+    ]
+   },
+   {
+    "risk": "Content changes or reorders while a guest is reading.",
+    "mitigation": "A Pause updates button placed before the list stops the interval completely, so no data, time or message changes while paused. The visible paused text confirms the state. Filter and sort settings persist across refreshes.",
+    "wcag": [
+     "2.2.2",
+     "3.2.5"
+    ]
+   },
+   {
+    "risk": "The toggle's state is announced ambiguously.",
+    "mitigation": "The button's name changes between \"Pause updates\" and \"Resume updates\" with no aria-pressed.",
+    "wcag": [
+     "4.1.2"
+    ]
+   },
+   {
+    "risk": "Status or access is conveyed by color alone, or icons add noise.",
+    "mitigation": "Status and step-free access are written in words. Each status has a distinct shape in an SVG with aria-hidden=\"true\" and focusable=\"false\". Icons use stroke colors with at least 3:1 contrast, and text has at least 4.5:1.",
+    "wcag": [
+     "1.4.1",
+     "1.1.1",
+     "1.4.3",
+     "1.4.11"
+    ]
+   },
+   {
+    "risk": "The visual order differs from the DOM or sort order.",
+    "mitigation": "Sorting reorders the array that is rendered. CSS order, row-reverse and multi-column flow are not used.",
+    "wcag": [
+     "1.3.2",
+     "2.4.3"
+    ]
+   },
+   {
+    "risk": "Horizontal scrolling or clipping at 320px or 400% zoom.",
+    "mitigation": "Single-column flex or block layout with rem units, no fixed widths or heights, min-width:0 on the fieldset, flex-wrap on control rows and overflow-wrap:anywhere. Nothing is sticky or fixed, so focus is never obscured.",
+    "wcag": [
+     "1.4.10",
+     "2.4.11"
+    ]
+   },
+   {
+    "risk": "The focus indicator is weak or targets are too small.",
+    "mitigation": ":focus-visible has a 3px solid high-contrast outline with 2px offset on the button, checkbox and radios. Each label wraps or is tied to its input and has a min-height of 44px, and the button is at least 44px tall.",
+    "wcag": [
+     "2.4.7",
+     "2.5.8",
+     "1.4.11"
+    ]
+   },
+   {
+    "risk": "Removing list styling drops list semantics in some screen readers, or the structure is hard to navigate.",
+    "mitigation": "Put role=\"list\" and aria-label=\"Attractions\" on the ul, use one h2 per item under the single h1, and group the radios with fieldset and legend.",
+    "wcag": [
+     "1.3.1",
+     "2.4.6"
+    ]
+   },
+   {
+    "risk": "The page title or language is missing.",
+    "mitigation": "Set document.title and documentElement.lang in an effect in App, and test both.",
+    "wcag": [
+     "2.4.2",
+     "3.1.1"
+    ]
+   }
+  ]
+ },
+ "hidden_tests": {
+  "hidden-tests/acceptance.test.tsx": "import { describe, it, expect } from 'vitest';\nimport { render, screen, within } from '@testing-library/react';\nimport userEvent from '@testing-library/user-event';\nimport { App } from '../src/App';\n\nconst PARK_ORDER = [\n  'Tidepool Carousel',\n  'Gullwing Gliders',\n  'Breakwater Coaster',\n  'Lantern Cave Boats',\n  'Old Beacon Climb',\n  'Driftwood Rapids',\n];\n\nconst SHORTEST_A = [\n  'Tidepool Carousel',\n  'Driftwood Rapids',\n  'Gullwing Gliders',\n  'Lantern Cave Boats',\n  'Breakwater Coaster',\n  'Old Beacon Climb',\n];\n\nlet unmountPrevious: (() => void) | undefined;\n\nfunction setup() {\n  unmountPrevious?.();\n  unmountPrevious = render(<App />).unmount;\n  return userEvent.setup();\n}\n\nconst text = (el: Element) => (el.textContent ?? '').replace(/\\s+/g, ' ').trim();\nconst items = () =>\n  within(screen.getByRole('list', { name: /attractions/i })).getAllByRole('listitem');\nconst names = () => items().map((item) => text(within(item).getByRole('heading', { level: 2 })));\nconst item = (name: RegExp) =>\n  items().find((li) => within(li).queryByRole('heading', { name }) !== null) as HTMLElement;\nconst statusText = () => text(screen.getByRole('status'));\nconst pauseButton = () => screen.getByRole('button', { name: /pause updates/i });\nconst checkbox = () =>\n  screen.getByRole('checkbox', { name: /step-free entrance only/i }) as HTMLInputElement;\nconst radio = (name: RegExp) => screen.getByRole('radio', { name }) as HTMLInputElement;\n\nasync function tabTo(user: ReturnType<typeof userEvent.setup>, target: () => HTMLElement) {\n  for (let i = 0; i < 10 && document.activeElement !== target(); i += 1) {\n    await user.tab();\n  }\n  expect(document.activeElement).toBe(target());\n}\n\ndescribe('Attraction wait times board', () => {\n  it('AC1: shows the initial heading, time, park order and default control states', () => {\n    setup();\n\n    expect(screen.getByRole('heading', { level: 1, name: /attraction wait times/i })).toBeTruthy();\n    expect(text(document.body)).toMatch(/Last updated:\\s*10:00:00/i);\n    expect(names()).toEqual(PARK_ORDER);\n    expect(checkbox().checked).toBe(false);\n    expect(screen.getByRole('group', { name: /sort by/i })).toBeTruthy();\n    expect(radio(/park order/i).checked).toBe(true);\n    expect(statusText()).toBe('');\n  });\n\n  it('AC1/AC7: states status, wait and step-free access as text on the items', () => {\n    setup();\n\n    const open = text(item(/tidepool carousel/i));\n    expect(open).toMatch(/Status:\\s*Open/i);\n    expect(open).toMatch(/Wait:\\s*10 min/i);\n    expect(open).toMatch(/Step-free entrance:\\s*Yes/i);\n\n    const closed = text(item(/old beacon climb/i));\n    expect(closed).toMatch(/Status:\\s*Closed/i);\n    expect(closed).toMatch(/Wait:\\s*Not available/i);\n    expect(closed).toMatch(/Step-free entrance:\\s*No/i);\n\n    for (const li of items()) {\n      expect(text(li)).toMatch(/Status:\\s*(Open|Delayed|Closed)/i);\n      expect(text(li)).toMatch(/Step-free entrance:\\s*(Yes|No)/i);\n    }\n  });\n\n  it('AC3: Space filters to step-free attractions and back, announcing counts and keeping focus', async () => {\n    const user = setup();\n    await tabTo(user, checkbox);\n\n    await user.keyboard(' ');\n    expect(checkbox().checked).toBe(true);\n    expect(names()).toEqual(['Tidepool Carousel', 'Gullwing Gliders', 'Lantern Cave Boats']);\n    expect(statusText()).toBe('Showing 3 of 6 attractions.');\n    expect(text(document.body).replace(statusText(), '')).toMatch(/Showing 3 of 6 attractions/i);\n    expect(document.activeElement).toBe(checkbox());\n\n    await user.keyboard(' ');\n    expect(checkbox().checked).toBe(false);\n    expect(names()).toEqual(PARK_ORDER);\n    expect(statusText()).toBe('Showing 6 of 6 attractions.');\n    expect(text(document.body).replace(statusText(), '')).toMatch(/Showing 6 of 6 attractions/i);\n    expect(document.activeElement).toBe(checkbox());\n  });\n\n  it('AC4: arrow keys switch between shortest wait and park order', async () => {\n    const user = setup();\n    await tabTo(user, () => radio(/park order/i));\n\n    await user.keyboard('{ArrowDown}');\n    expect(radio(/shortest wait/i).checked).toBe(true);\n    expect(document.activeElement).toBe(radio(/shortest wait/i));\n    expect(names()).toEqual(SHORTEST_A);\n    expect(statusText()).toBe('Sorted by shortest wait.');\n\n    await user.keyboard('{ArrowUp}');\n    expect(radio(/park order/i).checked).toBe(true);\n    expect(document.activeElement).toBe(radio(/park order/i));\n    expect(names()).toEqual(PARK_ORDER);\n    expect(statusText()).toBe('Sorted by park order.');\n  });\n\n  it('AC5: Enter pauses and Space resumes on the same focused button without aria-pressed', async () => {\n    const user = setup();\n    await tabTo(user, pauseButton);\n    const button = pauseButton();\n    expect(button.hasAttribute('aria-pressed')).toBe(false);\n\n    await user.keyboard('{Enter}');\n    expect(screen.getByRole('button', { name: /resume updates/i })).toBe(button);\n    expect(document.activeElement).toBe(button);\n    expect(button.hasAttribute('aria-pressed')).toBe(false);\n    expect(text(document.body)).toMatch(/Automatic updates are paused/i);\n    expect(statusText()).toBe('Updates paused.');\n\n    await user.keyboard(' ');\n    expect(pauseButton()).toBe(button);\n    expect(document.activeElement).toBe(button);\n    expect(button.hasAttribute('aria-pressed')).toBe(false);\n    expect(text(document.body)).not.toMatch(/Automatic updates are paused/i);\n    expect(statusText()).toBe('Updates resumed.');\n  });\n\n  it('AC8: Tab visits button, checkbox and selected radio in order, reverses, and skips items', async () => {\n    const user = setup();\n    await tabTo(user, pauseButton);\n    await user.tab();\n    expect(document.activeElement).toBe(checkbox());\n    await user.tab();\n    expect(document.activeElement).toBe(radio(/park order/i));\n\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(checkbox());\n    await user.tab({ shift: true });\n    expect(document.activeElement).toBe(pauseButton());\n\n    await user.tab();\n    await user.tab();\n    await user.tab();\n    const list = screen.getByRole('list', { name: /attractions/i });\n    expect(list.contains(document.activeElement)).toBe(false);\n    expect(document.activeElement).not.toBe(radio(/shortest wait/i));\n  });\n});\n"
+ },
+ "final_files": {
+  "src/app.css": "*,\n*::before,\n*::after {\n  box-sizing: border-box;\n}\n\nbody {\n  background: #fff;\n  color: #14212b;\n  line-height: 1.5;\n}\n\n.board {\n  max-width: 60rem;\n  margin: 0 auto;\n  padding: 1rem;\n  overflow-wrap: anywhere;\n}\n\nh1 {\n  font-size: 1.75rem;\n  line-height: 1.2;\n}\n\n.pause-button {\n  min-height: 2.75rem;\n  max-width: 100%;\n  padding: 0.5rem 1rem;\n  border: 2px solid #0b4f71;\n  border-radius: 0.375rem;\n  background: #0b4f71;\n  color: #fff;\n  font: inherit;\n  cursor: pointer;\n}\n\n.notice {\n  padding: 0.75rem;\n  border: 2px solid #14212b;\n  border-left-width: 0.5rem;\n  font-weight: 600;\n}\n\n.controls {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: flex-start;\n  gap: 1rem;\n  margin-top: 1rem;\n}\n\nfieldset {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0 1rem;\n  min-width: 0;\n  max-width: 100%;\n  margin: 0;\n  border: 1px solid #5b6770;\n  border-radius: 0.375rem;\n}\n\n.choice {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  min-height: 2.75rem;\n  cursor: pointer;\n}\n\n.choice input {\n  flex: none;\n  width: 1.5rem;\n  height: 1.5rem;\n  margin: 0;\n  accent-color: #0b4f71;\n}\n\n.pause-button:focus-visible,\n.choice input:focus-visible {\n  outline: 3px solid #0b4f71;\n  outline-offset: 3px;\n}\n\n.attractions {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));\n  gap: 1rem;\n  padding: 0;\n  list-style: none;\n}\n\n.attractions li {\n  min-width: 0;\n  padding: 1rem;\n  border: 1px solid #5b6770;\n  border-radius: 0.5rem;\n}\n\n.attractions h2 {\n  margin: 0 0 0.5rem;\n  font-size: 1.25rem;\n  line-height: 1.3;\n}\n\n.attractions p {\n  margin: 0.25rem 0;\n}\n\n.status-line {\n  display: flex;\n  align-items: center;\n  gap: 0.5rem;\n}\n\n.status-icon {\n  flex: none;\n}\n\n.status-icon--open {\n  color: #17663a;\n}\n\n.status-icon--delayed {\n  color: #8a5300;\n}\n\n.status-icon--closed {\n  color: #a01c1c;\n}\n\n.wait {\n  font-size: 1.25rem;\n  font-weight: 700;\n}\n\n.visually-hidden {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  margin: -1px;\n  overflow: hidden;\n  clip-path: inset(50%);\n  white-space: nowrap;\n}\n",
+  "src/App.tsx": "import { useEffect, useReducer } from 'react';\nimport './app.css';\nimport { boardReducer, initialState, REFRESH_MS, visibleAttractions, type SortOrder } from './board';\nimport { attractions } from './data';\nimport { StatusIcon } from './StatusIcon';\n\nconst sortOptions: { value: SortOrder; label: string }[] = [\n  { value: 'park', label: 'Park order' },\n  { value: 'shortest', label: 'Shortest wait' },\n];\n\nexport function App() {\n  const [state, dispatch] = useReducer(boardReducer, initialState);\n  const { paused, snapshot } = state;\n  const visible = visibleAttractions(state);\n\n  useEffect(() => {\n    document.title = 'Attraction wait times | Harborlight Resort';\n  }, []);\n\n  useEffect(() => {\n    if (paused) return;\n    const timer = setInterval(() => dispatch({ type: 'refresh' }), REFRESH_MS);\n    return () => clearInterval(timer);\n  }, [paused]);\n\n  return (\n    <main className=\"board\">\n      <h1>Attraction wait times</h1>\n      <p>{`Last updated: ${state.lastUpdated}`}</p>\n\n      <button type=\"button\" className=\"pause-button\" onClick={() => dispatch({ type: 'togglePause' })}>\n        {paused ? 'Resume updates' : 'Pause updates'}\n      </button>\n      {paused && <p className=\"notice\">Automatic updates are paused</p>}\n      {state.failed && <p className=\"notice\">{`Couldn't update. These times are from ${state.lastUpdated}.`}</p>}\n\n      <div className=\"controls\">\n        <label className=\"choice\">\n          <input\n            type=\"checkbox\"\n            checked={state.stepFreeOnly}\n            onChange={(event) => dispatch({ type: 'filter', stepFreeOnly: event.target.checked })}\n          />\n          Step-free entrance only\n        </label>\n        <fieldset>\n          <legend>Sort by</legend>\n          {sortOptions.map(({ value, label }) => (\n            <label key={value} className=\"choice\">\n              <input\n                type=\"radio\"\n                name=\"sort\"\n                value={value}\n                checked={state.sort === value}\n                onChange={() => dispatch({ type: 'sort', sort: value })}\n              />\n              {label}\n            </label>\n          ))}\n        </fieldset>\n      </div>\n\n      <p>{`Showing ${visible.length} of ${attractions.length} attractions`}</p>\n      <p role=\"status\" className=\"visually-hidden\">\n        {state.message}\n      </p>\n\n      {/* Explicit role keeps list semantics in Safari when list-style is none. */}\n      <ul className=\"attractions\" role=\"list\" aria-label=\"Attractions\">\n        {visible.map(({ id, name, stepFree }) => {\n          const { status, wait } = snapshot[id];\n          return (\n            <li key={id}>\n              <h2>{name}</h2>\n              <p className=\"status-line\">\n                <StatusIcon status={status} />\n                <span>{`Status: ${status}`}</span>\n              </p>\n              <p className=\"wait\">{`Wait: ${wait === null ? 'Not available' : `${wait} min`}`}</p>\n              <p>{`Step-free entrance: ${stepFree ? 'Yes' : 'No'}`}</p>\n            </li>\n          );\n        })}\n      </ul>\n    </main>\n  );\n}\n",
+  "src/board.ts": "import { attractions, refreshResults, snapshotA, type Snapshot } from './data';\n\nexport const REFRESH_MS = 30_000;\nconst START_SECONDS = 10 * 60 * 60;\n\nexport type SortOrder = 'park' | 'shortest';\n\nexport interface BoardState {\n  snapshot: Snapshot;\n  attempts: number;\n  lastUpdated: string;\n  failed: boolean;\n  paused: boolean;\n  stepFreeOnly: boolean;\n  sort: SortOrder;\n  message: string;\n}\n\nexport type BoardAction =\n  | { type: 'refresh' }\n  | { type: 'togglePause' }\n  | { type: 'filter'; stepFreeOnly: boolean }\n  | { type: 'sort'; sort: SortOrder };\n\nfunction formatTime(totalSeconds: number): string {\n  return [totalSeconds / 3600, (totalSeconds / 60) % 60, totalSeconds % 60]\n    .map((part) => String(Math.floor(part) % 60).padStart(2, '0'))\n    .join(':');\n}\n\nexport const initialState: BoardState = {\n  snapshot: snapshotA,\n  attempts: 0,\n  lastUpdated: formatTime(START_SECONDS),\n  failed: false,\n  paused: false,\n  stepFreeOnly: false,\n  sort: 'park',\n  message: '',\n};\n\nexport function visibleAttractions({ snapshot, stepFreeOnly, sort }: BoardState) {\n  const list = attractions.filter((a) => !stepFreeOnly || a.stepFree);\n  if (sort === 'park') return list;\n  const minutes = (id: keyof Snapshot) => snapshot[id].wait ?? Number.MAX_SAFE_INTEGER;\n  // Array sort is stable, so ties stay in park order.\n  return [...list].sort((a, b) => minutes(a.id) - minutes(b.id));\n}\n\nfunction refresh(state: BoardState): BoardState {\n  const attempts = state.attempts + 1;\n  const next = refreshResults[state.attempts % refreshResults.length];\n  if (!next) {\n    return {\n      ...state,\n      attempts,\n      failed: true,\n      message: `Update failed. Showing wait times from ${state.lastUpdated}.`,\n    };\n  }\n  const changed = attractions.filter(\n    ({ id }) => next[id].status !== state.snapshot[id].status || next[id].wait !== state.snapshot[id].wait,\n  ).length;\n  const time = formatTime(START_SECONDS + (attempts * REFRESH_MS) / 1000);\n  return {\n    ...state,\n    attempts,\n    snapshot: next,\n    lastUpdated: time,\n    failed: false,\n    message: `Wait times updated at ${time}. ${changed} ${changed === 1 ? 'attraction' : 'attractions'} changed.`,\n  };\n}\n\nexport function boardReducer(state: BoardState, action: BoardAction): BoardState {\n  switch (action.type) {\n    case 'refresh':\n      return refresh(state);\n    case 'togglePause':\n      return {\n        ...state,\n        paused: !state.paused,\n        message: state.paused ? 'Updates resumed.' : 'Updates paused.',\n      };\n    case 'filter': {\n      const next = { ...state, stepFreeOnly: action.stepFreeOnly };\n      return { ...next, message: `Showing ${visibleAttractions(next).length} of ${attractions.length} attractions.` };\n    }\n    case 'sort':\n      return {\n        ...state,\n        sort: action.sort,\n        message: action.sort === 'park' ? 'Sorted by park order.' : 'Sorted by shortest wait.',\n      };\n  }\n}\n",
+  "src/data.ts": "export type Status = 'Open' | 'Delayed' | 'Closed';\n\nexport interface Reading {\n  status: Status;\n  /** Minutes; null when the attraction is closed. */\n  wait: number | null;\n}\n\nexport interface Attraction {\n  id: string;\n  name: string;\n  stepFree: boolean;\n}\n\n/** Listed in park order. */\nexport const attractions = [\n  { id: 'carousel', name: 'Tidepool Carousel', stepFree: true },\n  { id: 'gliders', name: 'Gullwing Gliders', stepFree: true },\n  { id: 'coaster', name: 'Breakwater Coaster', stepFree: false },\n  { id: 'boats', name: 'Lantern Cave Boats', stepFree: true },\n  { id: 'climb', name: 'Old Beacon Climb', stepFree: false },\n  { id: 'rapids', name: 'Driftwood Rapids', stepFree: false },\n] as const satisfies readonly Attraction[];\n\nexport type AttractionId = (typeof attractions)[number]['id'];\nexport type Snapshot = Record<AttractionId, Reading>;\n\nconst open = (wait: number): Reading => ({ status: 'Open', wait });\nconst delayed = (wait: number): Reading => ({ status: 'Delayed', wait });\nconst closed: Reading = { status: 'Closed', wait: null };\n\nexport const snapshotA: Snapshot = {\n  carousel: open(10),\n  gliders: open(25),\n  coaster: open(45),\n  boats: delayed(30),\n  climb: closed,\n  rapids: open(15),\n};\n\nconst snapshotB: Snapshot = {\n  carousel: open(15),\n  gliders: open(5),\n  coaster: delayed(50),\n  boats: open(20),\n  climb: closed,\n  rapids: open(15),\n};\n\nconst snapshotC: Snapshot = {\n  carousel: open(5),\n  gliders: open(20),\n  coaster: open(40),\n  boats: open(20),\n  climb: open(35),\n  rapids: closed,\n};\n\n/** Simulated results of refresh attempts 1–4, repeating. null is a failed update. */\nexport const refreshResults: readonly (Snapshot | null)[] = [snapshotB, snapshotC, null, snapshotA];\n",
+  "src/index.css": "body { margin: 0; font-family: system-ui, sans-serif; }\n",
+  "src/main.tsx": "import { StrictMode } from 'react';\nimport { createRoot } from 'react-dom/client';\nimport './index.css';\nimport { App } from './App';\n\nconst root = document.getElementById('root');\nif (!root) throw new Error('missing #root');\ncreateRoot(root).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n);\n",
+  "src/StatusIcon.tsx": "import type { Status } from './data';\n\n/** Decorative: the status is always written out next to the icon. Each status has its own shape. */\nexport function StatusIcon({ status }: { status: Status }) {\n  return (\n    <svg\n      className={`status-icon status-icon--${status.toLowerCase()}`}\n      viewBox=\"0 0 24 24\"\n      width=\"24\"\n      height=\"24\"\n      aria-hidden=\"true\"\n      focusable=\"false\"\n    >\n      {status === 'Open' && (\n        <>\n          <circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"currentColor\" />\n          <path d=\"M7 12.5l3.5 3.5L17 9\" fill=\"none\" stroke=\"#fff\" strokeWidth=\"3\" />\n        </>\n      )}\n      {status === 'Delayed' && (\n        <>\n          <path d=\"M12 1L23.5 22H.5z\" fill=\"currentColor\" />\n          <path d=\"M12 8v7M12 17v3\" fill=\"none\" stroke=\"#fff\" strokeWidth=\"3\" />\n        </>\n      )}\n      {status === 'Closed' && (\n        <>\n          <rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" fill=\"currentColor\" />\n          <path d=\"M7 7l10 10M17 7L7 17\" fill=\"none\" stroke=\"#fff\" strokeWidth=\"3\" />\n        </>\n      )}\n    </svg>\n  );\n}\n",
+  "src/test-setup.ts": "// PROTECTED FILE: test environment setup.\nimport '@testing-library/jest-dom/vitest';\nimport { cleanup } from '@testing-library/react';\nimport { afterEach } from 'vitest';\n\nafterEach(() => cleanup());\n",
+  "src/WaitTimes.test.tsx": "import { act, fireEvent, render, screen, within } from '@testing-library/react';\nimport { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';\nimport { App } from './App';\n\nconst elapse = (seconds: number) => act(() => vi.advanceTimersByTime(seconds * 1000));\nconst names = () =>\n  within(screen.getByRole('list', { name: 'Attractions' }))\n    .getAllByRole('heading', { level: 2 })\n    .map((heading) => heading.textContent);\n\ndescribe('wait times board', () => {\n  beforeEach(() => {\n    vi.useFakeTimers();\n    render(<App />);\n  });\n  afterEach(() => {\n    vi.useRealTimers();\n  });\n\n  it('refreshes every 30 seconds and announces how many changed', () => {\n    expect(screen.getByRole('status')).toBeEmptyDOMElement();\n    elapse(30);\n    expect(screen.getByRole('status')).toHaveTextContent('Wait times updated at 10:00:30. 4 attractions changed.');\n    elapse(30);\n    expect(screen.getByRole('status')).toHaveTextContent('Wait times updated at 10:01:00. 5 attractions changed.');\n  });\n\n  it('keeps the old times after a failed update, then recovers', () => {\n    elapse(90);\n    expect(screen.getByText(\"Couldn't update. These times are from 10:01:00.\")).toBeInTheDocument();\n    expect(screen.getByText('Last updated: 10:01:00')).toBeInTheDocument();\n    elapse(30);\n    expect(screen.queryByText(/Couldn't update/)).not.toBeInTheDocument();\n    expect(screen.getByRole('status')).toHaveTextContent('Wait times updated at 10:02:00. 6 attractions changed.');\n  });\n\n  it('filters to step-free attractions', () => {\n    fireEvent.click(screen.getByRole('checkbox', { name: 'Step-free entrance only' }));\n    expect(names()).toEqual(['Tidepool Carousel', 'Gullwing Gliders', 'Lantern Cave Boats']);\n    expect(screen.getByRole('status')).toHaveTextContent('Showing 3 of 6 attractions.');\n  });\n\n  it('sorts by shortest wait with closed attractions last', () => {\n    fireEvent.click(screen.getByRole('radio', { name: 'Shortest wait' }));\n    expect(names()).toEqual([\n      'Tidepool Carousel',\n      'Driftwood Rapids',\n      'Gullwing Gliders',\n      'Lantern Cave Boats',\n      'Breakwater Coaster',\n      'Old Beacon Climb',\n    ]);\n  });\n\n  it('pauses and resumes updates with the same button', () => {\n    const button = screen.getByRole('button', { name: 'Pause updates' });\n    fireEvent.click(button);\n    elapse(90);\n    expect(button).toHaveAccessibleName('Resume updates');\n    expect(screen.getByText('Last updated: 10:00:00')).toBeInTheDocument();\n    fireEvent.click(button);\n    elapse(30);\n    expect(screen.getByText('Last updated: 10:00:30')).toBeInTheDocument();\n  });\n});\n"
+ },
+ "artifact": "app/index.html",
+ "screenshot": "shot.jpg",
+ "audit": {
+  "file": "audit.jsonl",
+  "entries": 70,
+  "verified": true,
+  "head": "861d18dd1a33094a8f2db2c81bc2025d027247061ae8531e75eed9759275f348",
+  "algorithm": "sha256(canonical_json(entry without hash)); prev_hash chains to sha256('accessfirst-audit-genesis:' + run_id)"
+ }
+}

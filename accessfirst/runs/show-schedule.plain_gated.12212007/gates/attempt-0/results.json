@@ -1,0 +1,537 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 16,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 687,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1625,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 4,
+   "passed": 4,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "ShowSchedule.test.tsx",
+     "name": "show schedule lists the first venue performances in time order",
+     "status": "passed",
+     "duration_ms": 64
+    },
+    {
+     "file": "ShowSchedule.test.tsx",
+     "name": "show schedule moves between venue tabs with the keyboard",
+     "status": "passed",
+     "duration_ms": 46
+    },
+    {
+     "file": "ShowSchedule.test.tsx",
+     "name": "show schedule clears filters from the empty state and focuses Captions",
+     "status": "passed",
+     "duration_ms": 153
+    },
+    {
+     "file": "ShowSchedule.test.tsx",
+     "name": "show schedule opens details and returns focus to the opener on Escape",
+     "status": "passed",
+     "duration_ms": 122
+    }
+   ],
+   "feature_tests": 4
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2890,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC1: shows the initial heading, selected venue, filters, count and ordered performances",
+     "status": "passed",
+     "duration_ms": 72
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC2: arrow, Home and End keys move focus and selection between venue tabs",
+     "status": "passed",
+     "duration_ms": 533
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC3: Space toggles filters, updates the same status node and keeps focus",
+     "status": "passed",
+     "duration_ms": 77
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC4: the empty state offers Clear filters, which resets and focuses Captions",
+     "status": "passed",
+     "duration_ms": 139
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC5: checked filters stay applied when the venue changes",
+     "status": "passed",
+     "duration_ms": 106
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC6: the details dialog shows the full show information regardless of filters",
+     "status": "passed",
+     "duration_ms": 107
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC7: Enter and Space open the dialog, and Close returns focus to the opener with state kept",
+     "status": "passed",
+     "duration_ms": 234
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Today's shows and talks AC8: Tab reaches filters, the selected tab, then each Details button in order",
+     "status": "passed",
+     "duration_ms": 419
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 312,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 225736,
+   "js_bytes": 223820
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 7191,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 11:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 13:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 15:00"
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 16:30"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 6394,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 349,
+        "y": 142,
+        "w": 20,
+        "h": 20
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 459,
+        "y": 142,
+        "w": 20,
+        "h": 20
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 608,
+        "y": 142,
+        "w": 20,
+        "h": 20
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 349,
+        "y": 182,
+        "w": 20,
+        "h": 20
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": "tab",
+       "name": "Tidewater Theater",
+       "focus_visible": true,
+       "rect": {
+        "x": 336,
+        "y": 243,
+        "w": 161,
+        "h": 45
+       }
+      },
+      {
+       "step": 6,
+       "id": "k7",
+       "tag": "button",
+       "role": null,
+       "name": "Details for The Lamp Keeper's Tale, 11:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 336,
+        "y": 505,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 7,
+       "id": "k8",
+       "tag": "button",
+       "role": null,
+       "name": "Details for Voices of the Salt Marsh, 13:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 336,
+        "y": 662,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 8,
+       "id": "k9",
+       "tag": "button",
+       "role": null,
+       "name": "Details for The Lamp Keeper's Tale, 15:00",
+       "focus_visible": true,
+       "rect": {
+        "x": 336,
+        "y": 816,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 9,
+       "id": "k10",
+       "tag": "button",
+       "role": null,
+       "name": "Details for Voices of the Salt Marsh, 16:30",
+       "focus_visible": true,
+       "rect": {
+        "x": 336,
+        "y": 788,
+        "w": 84,
+        "h": 44
+       }
+      },
+      {
+       "step": 10,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [
+      {
+       "trigger": "Details for The Lamp Keeper's Tale, 11:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for Voices of the Salt Marsh, 13:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for The Lamp Keeper's Tale, 15:00",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      },
+      {
+       "trigger": "Details for Voices of the Salt Marsh, 16:30",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      }
+     ],
+     "stats": {
+      "route": "/",
+      "tabbable": 9,
+      "composite_members": 2,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 9,
+      "expected": 9,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 5037,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Today's shows and talks"
+      },
+      {
+       "level": 2,
+       "name": "Tidewater Theater"
+      },
+      {
+       "level": 3,
+       "name": "The Lamp Keeper's Tale"
+      },
+      {
+       "level": 3,
+       "name": "Voices of the Salt Marsh"
+      },
+      {
+       "level": 3,
+       "name": "The Lamp Keeper's Tale"
+      },
+      {
+       "level": 3,
+       "name": "Voices of the Salt Marsh"
+      }
+     ],
+     "nodes": 41
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 11:00",
+     "file": "tree-root-dialog3.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 13:00",
+     "file": "tree-root-dialog4.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for The Lamp Keeper's Tale, 15:00",
+     "file": "tree-root-dialog5.txt",
+     "nodes": 13
+    },
+    {
+     "route": "/",
+     "state": "dialog: Details for Voices of the Salt Marsh, 16:30",
+     "file": "tree-root-dialog6.txt",
+     "nodes": 13
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 7671,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "LOW",
+    "wcag": [
+     "2.4.6"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "Two pairs of performance headings are identical, and the time that tells them apart comes before each heading. A screen-reader user moving by heading or using the headings list hears \"The Lamp Keeper's Tale\" twice with no time, and reading on from a heading does not reach that item's time.",
+    "evidence": {
+     "quote": "heading \"The Lamp Keeper's Tale\" [level=3]",
+     "grounded": true,
+     "suggestion": "Include the time in each heading (for example \"11:00, The Lamp Keeper's Tale\"), or place the time after the heading in reading order while keeping the visual layout."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 1
+  },
+  "meta": {
+   "summary": "The captured states read well, with no HIGH or MEDIUM problems. Each Details button is distinguished by show and time, the filters are grouped under a legend, the tabpanel matches its venue, and the dialogs are named and structured clearly. There is one LOW polish item about repeated performance headings.\n\nNot judged from these trees: the empty state and its \"Clear filters\" button (AC4) were not captured. The tabs also show no selected property (AC1, AC2). This may only be how the tree was dumped, so I have not raised it as a finding; check it against the DOM if nothing else covers it."
+  }
+ }
+]

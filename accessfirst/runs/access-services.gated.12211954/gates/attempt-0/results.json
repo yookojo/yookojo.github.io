@@ -1,0 +1,480 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "@testing-library/user-event",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 14,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 812,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3265,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 9,
+   "passed": 9,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "Accessibility services request reveals conditional controls only while their service is checked",
+     "status": "passed",
+     "duration_ms": 155
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Accessibility services request lists errors in order, focuses the summary and links to fields",
+     "status": "passed",
+     "duration_ms": 123
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Accessibility services request reviews trimmed values and returns focus on Escape with values kept",
+     "status": "passed",
+     "duration_ms": 927
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Accessibility services request submits, confirms and starts again",
+     "status": "passed",
+     "duration_ms": 986
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 90
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 288
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 31
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 4
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 56
+    }
+   ],
+   "feature_tests": 4
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 8750,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC1: shows the initial form with four described, unchecked services and no conditional fields or errors",
+     "status": "passed",
+     "duration_ms": 68
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC2: reveals and removes conditional controls without moving focus",
+     "status": "passed",
+     "duration_ms": 567
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC3: shows a focused, ordered error summary for an empty request and links to the field",
+     "status": "passed",
+     "duration_ms": 706
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC4: reports option, date order and contact format errors and keeps values",
+     "status": "passed",
+     "duration_ms": 1466
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC5: clears earlier errors and opens a review dialog with the entered values",
+     "status": "passed",
+     "duration_ms": 1052
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC6: Edit request closes the dialog, restores focus and keeps values",
+     "status": "passed",
+     "duration_ms": 1101
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC7: submitting shows the confirmation in an existing status region and can start over",
+     "status": "passed",
+     "duration_ms": 1002
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Accessibility services request AC8: a request with all four services and relay contact can be completed by keyboard",
+     "status": "passed",
+     "duration_ms": 1806
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 238546,
+   "js_bytes": 232676
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 3318,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "form 1 submitted empty"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1289,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "input",
+       "role": null,
+       "name": "service-wheelchair",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 273,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "service-interpreter",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 341,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "input",
+       "role": null,
+       "name": "service-sensory",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 409,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "input",
+       "role": null,
+       "name": "service-quiet",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 477,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "select",
+       "role": null,
+       "name": "Select oneMonday 8 March 2027Tuesday 9 March 2027Wednesday 1",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 654,
+        "w": 884,
+        "h": 44
+       }
+      },
+      {
+       "step": 7,
+       "id": "k6",
+       "tag": "select",
+       "role": null,
+       "name": "Select oneMonday 8 March 2027Tuesday 9 March 2027Wednesday 1",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 742,
+        "w": 884,
+        "h": 44
+       }
+      },
+      {
+       "step": 8,
+       "id": "k7",
+       "tag": "input",
+       "role": null,
+       "name": "_r_2_",
+       "focus_visible": true,
+       "rect": {
+        "x": 198,
+        "y": 476,
+        "w": 884,
+        "h": 44
+       }
+      },
+      {
+       "step": 9,
+       "id": "k8",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 214,
+        "y": 564,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 10,
+       "id": "k11",
+       "tag": "button",
+       "role": null,
+       "name": "Review request",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 714,
+        "w": 146,
+        "h": 44
+       }
+      },
+      {
+       "step": 11,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 10,
+      "composite_members": 2,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 10,
+      "expected": 10,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 793,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Request accessibility services"
+      }
+     ],
+     "nodes": 57
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 4858,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "No semantic accessibility problems found in the initial (root) state. It matches what the tree can show for AC1: the h1, the four unchecked service checkboxes in the \"Services\" group with their description text, the \"Dates\" and \"Your details\" groups, both selects, the \"Guest name\" input, the contact method radio group and \"Review request\". None of the conditional fields, error text or dialog is present.\n\nNot verified:\n- The tree does not show accessible descriptions, so I could not confirm that each checkbox's description is linked to it, as AC1 requires.\n- Only the root state was provided. The expanded form, error state, review dialog, confirmation and keyboard behaviour (AC2 to AC9) were not assessed."
+  }
+ }
+]

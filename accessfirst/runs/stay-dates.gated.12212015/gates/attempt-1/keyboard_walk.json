@@ -1,0 +1,128 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 2797,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "a",
+            "role": null,
+            "name": "Skip to main content",
+            "focus_visible": true,
+            "rect": {
+              "x": 8,
+              "y": 8,
+              "w": 179,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "input",
+            "role": null,
+            "name": "_r_0_",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 207,
+              "w": 264,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "input",
+            "role": null,
+            "name": "_r_1_",
+            "focus_visible": true,
+            "rect": {
+              "x": 460,
+              "y": 207,
+              "w": 264,
+              "h": 44
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "button",
+            "role": null,
+            "name": "Previous month",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 327,
+              "w": 150,
+              "h": 44
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "button",
+            "role": null,
+            "name": "Next month",
+            "focus_visible": true,
+            "rect": {
+              "x": 601,
+              "y": 327,
+              "w": 123,
+              "h": 44
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "td",
+            "role": "gridcell",
+            "name": "Monday, March 1, 2027",
+            "focus_visible": true,
+            "rect": {
+              "x": 259,
+              "y": 472,
+              "w": 75,
+              "h": 60
+            }
+          },
+          {
+            "step": 7,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "composites": [
+          {
+            "role": "grid",
+            "name": "",
+            "arrows_move_focus": true
+          }
+        ],
+        "stats": {
+          "route": "/",
+          "tabbable": 6,
+          "composite_members": 30,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 6,
+          "expected": 6,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}

@@ -1,0 +1,494 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1687,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2046,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 10,
+   "passed": 10,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "room gallery rotates every 5 seconds and wraps",
+     "status": "passed",
+     "duration_ms": 71
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "room gallery suspends on hover and stays stopped after focus",
+     "status": "passed",
+     "duration_ms": 31
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "room gallery starts paused when reduced motion is preferred",
+     "status": "passed",
+     "duration_ms": 10
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "room gallery shows the unavailable state for the room without an illustration",
+     "status": "passed",
+     "duration_ms": 9
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "room gallery opens the viewer, navigates, closes and returns focus",
+     "status": "passed",
+     "duration_ms": 30
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 86
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 258
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 45
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 5
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 57
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3233,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC1: initial load shows the first room, its counter, a Pause button and one current thumbnail",
+     "status": "passed",
+     "duration_ms": 63
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC2: Enter, Space and a single mouse click toggle the rotation button",
+     "status": "passed",
+     "duration_ms": 207
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC3: keyboard focus moving into the gallery turns rotation off and it stays off after leaving",
+     "status": "passed",
+     "duration_ms": 403
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC4: with reduced motion preferred, the slideshow starts off",
+     "status": "passed",
+     "duration_ms": 6
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC5: pressing Enter on a thumbnail shows that room, keeps focus and leaves rotation off",
+     "status": "passed",
+     "duration_ms": 369
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC6: the fullscreen dialog navigates with wrapping, traps focus and restores it on Escape",
+     "status": "passed",
+     "duration_ms": 575
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC7: the room without an illustration shows fallback text in the gallery and the dialog",
+     "status": "passed",
+     "duration_ms": 199
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC8: tab order is rotation button, large photo, then thumbnails 1 to 5",
+     "status": "passed",
+     "duration_ms": 342
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 234732,
+   "js_bytes": 229183
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "duration_ms": 4060,
+  "findings": [
+   {
+    "id": "AXE-label-content-name-mismatch",
+    "rule": "label-content-name-mismatch",
+    "severity": "HIGH",
+    "impact": "serious",
+    "wcag": [
+     "2.5.3"
+    ],
+    "route": "/",
+    "state": "initial",
+    "selector": "li:nth-child(5) > .thumb.hl-btn--ghost",
+    "nodes": 1,
+    "message": "Elements must have their visible text as part of their accessible name",
+    "evidence": {
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "targets": [
+      "li:nth-child(5) > .thumb.hl-btn--ghost"
+     ],
+     "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "dialog: View Lagoon View King fullscreen"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 3850,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "Play slideshow",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 153,
+        "w": 142,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "button",
+       "role": null,
+       "name": "View Lagoon View King fullscreen",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 209,
+        "w": 920,
+        "h": 580
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "button",
+       "role": null,
+       "name": "Show Lagoon View King",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 645,
+        "w": 174,
+        "h": 114
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": null,
+       "name": "Show Garden Patio Double",
+       "focus_visible": true,
+       "rect": {
+        "x": 366,
+        "y": 645,
+        "w": 174,
+        "h": 114
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "button",
+       "role": null,
+       "name": "Show Tidepool Accessible Queen",
+       "focus_visible": true,
+       "rect": {
+        "x": 553,
+        "y": 645,
+        "w": 174,
+        "h": 114
+       }
+      },
+      {
+       "step": 7,
+       "id": "k6",
+       "tag": "button",
+       "role": null,
+       "name": "Show Lighthouse Loft Suite",
+       "focus_visible": true,
+       "rect": {
+        "x": 739,
+        "y": 645,
+        "w": 174,
+        "h": 114
+       }
+      },
+      {
+       "step": 8,
+       "id": "k7",
+       "tag": "button",
+       "role": null,
+       "name": "Show Boardwalk Family Bunk Room",
+       "focus_visible": true,
+       "rect": {
+        "x": 926,
+        "y": 645,
+        "w": 174,
+        "h": 114
+       }
+      },
+      {
+       "step": 9,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [
+      {
+       "trigger": "View Lagoon View King fullscreen",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": true
+      }
+     ],
+     "composites": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 8,
+      "composite_members": 0,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 8,
+      "expected": 8,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 1864,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Our rooms"
+      }
+     ],
+     "nodes": 24
+    },
+    {
+     "route": "/",
+     "state": "dialog: View Lagoon View King fullscreen",
+     "file": "tree-root-dialog2.txt",
+     "nodes": 9
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "I found no concrete semantic problems in the two captured states. The control names are distinct and descriptive, the images have meaningful descriptions, the dialog is named, and the thumbnails are in a list.\n\nThese trees can't confirm the following:\n- **Attributes not shown:** aria-current on the thumbnails (AC1, AC5) and the live-region settings (AC1, AC2, AC6) don't appear.\n- **States not captured:** there is no rotating state with \"Pause slideshow\", and no Boardwalk Family Bunk Room fallback (AC7).\n- **Root state:** it shows \"Play slideshow\". That is expected if it was captured paused or with reduced motion, but it does not verify AC1's initial state.\n- **Behaviour and layout:** timing, focus handling, inert background and visual requirements can't be judged from a tree."
+  }
+ }
+]

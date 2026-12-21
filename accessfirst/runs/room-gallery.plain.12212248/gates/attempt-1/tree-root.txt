@@ -1,0 +1,21 @@
+- RootWebArea "Harborlight Resort"
+  - main
+    - heading "Our rooms" [level=1]
+      - text "Our rooms"
+    - region "Room photo gallery"
+      - button "Play slideshow"
+        - text "Play slideshow"
+      - button "View Lagoon View King fullscreen"
+        - image "Illustration of a room with a king bed and a balcony door opening onto a blue lagoon"
+      - paragraph
+        - text "Lagoon View King"
+      - paragraph
+        - text "One king bed and a private balcony over the lagoon. Sleeps 2."
+      - paragraph
+        - text "Photo 1 of 5"
+      - button "Show Lagoon View King"
+      - button "Show Garden Patio Double"
+      - button "Show Tidepool Accessible Queen"
+      - button "Show Lighthouse Loft Suite"
+      - button "Show Boardwalk Family Bunk Room"
+        - text "No image"

@@ -1,0 +1,66 @@
+- RootWebArea "Attraction wait times | Harborlight Resort"
+  - main
+    - heading "Attraction wait times" [level=1]
+      - text "Attraction wait times"
+    - paragraph
+      - text "Last updated: 10:00:00"
+    - button "Pause updates"
+      - text "Pause updates"
+    - checkbox "Step-free entrance only" [checked=false]
+    - group "Sort by"
+      - Legend
+        - text "Sort by"
+      - radio "Park order" [checked=true]
+      - radio "Shortest wait" [checked=false]
+    - paragraph
+      - text "Showing 6 of 6 attractions"
+    - status
+    - list "Attractions"
+      - listitem [level=1]
+        - heading "Tidepool Carousel" [level=2]
+          - text "Tidepool Carousel"
+        - text "Status: Open"
+        - paragraph
+          - text "Wait: 10 min"
+        - paragraph
+          - text "Step-free entrance: Yes"
+      - listitem [level=1]
+        - heading "Gullwing Gliders" [level=2]
+          - text "Gullwing Gliders"
+        - text "Status: Open"
+        - paragraph
+          - text "Wait: 25 min"
+        - paragraph
+          - text "Step-free entrance: Yes"
+      - listitem [level=1]
+        - heading "Breakwater Coaster" [level=2]
+          - text "Breakwater Coaster"
+        - text "Status: Open"
+        - paragraph
+          - text "Wait: 45 min"
+        - paragraph
+          - text "Step-free entrance: No"
+      - listitem [level=1]
+        - heading "Lantern Cave Boats" [level=2]
+          - text "Lantern Cave Boats"
+        - text "Status: Delayed"
+        - paragraph
+          - text "Wait: 30 min"
+        - paragraph
+          - text "Step-free entrance: Yes"
+      - listitem [level=1]
+        - heading "Old Beacon Climb" [level=2]
+          - text "Old Beacon Climb"
+        - text "Status: Closed"
+        - paragraph
+          - text "Wait: Not available"
+        - paragraph
+          - text "Step-free entrance: No"
+      - listitem [level=1]
+        - heading "Driftwood Rapids" [level=2]
+          - text "Driftwood Rapids"
+        - text "Status: Open"
+        - paragraph
+          - text "Wait: 15 min"
+        - paragraph
+          - text "Step-free entrance: No"

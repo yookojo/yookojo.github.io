@@ -1,0 +1,433 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 15,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 905,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1625,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 10,
+   "passed": 10,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "Day Planner formats durations",
+     "status": "passed",
+     "duration_ms": 1
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Day Planner adds an activity once and keeps the button focusable",
+     "status": "passed",
+     "duration_ms": 84
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Day Planner moves items, keeps focus and announces boundaries",
+     "status": "passed",
+     "duration_ms": 24
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Day Planner moves focus predictably after removal",
+     "status": "passed",
+     "duration_ms": 24
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Day Planner reorders by drag and drop",
+     "status": "passed",
+     "duration_ms": 20
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 93
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 287
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 30
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 4
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 57
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 5937,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC1: shows headings, the five activities in order and the empty state on load",
+     "status": "passed",
+     "duration_ms": 59
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC2: adds activities by keyboard, keeps focus and ignores repeat activation",
+     "status": "passed",
+     "duration_ms": 389
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC3: reorders with Move up and Move down by keyboard and keeps focus",
+     "status": "passed",
+     "duration_ms": 615
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC4: boundary Move buttons are aria-disabled, focusable and announce why",
+     "status": "passed",
+     "duration_ms": 211
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC5: removing by keyboard moves focus to the next, then the previous, Remove button",
+     "status": "passed",
+     "duration_ms": 579
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC6: removing the only item restores the empty state and focuses the My day heading",
+     "status": "passed",
+     "duration_ms": 109
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC7: the drag result can also be reached by clicking Move up twice",
+     "status": "passed",
+     "duration_ms": 293
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Harborlight Resort Day Planner acceptance AC8: Tab and Shift+Tab visit every button in order without a trap",
+     "status": "passed",
+     "duration_ms": 2626
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 233,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 228825,
+   "js_bytes": 223837
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 1950,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1110,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Pool Cabana",
+       "focus_visible": true,
+       "rect": {
+        "x": 1021,
+        "y": 217,
+        "w": 66,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Harbor Cruise",
+       "focus_visible": true,
+       "rect": {
+        "x": 1021,
+        "y": 303,
+        "w": 66,
+        "h": 44
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Lantern-Making Class",
+       "focus_visible": true,
+       "rect": {
+        "x": 1021,
+        "y": 389,
+        "w": 66,
+        "h": 44
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Quiet Garden Walk",
+       "focus_visible": true,
+       "rect": {
+        "x": 1021,
+        "y": 475,
+        "w": 66,
+        "h": 44
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "button",
+       "role": null,
+       "name": "Add: Evening Show",
+       "focus_visible": true,
+       "rect": {
+        "x": 1021,
+        "y": 561,
+        "w": 66,
+        "h": 44
+       }
+      },
+      {
+       "step": 7,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 6,
+      "composite_members": 0,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 6,
+      "expected": 6,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 794,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Day Planner"
+      },
+      {
+       "level": 2,
+       "name": "Activities"
+      },
+      {
+       "level": 2,
+       "name": "My day"
+      }
+     ],
+     "nodes": 22
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": true
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 3891,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "No semantic problems found in the one state provided (root, the empty plan). It matches AC1:\n- The h1 and both h2 headings are present.\n- The \"Activities\" list has five items in the specified order with the specified durations.\n- Each button has a distinct \"Add: {name}\" name that contains its visible text.\n- The empty-state message and zero total are present, no \"My day\" list exists, and the status region is empty.\n\nThis result does not cover AC2\u2013AC9. No tree was supplied for a populated plan, so the \"Added:\", \"Move up\", \"Move down\" and \"Remove\" controls, status messages and focus behaviour were not judged."
+  }
+ }
+]

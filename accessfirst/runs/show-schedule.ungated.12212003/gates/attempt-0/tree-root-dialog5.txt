@@ -1,0 +1,21 @@
+- dialog "Voices of the Salt Marsh"
+  - heading "Voices of the Salt Marsh" [level=2]
+    - text "Voices of the Salt Marsh"
+  - button "Close"
+  - paragraph
+    - text "Talk"
+  - paragraph
+    - text "Venue: Tidewater Theater"
+  - paragraph
+    - text "Length: 25 minutes"
+  - paragraph
+    - text "A resort naturalist introduces the birds and frogs that live beside the boardwalk."
+  - heading "Times and access features" [level=3]
+    - text "Times and access features"
+  - list
+    - listitem [level=1]
+      - ListMarker "•"
+      - text "13:00: Captions"
+    - listitem [level=1]
+      - ListMarker "•"
+      - text "16:30: Captions, Relaxed performance"

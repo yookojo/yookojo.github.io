@@ -1,0 +1,409 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 15,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 890,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1703,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 10,
+   "passed": 10,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "App.test.tsx",
+     "name": "Attraction wait times board renders Snapshot A in park order with an empty status region",
+     "status": "passed",
+     "duration_ms": 82
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Attraction wait times board refreshes every 30 seconds without moving focus",
+     "status": "passed",
+     "duration_ms": 20
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Attraction wait times board keeps old times after a failed attempt, then recovers",
+     "status": "passed",
+     "duration_ms": 15
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Attraction wait times board filters and sorts, and keeps both across a refresh",
+     "status": "passed",
+     "duration_ms": 20
+    },
+    {
+     "file": "App.test.tsx",
+     "name": "Attraction wait times board pauses and resumes, counting only unpaused time",
+     "status": "passed",
+     "duration_ms": 21
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "AppShell renders one main landmark and a skip link as first focus stop",
+     "status": "passed",
+     "duration_ms": 88
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Dialog moves focus in, traps Tab, closes on Escape and restores focus",
+     "status": "passed",
+     "duration_ms": 303
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Tabs uses roving tabindex and arrow keys",
+     "status": "passed",
+     "duration_ms": 31
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "TextField associates label, hint and error",
+     "status": "passed",
+     "duration_ms": 4
+    },
+    {
+     "file": "kit/__tests__/kit.test.tsx",
+     "name": "Toast announces through a polite status region",
+     "status": "passed",
+     "duration_ms": 56
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2296,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 6,
+   "passed": 6,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC1: shows the initial heading, time, park order and default control states",
+     "status": "passed",
+     "duration_ms": 74
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC1/AC7: states status, wait and step-free access as text on the items",
+     "status": "passed",
+     "duration_ms": 10
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC3: Space filters to step-free attractions and back, announcing counts and keeping focus",
+     "status": "passed",
+     "duration_ms": 196
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC4: arrow keys switch between shortest wait and park order",
+     "status": "passed",
+     "duration_ms": 244
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC5: Enter pauses and Space resumes on the same focused button without aria-pressed",
+     "status": "passed",
+     "duration_ms": 167
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "Attraction wait times board AC8: Tab visits button, checkbox and selected radio in order, reverses, and skips items",
+     "status": "passed",
+     "duration_ms": 449
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 250,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 229726,
+   "js_bytes": 224407
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": true,
+  "duration_ms": 1938,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1020,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "a",
+       "role": null,
+       "name": "Skip to main content",
+       "focus_visible": true,
+       "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 179,
+        "h": 40
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "Pause updates",
+       "focus_visible": true,
+       "rect": {
+        "x": 180,
+        "y": 210,
+        "w": 140,
+        "h": 44
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 336,
+        "y": 220,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "input",
+       "role": null,
+       "name": "",
+       "focus_visible": true,
+       "rect": {
+        "x": 564,
+        "y": 231,
+        "w": 24,
+        "h": 24
+       }
+      },
+      {
+       "step": 5,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 4,
+      "composite_members": 1,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 4,
+      "expected": 4,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 796,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Attraction wait times"
+      },
+      {
+       "level": 2,
+       "name": "Tidepool Carousel"
+      },
+      {
+       "level": 2,
+       "name": "Gullwing Gliders"
+      },
+      {
+       "level": 2,
+       "name": "Breakwater Coaster"
+      },
+      {
+       "level": 2,
+       "name": "Lantern Cave Boats"
+      },
+      {
+       "level": 2,
+       "name": "Old Beacon Climb"
+      },
+      {
+       "level": 2,
+       "name": "Driftwood Rapids"
+      }
+     ],
+     "nodes": 40
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "summary": "I found no semantic accessibility problems in the initial state. Control names are clear and distinct, the radios sit in a \"Sort by\" group, and the \"Attractions\" list has 6 items in park order with a heading each. Status and step-free access are given as text, and the values shown match AC1.\n\nOnly the root state was provided, so the filtered, sorted, refreshed, paused and update-failed states (AC2\u2013AC6, AC9) were not judged. Focus behaviour, announcement timing, icon shapes, layout and contrast can't be checked from this tree."
+  }
+ }
+]

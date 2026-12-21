@@ -1,0 +1,502 @@
+[
+ {
+  "gate": "deps",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 0,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "bare_imports": [
+    "@testing-library/jest-dom/vitest",
+    "@testing-library/react",
+    "react",
+    "react-dom/client",
+    "vitest"
+   ]
+  }
+ },
+ {
+  "gate": "security",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 15,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "rules": [
+    "SEC-EVAL",
+    "SEC-NEW-FUNCTION",
+    "SEC-DANGEROUS-HTML",
+    "SEC-INNER-HTML",
+    "SEC-DOC-WRITE",
+    "SEC-NETWORK",
+    "SEC-EXTERNAL-URL",
+    "SEC-STORAGE",
+    "SEC-TARGET-BLANK"
+   ]
+  }
+ },
+ {
+  "gate": "typecheck",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 562,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "errors": 0
+  }
+ },
+ {
+  "gate": "unit_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 1062,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 5,
+   "passed": 5,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "Gallery.test.tsx",
+     "name": "Room gallery auto-advances every 5 seconds and wraps",
+     "status": "passed",
+     "duration_ms": 62
+    },
+    {
+     "file": "Gallery.test.tsx",
+     "name": "Room gallery pauses and resumes",
+     "status": "passed",
+     "duration_ms": 13
+    },
+    {
+     "file": "Gallery.test.tsx",
+     "name": "Room gallery thumbnail selects a photo and pauses",
+     "status": "passed",
+     "duration_ms": 8
+    },
+    {
+     "file": "Gallery.test.tsx",
+     "name": "Room gallery fullscreen dialog navigates, wraps and closes",
+     "status": "passed",
+     "duration_ms": 17
+    },
+    {
+     "file": "Gallery.test.tsx",
+     "name": "Room gallery shows unavailable text for the bunk room",
+     "status": "passed",
+     "duration_ms": 5
+    }
+   ],
+   "feature_tests": 5
+  }
+ },
+ {
+  "gate": "acceptance_tests",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 2937,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "total": 8,
+   "passed": 8,
+   "failed": 0,
+   "tests": [
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC1: initial load shows the first room, its counter, a Pause button and one current thumbnail",
+     "status": "passed",
+     "duration_ms": 57
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC2: Enter, Space and a single mouse click toggle the rotation button",
+     "status": "passed",
+     "duration_ms": 194
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC3: keyboard focus moving into the gallery turns rotation off and it stays off after leaving",
+     "status": "passed",
+     "duration_ms": 338
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC4: with reduced motion preferred, the slideshow starts off",
+     "status": "passed",
+     "duration_ms": 4
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC5: pressing Enter on a thumbnail shows that room, keeps focus and leaves rotation off",
+     "status": "passed",
+     "duration_ms": 324
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC6: the fullscreen dialog navigates with wrapping, traps focus and restores it on Escape",
+     "status": "passed",
+     "duration_ms": 539
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC7: the room without an illustration shows fallback text in the gallery and the dialog",
+     "status": "passed",
+     "duration_ms": 195
+    },
+    {
+     "file": "acceptance.test.tsx",
+     "name": "room gallery acceptance AC8: tab order is rotation button, large photo, then thumbnails 1 to 5",
+     "status": "passed",
+     "duration_ms": 323
+    }
+   ],
+   "hidden": true
+  }
+ },
+ {
+  "gate": "build",
+  "passed": true,
+  "enforced": true,
+  "duration_ms": 219,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "files": 3,
+   "bytes": 227412,
+   "js_bytes": 224996
+  }
+ },
+ {
+  "gate": "axe",
+  "passed": false,
+  "duration_ms": 3181,
+  "findings": [
+   {
+    "id": "AXE-label-content-name-mismatch",
+    "rule": "label-content-name-mismatch",
+    "severity": "HIGH",
+    "impact": "serious",
+    "wcag": [
+     "2.5.3"
+    ],
+    "route": "/",
+    "state": "initial",
+    "selector": ".thumb:nth-child(5)",
+    "nodes": 1,
+    "message": "Elements must have their visible text as part of their accessible name",
+    "evidence": {
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "targets": [
+      ".thumb:nth-child(5)"
+     ],
+     "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 1,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+   ],
+   "states_scanned": [
+    {
+     "route": "/",
+     "state": "initial"
+    },
+    {
+     "route": "/",
+     "state": "dialog: View Lagoon View King fullscreen"
+    }
+   ],
+   "axe_version": "4.14.1",
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 3238,
+  "findings": [
+   {
+    "id": "KB-FOCUS-RETURN-1",
+    "severity": "MEDIUM",
+    "wcag": [
+     "2.4.3"
+    ],
+    "route": "/",
+    "selector": "[data-af-probe]",
+    "message": "Focus did not return to \"View Lagoon View King fullscreen\" after closing its dialog",
+    "evidence": {
+     "dialog": {
+      "trigger": "View Lagoon View King fullscreen",
+      "focus_moved_in": true,
+      "contained": true,
+      "escape_closes": true,
+      "focus_returned": false
+     }
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 1,
+   "LOW": 0
+  },
+  "meta": {
+   "routes": [
+    {
+     "route": "/",
+     "trace": [
+      {
+       "step": 1,
+       "id": "k0",
+       "tag": "button",
+       "role": null,
+       "name": "Play slideshow",
+       "focus_visible": true,
+       "rect": {
+        "x": 276,
+        "y": 62,
+        "w": 136,
+        "h": 44
+       }
+      },
+      {
+       "step": 2,
+       "id": "k1",
+       "tag": "button",
+       "role": null,
+       "name": "View Lagoon View King fullscreen",
+       "focus_visible": true,
+       "rect": {
+        "x": 276,
+        "y": 118,
+        "w": 728,
+        "h": 457
+       }
+      },
+      {
+       "step": 3,
+       "id": "k2",
+       "tag": "button",
+       "role": null,
+       "name": "Show Lagoon View King",
+       "focus_visible": true,
+       "rect": {
+        "x": 282,
+        "y": 689,
+        "w": 96,
+        "h": 63
+       }
+      },
+      {
+       "step": 4,
+       "id": "k3",
+       "tag": "button",
+       "role": null,
+       "name": "Show Garden Patio Double",
+       "focus_visible": true,
+       "rect": {
+        "x": 388,
+        "y": 689,
+        "w": 96,
+        "h": 63
+       }
+      },
+      {
+       "step": 5,
+       "id": "k4",
+       "tag": "button",
+       "role": null,
+       "name": "Show Tidepool Accessible Queen",
+       "focus_visible": true,
+       "rect": {
+        "x": 494,
+        "y": 689,
+        "w": 96,
+        "h": 63
+       }
+      },
+      {
+       "step": 6,
+       "id": "k5",
+       "tag": "button",
+       "role": null,
+       "name": "Show Lighthouse Loft Suite",
+       "focus_visible": true,
+       "rect": {
+        "x": 600,
+        "y": 689,
+        "w": 96,
+        "h": 63
+       }
+      },
+      {
+       "step": 7,
+       "id": "k6",
+       "tag": "button",
+       "role": null,
+       "name": "Show Boardwalk Family Bunk Room",
+       "focus_visible": true,
+       "rect": {
+        "x": 706,
+        "y": 689,
+        "w": 96,
+        "h": 63
+       }
+      },
+      {
+       "step": 8,
+       "id": "__body__",
+       "name": "(document)"
+      }
+     ],
+     "dialogs": [
+      {
+       "trigger": "View Lagoon View King fullscreen",
+       "focus_moved_in": true,
+       "contained": true,
+       "escape_closes": true,
+       "focus_returned": false
+      }
+     ],
+     "composites": [],
+     "stats": {
+      "route": "/",
+      "tabbable": 7,
+      "composite_members": 0,
+      "pointer_only": 0,
+      "role_not_focusable": 0,
+      "reached": 7,
+      "expected": 7,
+      "completed_cycle": true
+     }
+    }
+   ],
+   "reachability": 1,
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_tree",
+  "passed": true,
+  "duration_ms": 1849,
+  "findings": [],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "meta": {
+   "dumps": [
+    {
+     "route": "/",
+     "state": "initial",
+     "file": "tree-root.txt",
+     "headings": [
+      {
+       "level": 1,
+       "name": "Our rooms"
+      }
+     ],
+     "nodes": 15
+    },
+    {
+     "route": "/",
+     "state": "dialog: View Lagoon View King fullscreen",
+     "file": "tree-root-dialog1.txt",
+     "nodes": 8
+    }
+   ],
+   "console_errors": []
+  },
+  "enforced": false
+ },
+ {
+  "gate": "a11y_judge",
+  "passed": true,
+  "enforced": false,
+  "duration_ms": 0,
+  "findings": [
+   {
+    "id": "JUDGE-1",
+    "severity": "LOW",
+    "wcag": [
+     "1.3.1"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The five thumbnail buttons sit directly in the region with no list or labelled group. A screen-reader user gets no cue that they are a set of five choices, or where the set starts and ends.",
+    "evidence": {
+     "quote": "button \"Show Lagoon View King\"",
+     "grounded": true,
+     "suggestion": "Wrap the thumbnails in a list, or in a group with a label such as \"Room photos\". Keep the tab order unchanged."
+    }
+   },
+   {
+    "id": "JUDGE-2",
+    "severity": "LOW",
+    "wcag": [
+     "1.3.1",
+     "2.4.6"
+    ],
+    "route": "root",
+    "selector": null,
+    "message": "The room name is a plain paragraph, so heading navigation can't jump to the current room. The fullscreen dialog has no heading either.",
+    "evidence": {
+     "quote": "paragraph\n        - text \"Lagoon View King\"",
+     "grounded": true,
+     "suggestion": "Mark the room name up as a heading (for example level 2) in the gallery. Optionally do the same in the dialog."
+    }
+   }
+  ],
+  "severity_counts": {
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 2
+  },
+  "meta": {
+   "summary": "The tree broadly matches the spec. The region, control names, dialog name, \"No image\" thumbnail text and \"Photo N of 5\" text are all present, and I found no blocking problems. I raised two LOW structure suggestions: the thumbnails have no grouping, and the room name is plain paragraph text instead of a heading."
+  }
+ }
+]

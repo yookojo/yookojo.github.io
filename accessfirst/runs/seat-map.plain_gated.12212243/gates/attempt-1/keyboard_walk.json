@@ -1,0 +1,747 @@
+{
+  "gate": "keyboard_walk",
+  "passed": false,
+  "duration_ms": 3546,
+  "findings": [
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k42",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k42\"]",
+      "message": "div[role=gridcell] \"1G\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k43",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k43\"]",
+      "message": "div[role=gridcell] \"2G\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k44",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k44\"]",
+      "message": "div[role=gridcell] \"3G\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k45",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k45\"]",
+      "message": "div[role=gridcell] \"4×\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k46",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k46\"]",
+      "message": "div[role=gridcell] \"5×\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k47",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k47\"]",
+      "message": "div[role=gridcell] \"6G\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k48",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k48\"]",
+      "message": "div[role=gridcell] \"7G\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k49",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k49\"]",
+      "message": "div[role=gridcell] \"8G\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k50",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k50\"]",
+      "message": "div[role=gridcell] \"1×\" is not keyboard focusable",
+      "evidence": {}
+    },
+    {
+      "id": "KB-ROLE-NOT-FOCUSABLE-k51",
+      "severity": "HIGH",
+      "wcag": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "route": "/",
+      "selector": "[data-af-id=\"k51\"]",
+      "message": "div[role=gridcell] \"2G\" is not keyboard focusable",
+      "evidence": {}
+    }
+  ],
+  "severity_counts": {
+    "HIGH": 10,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 1, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 2, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 454,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 3, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 520,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 4, Gold, $48, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 587,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 5, Gold, $48, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 653,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 6, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 720,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 7,
+            "id": "k6",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 7, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 786,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 8,
+            "id": "k7",
+            "tag": "button",
+            "role": null,
+            "name": "Row A seat 8, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 853,
+              "y": 184,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 9,
+            "id": "k8",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 1, Gold, $48, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 10,
+            "id": "k9",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 2, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 454,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 11,
+            "id": "k10",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 3, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 520,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 12,
+            "id": "k11",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 4, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 587,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 13,
+            "id": "k12",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 5, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 653,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 14,
+            "id": "k13",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 6, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 720,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 15,
+            "id": "k14",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 7, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 786,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 16,
+            "id": "k15",
+            "tag": "button",
+            "role": null,
+            "name": "Row B seat 8, Gold, $48",
+            "focus_visible": true,
+            "rect": {
+              "x": 853,
+              "y": 232,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 17,
+            "id": "k16",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 1, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 18,
+            "id": "k17",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 2, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 454,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 19,
+            "id": "k18",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 3, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 520,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 20,
+            "id": "k19",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 4, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 587,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 21,
+            "id": "k20",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 5, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 653,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 22,
+            "id": "k21",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 6, Silver, $36, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 720,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 23,
+            "id": "k22",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 7, Silver, $36, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 786,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 24,
+            "id": "k23",
+            "tag": "button",
+            "role": null,
+            "name": "Row C seat 8, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 853,
+              "y": 280,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 25,
+            "id": "k24",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 1, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 26,
+            "id": "k25",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 2, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 454,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 27,
+            "id": "k26",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 3, Silver, $36, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 520,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 28,
+            "id": "k27",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 4, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 587,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 29,
+            "id": "k28",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 5, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 653,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 30,
+            "id": "k29",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 6, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 720,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 31,
+            "id": "k30",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 7, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 786,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 32,
+            "id": "k31",
+            "tag": "button",
+            "role": null,
+            "name": "Row D seat 8, Silver, $36",
+            "focus_visible": true,
+            "rect": {
+              "x": 853,
+              "y": 328,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 33,
+            "id": "k32",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 1, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 387,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 34,
+            "id": "k33",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 2, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 454,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 35,
+            "id": "k34",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 3, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 520,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 36,
+            "id": "k35",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 4, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 587,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 37,
+            "id": "k36",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 5, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 653,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 38,
+            "id": "k37",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 6, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 720,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 39,
+            "id": "k38",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 7, Bronze, $24",
+            "focus_visible": true,
+            "rect": {
+              "x": 786,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 40,
+            "id": "k39",
+            "tag": "button",
+            "role": null,
+            "name": "Row E seat 8, Bronze, $24, sold out",
+            "focus_visible": true,
+            "rect": {
+              "x": 853,
+              "y": 376,
+              "w": 64,
+              "h": 42
+            }
+          },
+          {
+            "step": 41,
+            "id": "k40",
+            "tag": "button",
+            "role": null,
+            "name": "Clear selection",
+            "focus_visible": true,
+            "rect": {
+              "x": 364,
+              "y": 575,
+              "w": 142,
+              "h": 44
+            }
+          },
+          {
+            "step": 42,
+            "id": "k41",
+            "tag": "button",
+            "role": null,
+            "name": "Continue",
+            "focus_visible": true,
+            "rect": {
+              "x": 514,
+              "y": 575,
+              "w": 102,
+              "h": 44
+            }
+          },
+          {
+            "step": 43,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "composites": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 42,
+          "composite_members": 0,
+          "pointer_only": 0,
+          "role_not_focusable": 40,
+          "reached": 42,
+          "expected": 82,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 0.5121951219512195
+  }
+}

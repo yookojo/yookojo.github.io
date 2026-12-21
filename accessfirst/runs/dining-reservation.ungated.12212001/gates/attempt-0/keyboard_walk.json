@@ -1,0 +1,191 @@
+{
+  "gate": "keyboard_walk",
+  "passed": true,
+  "duration_ms": 1349,
+  "findings": [],
+  "severity_counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "meta": {
+    "routes": [
+      {
+        "route": "/",
+        "trace": [
+          {
+            "step": 1,
+            "id": "k0",
+            "tag": "a",
+            "role": null,
+            "name": "Skip to main content",
+            "focus_visible": true,
+            "rect": {
+              "x": 8,
+              "y": 8,
+              "w": 179,
+              "h": 40
+            }
+          },
+          {
+            "step": 2,
+            "id": "k1",
+            "tag": "select",
+            "role": null,
+            "name": "Select a restaurantLantern GrillTidepool TableSaltmarsh Pant",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 181,
+              "w": 512,
+              "h": 44
+            }
+          },
+          {
+            "step": 3,
+            "id": "k2",
+            "tag": "select",
+            "role": null,
+            "name": "Select a dateFriday, January 8, 2027Saturday, January 9, 202",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 269,
+              "w": 512,
+              "h": 44
+            }
+          },
+          {
+            "step": 4,
+            "id": "k3",
+            "tag": "input",
+            "role": null,
+            "name": "_r_3_",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 383,
+              "w": 512,
+              "h": 44
+            }
+          },
+          {
+            "step": 5,
+            "id": "k4",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 545,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 6,
+            "id": "k5",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 593,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 7,
+            "id": "k6",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 641,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 8,
+            "id": "k7",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 689,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 9,
+            "id": "k8",
+            "tag": "input",
+            "role": null,
+            "name": "",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 737,
+              "w": 24,
+              "h": 24
+            }
+          },
+          {
+            "step": 10,
+            "id": "k9",
+            "tag": "textarea",
+            "role": null,
+            "name": "_r_4_",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 827,
+              "w": 512,
+              "h": 116
+            }
+          },
+          {
+            "step": 11,
+            "id": "k10",
+            "tag": "button",
+            "role": null,
+            "name": "Reserve table",
+            "focus_visible": true,
+            "rect": {
+              "x": 180,
+              "y": 714,
+              "w": 133,
+              "h": 44
+            }
+          },
+          {
+            "step": 12,
+            "id": "__body__",
+            "name": "(document)"
+          }
+        ],
+        "dialogs": [],
+        "stats": {
+          "route": "/",
+          "tabbable": 11,
+          "composite_members": 0,
+          "pointer_only": 0,
+          "role_not_focusable": 0,
+          "reached": 11,
+          "expected": 11,
+          "completed_cycle": true
+        }
+      }
+    ],
+    "reachability": 1
+  }
+}
