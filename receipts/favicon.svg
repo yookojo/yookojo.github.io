@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <style>
-    .p{fill:#15161a}.l{stroke:#f6f4ee}
-    @media (prefers-color-scheme: dark){.p{fill:#ecebe6}.l{stroke:#0d0e10}}
+    .p{fill:#1a1c19}.l{stroke:#f8faf5}.b{fill:#f8faf5}
+    @media (prefers-color-scheme: dark){.p{fill:#dde5d6}.l{stroke:#111612}.b{fill:#111612}}
   </style>
-  <path class="p" d="M7 3h18a2 2 0 0 1 2 2v23l-3-2-3 2-3-2-3 2-3-2-3 2-3-2V5a2 2 0 0 1 2-2Z"/>
-  <path class="l" d="M11 11h10M11 15.5h10M11 20h6" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="22" cy="20" r="2.2" fill="#257de0"/>
+  <path class="p" d="M6 3h20v24l-2.5-2-2.5 2-2.5-2-2.5 2-2.5-2-2.5 2-2.5-2L6 27Z"/>
+  <path class="l" d="M10 10h12M10 14.5h12M10 19h7" stroke-width="2"/>
+  <rect class="b" x="19.5" y="17.5" width="3" height="3"/>
 </svg>
