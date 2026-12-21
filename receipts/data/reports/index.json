@@ -1,0 +1,64 @@
+{
+ "reports": [
+  {
+   "version": "4.1.0",
+   "file": "4.1.0.json",
+   "prompt_versions": {
+    "writer": "writer/v3",
+    "claim_split": "claim_split/v1",
+    "judge": "judge/v2",
+    "repair": "repair/v2"
+   },
+   "rendered": 26,
+   "rejected": 0
+  },
+  {
+   "version": "4.2.0",
+   "file": "4.2.0.json",
+   "prompt_versions": {
+    "writer": "writer/v3",
+    "claim_split": "claim_split/v1",
+    "judge": "judge/v2",
+    "repair": "repair/v2"
+   },
+   "rendered": 22,
+   "rejected": 0
+  },
+  {
+   "version": "4.3.0",
+   "file": "4.3.0.json",
+   "prompt_versions": {
+    "writer": "writer/v3",
+    "claim_split": "claim_split/v1",
+    "judge": "judge/v2",
+    "repair": "repair/v2"
+   },
+   "rendered": 24,
+   "rejected": 0
+  },
+  {
+   "version": "4.4.0",
+   "file": "4.4.0.json",
+   "prompt_versions": {
+    "writer": "writer/v3",
+    "claim_split": "claim_split/v1",
+    "judge": "judge/v2",
+    "repair": "repair/v2"
+   },
+   "rendered": 26,
+   "rejected": 0
+  },
+  {
+   "version": "4.5.0",
+   "file": "4.5.0.json",
+   "prompt_versions": {
+    "writer": "writer/v3",
+    "claim_split": "claim_split/v1",
+    "judge": "judge/v2",
+    "repair": "repair/v2"
+   },
+   "rendered": 27,
+   "rejected": 0
+  }
+ ]
+}

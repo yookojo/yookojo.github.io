@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receipts: delivery reports that can’t lie</title>
+    <meta
+      name="description"
+      content="Release reports for Apache Kafka where every sentence cites its evidence (Jira issues, GitHub pull requests, KIPs), every number is recomputed from SQL, and the system publishes its own error rates."
+    />
+    <link rel="canonical" href="https://nesu.dev/receipts/" />
+    <link rel="icon" type="image/svg+xml" href="/receipts/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/receipts/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/receipts/apple-touch-icon.png" />
+    <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Receipts" />
+    <meta property="og:title" content="Receipts: delivery reports that can’t lie" />
+    <meta
+      property="og:description"
+      content="Every sentence cites a Jira issue, PR or design doc. Numbers checked against SQL. Built on real Apache Kafka data, with published evals."
+    />
+    <meta property="og:url" content="https://nesu.dev/receipts/" />
+    <meta property="og:image" content="https://nesu.dev/receipts/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Receipts: delivery reports that can’t lie. A release receipt for Apache Kafka 4.4.0." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Receipts: delivery reports that can’t lie" />
+    <meta
+      name="twitter:description"
+      content="Every sentence cites a Jira issue, PR or design doc. Numbers checked against SQL. Real Apache Kafka data."
+    />
+    <meta name="twitter:image" content="https://nesu.dev/receipts/og.png" />
+    <script>
+      // apply a saved theme before first paint (no flash)
+      try {
+        var t = localStorage.getItem('receipts-theme')
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t)
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/receipts/assets/index-Cx5P6EnN.js"></script>
+    <link rel="stylesheet" crossorigin href="/receipts/assets/index-CoWUH6zu.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 24px; font-family: system-ui">
+        Receipts needs JavaScript to render its charts and evidence explorer. The raw data is published under
+        <a href="/receipts/data/stats.json">/receipts/data/</a>.
+      </p>
+    </noscript>
+  </body>
+</html>
