@@ -1,0 +1,1439 @@
+{
+  "detectors": [
+    {
+      "hold_s": 2.0,
+      "id": "pump_rpm_residual",
+      "related_dtc": "P1C02",
+      "signal": "pump_rpm",
+      "tau_s": 0.0,
+      "threshold": 0.5,
+      "title": "Pump speed far below command"
+    },
+    {
+      "hold_s": 3.0,
+      "id": "pump_flow_residual",
+      "related_dtc": "P1C01",
+      "signal": "coolant_flow_lpm",
+      "tau_s": 2.0,
+      "threshold": 0.25,
+      "title": "Coolant flow below model for pump duty"
+    },
+    {
+      "hold_s": 10.0,
+      "id": "pump_current_residual",
+      "related_dtc": "P1C20",
+      "signal": "pump_duty_pct",
+      "tau_s": 10.0,
+      "threshold": 0.18,
+      "title": "Pump current low for its speed (aerated coolant)"
+    },
+    {
+      "hold_s": 1.0,
+      "id": "coolant_sensor_rationality",
+      "related_dtc": "P1C10",
+      "signal": "coolant_in_c",
+      "tau_s": 2.0,
+      "threshold": 5.0,
+      "title": "Coolant inlet reads hotter than outlet and loop model"
+    },
+    {
+      "hold_s": 30.0,
+      "id": "pack_thermal_residual",
+      "related_dtc": "P1C40",
+      "signal": "cell_t_max_c",
+      "tau_s": 10.0,
+      "threshold": 6.0,
+      "title": "Pack warmer than the thermal model predicts"
+    },
+    {
+      "hold_s": 20.0,
+      "id": "radiator_effectiveness",
+      "related_dtc": "P1C30",
+      "signal": "fan_duty_pct",
+      "tau_s": 0.0,
+      "threshold": 0.0,
+      "title": "Radiator rejecting less heat than expected at full fan"
+    },
+    {
+      "hold_s": 5.0,
+      "id": "cell_delta_load",
+      "related_dtc": "P1A10",
+      "signal": "cell_v_delta_mv",
+      "tau_s": 5.0,
+      "threshold": 40.0,
+      "title": "Cell spread above what the current explains"
+    },
+    {
+      "hold_s": 20.0,
+      "id": "cell_delta_rest",
+      "related_dtc": "P1A11",
+      "signal": "cell_v_delta_mv",
+      "tau_s": 20.0,
+      "threshold": 30.0,
+      "title": "Cell spread at rest above fleet norm"
+    },
+    {
+      "hold_s": 2.0,
+      "id": "isolation_trend",
+      "related_dtc": "P1A30",
+      "signal": "isolation_kohm",
+      "tau_s": 0.0,
+      "threshold": 1000.0,
+      "title": "HV isolation resistance falling"
+    },
+    {
+      "hold_s": 0.0,
+      "id": "contactor_feedback",
+      "related_dtc": "P1A40",
+      "signal": "contactor_state",
+      "tau_s": 0.0,
+      "threshold": 2.5,
+      "title": "Contactor feedback closed after open command"
+    },
+    {
+      "hold_s": 2.0,
+      "id": "lv_sag",
+      "related_dtc": "B1100",
+      "signal": "lv_voltage_v",
+      "tau_s": 1.0,
+      "threshold": 11.85,
+      "title": "12 V sagging while awake"
+    },
+    {
+      "hold_s": 0.0,
+      "id": "e2e_error_rate",
+      "related_dtc": "U1200",
+      "signal": "e2e_errors_total",
+      "tau_s": 0.0,
+      "threshold": 3.0,
+      "title": "E2E / frame errors on the bus"
+    },
+    {
+      "hold_s": 10.0,
+      "id": "inverter_thermal_gain",
+      "related_dtc": "P1D10",
+      "signal": "inverter_temp_c",
+      "tau_s": 10.0,
+      "threshold": 1.4,
+      "title": "Inverter heating more than its efficiency map explains"
+    },
+    {
+      "hold_s": 0.0,
+      "id": "motor_temp_implausible",
+      "related_dtc": "P1D11",
+      "signal": "motor_temp_c",
+      "tau_s": 0.0,
+      "threshold": 180.0,
+      "title": "Motor temperature reading implausible"
+    }
+  ],
+  "faults": [
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "cell_r0_degradation",
+      "first_detectors": {
+        "cell_delta_load": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 233.4,
+      "median_first_anomaly_s": 33.0,
+      "median_first_dtc_s": 233.4,
+      "median_lead_expected_s": 181.4,
+      "median_lead_s": 181.4,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 233.39999999999998,
+          "first_anomaly_s": 52.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 233.39999999999998,
+          "flags_before_injection": 0,
+          "lead_expected_s": 181.39999999999998,
+          "lead_s": 181.39999999999998,
+          "seed": 20261221
+        },
+        {
+          "expected_dtc_s": 168.2,
+          "first_anomaly_s": 11.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 168.2,
+          "flags_before_injection": 0,
+          "lead_expected_s": 157.2,
+          "lead_s": 157.2,
+          "seed": 20365950
+        },
+        {
+          "expected_dtc_s": 287.3,
+          "first_anomaly_s": 94.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 287.3,
+          "flags_before_injection": 0,
+          "lead_expected_s": 193.3,
+          "lead_s": 193.3,
+          "seed": 20470679
+        },
+        {
+          "expected_dtc_s": 246.3,
+          "first_anomaly_s": 33.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 246.3,
+          "flags_before_injection": 0,
+          "lead_expected_s": 213.3,
+          "lead_s": 213.3,
+          "seed": 20575408
+        },
+        {
+          "expected_dtc_s": 114.6,
+          "first_anomaly_s": 11.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 114.6,
+          "flags_before_injection": 0,
+          "lead_expected_s": 103.6,
+          "lead_s": 103.6,
+          "seed": 20680137
+        }
+      ],
+      "title": "Cell internal resistance high"
+    },
+    {
+      "ahead_of_dtc_runs": 0,
+      "ambient_c": 22.0,
+      "fault": "cell_capacity_fade",
+      "first_detectors": {},
+      "flagged_runs": 0,
+      "median_expected_dtc_s": 641.3,
+      "median_first_anomaly_s": null,
+      "median_first_dtc_s": 641.3,
+      "median_lead_expected_s": null,
+      "median_lead_s": null,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 626.8,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "BMS:P1A50",
+          "first_dtc_s": 626.8,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20269140
+        },
+        {
+          "expected_dtc_s": 659.4,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "BMS:P1A50",
+          "first_dtc_s": 659.4,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20373869
+        },
+        {
+          "expected_dtc_s": 633.7,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "BMS:P1A50",
+          "first_dtc_s": 633.7,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20478598
+        },
+        {
+          "expected_dtc_s": 641.3,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "BMS:P1A50",
+          "first_dtc_s": 641.3,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20583327
+        },
+        {
+          "expected_dtc_s": 654.3,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "BMS:P1A50",
+          "first_dtc_s": 654.3,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20688056
+        }
+      ],
+      "title": "Cell capacity fade"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "cell_sensor_offset",
+      "first_detectors": {
+        "cell_delta_load": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 245.1,
+      "median_first_anomaly_s": 10.0,
+      "median_first_dtc_s": 245.1,
+      "median_lead_expected_s": 235.1,
+      "median_lead_s": 235.1,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 314.0,
+          "first_anomaly_s": 10.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 314.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 304.0,
+          "lead_s": 304.0,
+          "seed": 20277059
+        },
+        {
+          "expected_dtc_s": 290.7,
+          "first_anomaly_s": 10.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 290.7,
+          "flags_before_injection": 0,
+          "lead_expected_s": 280.7,
+          "lead_s": 280.7,
+          "seed": 20381788
+        },
+        {
+          "expected_dtc_s": 73.69999999999999,
+          "first_anomaly_s": 10.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 73.69999999999999,
+          "flags_before_injection": 0,
+          "lead_expected_s": 63.69999999999999,
+          "lead_s": 63.69999999999999,
+          "seed": 20486517
+        },
+        {
+          "expected_dtc_s": 245.10000000000002,
+          "first_anomaly_s": 10.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 245.10000000000002,
+          "flags_before_injection": 0,
+          "lead_expected_s": 235.10000000000002,
+          "lead_s": 235.10000000000002,
+          "seed": 20591246
+        },
+        {
+          "expected_dtc_s": 174.7,
+          "first_anomaly_s": 10.0,
+          "first_detector": "cell_delta_load",
+          "first_dtc": "BMS:P1A10",
+          "first_dtc_s": 174.7,
+          "flags_before_injection": 0,
+          "lead_expected_s": 164.7,
+          "lead_s": 164.7,
+          "seed": 20695975
+        }
+      ],
+      "title": "Cell voltage sensor offset"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 30.0,
+      "fault": "coolant_pump_failure",
+      "first_detectors": {
+        "pump_rpm_residual": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 17.8,
+      "median_first_anomaly_s": 8.0,
+      "median_first_dtc_s": 17.8,
+      "median_lead_expected_s": 9.8,
+      "median_lead_s": 9.8,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 17.80000000000001,
+          "first_anomaly_s": 8.0,
+          "first_detector": "pump_rpm_residual",
+          "first_dtc": "THM:P1C02",
+          "first_dtc_s": 17.80000000000001,
+          "flags_before_injection": 0,
+          "lead_expected_s": 9.800000000000011,
+          "lead_s": 9.800000000000011,
+          "seed": 20284978
+        },
+        {
+          "expected_dtc_s": 18.0,
+          "first_anomaly_s": 8.0,
+          "first_detector": "pump_rpm_residual",
+          "first_dtc": "THM:P1C02",
+          "first_dtc_s": 18.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 10.0,
+          "lead_s": 10.0,
+          "seed": 20389707
+        },
+        {
+          "expected_dtc_s": 17.80000000000001,
+          "first_anomaly_s": 8.0,
+          "first_detector": "pump_rpm_residual",
+          "first_dtc": "THM:P1C02",
+          "first_dtc_s": 17.80000000000001,
+          "flags_before_injection": 0,
+          "lead_expected_s": 9.800000000000011,
+          "lead_s": 9.800000000000011,
+          "seed": 20494436
+        },
+        {
+          "expected_dtc_s": 17.80000000000001,
+          "first_anomaly_s": 14.0,
+          "first_detector": "pump_rpm_residual",
+          "first_dtc": "THM:P1C02",
+          "first_dtc_s": 17.80000000000001,
+          "flags_before_injection": 0,
+          "lead_expected_s": 3.8000000000000114,
+          "lead_s": 3.8000000000000114,
+          "seed": 20599165
+        },
+        {
+          "expected_dtc_s": 18.0,
+          "first_anomaly_s": 8.0,
+          "first_detector": "pump_rpm_residual",
+          "first_dtc": "THM:P1C02",
+          "first_dtc_s": 18.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 10.0,
+          "lead_s": 10.0,
+          "seed": 20703894
+        }
+      ],
+      "title": "Coolant pump failure"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 36.0,
+      "fault": "coolant_pump_degraded",
+      "first_detectors": {
+        "pump_flow_residual": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 25.0,
+      "median_first_anomaly_s": 10.0,
+      "median_first_dtc_s": 25.0,
+      "median_lead_expected_s": 15.0,
+      "median_lead_s": 15.0,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 25.0,
+          "first_anomaly_s": 10.0,
+          "first_detector": "pump_flow_residual",
+          "first_dtc": "THM:P1C01",
+          "first_dtc_s": 25.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 15.0,
+          "lead_s": 15.0,
+          "seed": 20292897
+        },
+        {
+          "expected_dtc_s": 25.0,
+          "first_anomaly_s": 10.0,
+          "first_detector": "pump_flow_residual",
+          "first_dtc": "THM:P1C01",
+          "first_dtc_s": 25.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 15.0,
+          "lead_s": 15.0,
+          "seed": 20397626
+        },
+        {
+          "expected_dtc_s": 25.099999999999994,
+          "first_anomaly_s": 10.0,
+          "first_detector": "pump_flow_residual",
+          "first_dtc": "THM:P1C01",
+          "first_dtc_s": 25.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": 15.099999999999994,
+          "lead_s": 15.099999999999994,
+          "seed": 20502355
+        },
+        {
+          "expected_dtc_s": 25.0,
+          "first_anomaly_s": 11.0,
+          "first_detector": "pump_flow_residual",
+          "first_dtc": "THM:P1C01",
+          "first_dtc_s": 25.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 14.0,
+          "lead_s": 14.0,
+          "seed": 20607084
+        },
+        {
+          "expected_dtc_s": 25.099999999999994,
+          "first_anomaly_s": 10.0,
+          "first_detector": "pump_flow_residual",
+          "first_dtc": "THM:P1C01",
+          "first_dtc_s": 25.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": 15.099999999999994,
+          "lead_s": 15.099999999999994,
+          "seed": 20711813
+        }
+      ],
+      "title": "Coolant pump degraded"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "coolant_temp_sensor_drift",
+      "first_detectors": {
+        "coolant_sensor_rationality": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 10.8,
+      "median_first_anomaly_s": 6.0,
+      "median_first_dtc_s": 10.8,
+      "median_lead_expected_s": 5.0,
+      "median_lead_s": 5.0,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 10.599999999999994,
+          "first_anomaly_s": 6.0,
+          "first_detector": "coolant_sensor_rationality",
+          "first_dtc": "THM:P1C10",
+          "first_dtc_s": 10.599999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.599999999999994,
+          "lead_s": 4.599999999999994,
+          "seed": 20300816
+        },
+        {
+          "expected_dtc_s": 10.800000000000011,
+          "first_anomaly_s": 6.0,
+          "first_detector": "coolant_sensor_rationality",
+          "first_dtc": "THM:P1C10",
+          "first_dtc_s": 10.800000000000011,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.800000000000011,
+          "lead_s": 4.800000000000011,
+          "seed": 20405545
+        },
+        {
+          "expected_dtc_s": 11.0,
+          "first_anomaly_s": 6.0,
+          "first_detector": "coolant_sensor_rationality",
+          "first_dtc": "THM:P1C10",
+          "first_dtc_s": 11.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.0,
+          "lead_s": 5.0,
+          "seed": 20510274
+        },
+        {
+          "expected_dtc_s": 11.0,
+          "first_anomaly_s": 6.0,
+          "first_detector": "coolant_sensor_rationality",
+          "first_dtc": "THM:P1C10",
+          "first_dtc_s": 11.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.0,
+          "lead_s": 5.0,
+          "seed": 20615003
+        },
+        {
+          "expected_dtc_s": 9.300000000000011,
+          "first_anomaly_s": 4.0,
+          "first_detector": "coolant_sensor_rationality",
+          "first_dtc": "THM:P1C10",
+          "first_dtc_s": 9.300000000000011,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.300000000000011,
+          "lead_s": 5.300000000000011,
+          "seed": 20719732
+        }
+      ],
+      "title": "Coolant inlet sensor drift"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 25.0,
+      "fault": "coolant_leak",
+      "first_detectors": {
+        "pump_current_residual": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 2249.7,
+      "median_first_anomaly_s": 2058.0,
+      "median_first_dtc_s": 2249.7,
+      "median_lead_expected_s": 192.6,
+      "median_lead_s": 192.6,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 2249.9,
+          "first_anomaly_s": 2058.0,
+          "first_detector": "pump_current_residual",
+          "first_dtc": "THM:P1C20",
+          "first_dtc_s": 2249.9,
+          "flags_before_injection": 0,
+          "lead_expected_s": 191.9000000000001,
+          "lead_s": 191.9000000000001,
+          "seed": 20308735
+        },
+        {
+          "expected_dtc_s": 2248.1,
+          "first_anomaly_s": 2058.0,
+          "first_detector": "pump_current_residual",
+          "first_dtc": "THM:P1C20",
+          "first_dtc_s": 2248.1,
+          "flags_before_injection": 0,
+          "lead_expected_s": 190.0999999999999,
+          "lead_s": 190.0999999999999,
+          "seed": 20413464
+        },
+        {
+          "expected_dtc_s": 2249.2,
+          "first_anomaly_s": 2056.0,
+          "first_detector": "pump_current_residual",
+          "first_dtc": "THM:P1C20",
+          "first_dtc_s": 2249.2,
+          "flags_before_injection": 0,
+          "lead_expected_s": 193.19999999999982,
+          "lead_s": 193.19999999999982,
+          "seed": 20518193
+        },
+        {
+          "expected_dtc_s": 2250.6,
+          "first_anomaly_s": 2058.0,
+          "first_detector": "pump_current_residual",
+          "first_dtc": "THM:P1C20",
+          "first_dtc_s": 2250.6,
+          "flags_before_injection": 0,
+          "lead_expected_s": 192.5999999999999,
+          "lead_s": 192.5999999999999,
+          "seed": 20622922
+        },
+        {
+          "expected_dtc_s": 2249.7,
+          "first_anomaly_s": 2057.0,
+          "first_detector": "pump_current_residual",
+          "first_dtc": "THM:P1C20",
+          "first_dtc_s": 2249.7,
+          "flags_before_injection": 0,
+          "lead_expected_s": 192.69999999999982,
+          "lead_s": 192.69999999999982,
+          "seed": 20727651
+        }
+      ],
+      "title": "Coolant leak"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 28.0,
+      "fault": "radiator_fan_failure",
+      "first_detectors": {
+        "radiator_effectiveness": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 669.9,
+      "median_first_anomaly_s": 521.0,
+      "median_first_dtc_s": 669.9,
+      "median_lead_expected_s": 148.3,
+      "median_lead_s": 148.3,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 730.8,
+          "first_anomaly_s": 583.0,
+          "first_detector": "radiator_effectiveness",
+          "first_dtc": "THM:P1C30",
+          "first_dtc_s": 730.8,
+          "flags_before_injection": 0,
+          "lead_expected_s": 147.79999999999995,
+          "lead_s": 147.79999999999995,
+          "seed": 20316654
+        },
+        {
+          "expected_dtc_s": 613.0,
+          "first_anomaly_s": 464.0,
+          "first_detector": "radiator_effectiveness",
+          "first_dtc": "THM:P1C30",
+          "first_dtc_s": 613.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 149.0,
+          "lead_s": 149.0,
+          "seed": 20421383
+        },
+        {
+          "expected_dtc_s": 747.3,
+          "first_anomaly_s": 599.0,
+          "first_detector": "radiator_effectiveness",
+          "first_dtc": "THM:P1C30",
+          "first_dtc_s": 747.3,
+          "flags_before_injection": 0,
+          "lead_expected_s": 148.29999999999995,
+          "lead_s": 148.29999999999995,
+          "seed": 20526112
+        },
+        {
+          "expected_dtc_s": 669.9,
+          "first_anomaly_s": 521.0,
+          "first_detector": "radiator_effectiveness",
+          "first_dtc": "THM:P1C30",
+          "first_dtc_s": 669.9,
+          "flags_before_injection": 0,
+          "lead_expected_s": 148.89999999999998,
+          "lead_s": 148.89999999999998,
+          "seed": 20630841
+        },
+        {
+          "expected_dtc_s": 555.2,
+          "first_anomaly_s": 407.0,
+          "first_detector": "radiator_effectiveness",
+          "first_dtc": "THM:P1C30",
+          "first_dtc_s": 555.2,
+          "flags_before_injection": 0,
+          "lead_expected_s": 148.20000000000005,
+          "lead_s": 148.20000000000005,
+          "seed": 20735570
+        }
+      ],
+      "title": "Radiator fan failure"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "isolation_fault",
+      "first_detectors": {
+        "isolation_trend": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 13.3,
+      "median_first_anomaly_s": 5.0,
+      "median_first_dtc_s": 11.9,
+      "median_lead_expected_s": 8.3,
+      "median_lead_s": 6.9,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 13.300000000000011,
+          "first_anomaly_s": 5.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 11.900000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 8.300000000000011,
+          "lead_s": 6.900000000000006,
+          "seed": 20324573
+        },
+        {
+          "expected_dtc_s": 13.300000000000011,
+          "first_anomaly_s": 5.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 11.900000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 8.300000000000011,
+          "lead_s": 6.900000000000006,
+          "seed": 20429302
+        },
+        {
+          "expected_dtc_s": 13.300000000000011,
+          "first_anomaly_s": 5.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 11.900000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 8.300000000000011,
+          "lead_s": 6.900000000000006,
+          "seed": 20534031
+        },
+        {
+          "expected_dtc_s": 13.300000000000011,
+          "first_anomaly_s": 5.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 11.900000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 8.300000000000011,
+          "lead_s": 6.900000000000006,
+          "seed": 20638760
+        },
+        {
+          "expected_dtc_s": 13.300000000000011,
+          "first_anomaly_s": 5.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 11.900000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 8.300000000000011,
+          "lead_s": 6.900000000000006,
+          "seed": 20743489
+        }
+      ],
+      "title": "HV isolation fault"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "isolation_sensor_fault",
+      "first_detectors": {
+        "isolation_trend": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 15.3,
+      "median_first_anomaly_s": 10.0,
+      "median_first_dtc_s": 12.4,
+      "median_lead_expected_s": 5.3,
+      "median_lead_s": 2.4,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 15.300000000000011,
+          "first_anomaly_s": 10.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 12.400000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.300000000000011,
+          "lead_s": 2.4000000000000057,
+          "seed": 20332492
+        },
+        {
+          "expected_dtc_s": 15.300000000000011,
+          "first_anomaly_s": 10.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 12.400000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.300000000000011,
+          "lead_s": 2.4000000000000057,
+          "seed": 20437221
+        },
+        {
+          "expected_dtc_s": 15.300000000000011,
+          "first_anomaly_s": 10.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 12.400000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.300000000000011,
+          "lead_s": 2.4000000000000057,
+          "seed": 20541950
+        },
+        {
+          "expected_dtc_s": 15.300000000000011,
+          "first_anomaly_s": 10.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 12.400000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.300000000000011,
+          "lead_s": 2.4000000000000057,
+          "seed": 20646679
+        },
+        {
+          "expected_dtc_s": 15.300000000000011,
+          "first_anomaly_s": 10.0,
+          "first_detector": "isolation_trend",
+          "first_dtc": "BMS:P1A31",
+          "first_dtc_s": 12.400000000000006,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.300000000000011,
+          "lead_s": 2.4000000000000057,
+          "seed": 20751408
+        }
+      ],
+      "title": "Isolation monitor fault"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "contactor_weld",
+      "first_detectors": {
+        "contactor_feedback": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 136.0,
+      "median_first_anomaly_s": 132.0,
+      "median_first_dtc_s": 136.0,
+      "median_lead_expected_s": 4.0,
+      "median_lead_s": 4.0,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 126.0,
+          "first_anomaly_s": 122.0,
+          "first_detector": "contactor_feedback",
+          "first_dtc": "BMS:P1A40",
+          "first_dtc_s": 126.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.0,
+          "lead_s": 4.0,
+          "seed": 20340411
+        },
+        {
+          "expected_dtc_s": 136.0,
+          "first_anomaly_s": 132.0,
+          "first_detector": "contactor_feedback",
+          "first_dtc": "BMS:P1A40",
+          "first_dtc_s": 136.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.0,
+          "lead_s": 4.0,
+          "seed": 20445140
+        },
+        {
+          "expected_dtc_s": 136.0,
+          "first_anomaly_s": 132.0,
+          "first_detector": "contactor_feedback",
+          "first_dtc": "BMS:P1A40",
+          "first_dtc_s": 136.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.0,
+          "lead_s": 4.0,
+          "seed": 20549869
+        },
+        {
+          "expected_dtc_s": 135.0,
+          "first_anomaly_s": 131.0,
+          "first_detector": "contactor_feedback",
+          "first_dtc": "BMS:P1A40",
+          "first_dtc_s": 135.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.0,
+          "lead_s": 4.0,
+          "seed": 20654598
+        },
+        {
+          "expected_dtc_s": 136.0,
+          "first_anomaly_s": 132.0,
+          "first_detector": "contactor_feedback",
+          "first_dtc": "BMS:P1A40",
+          "first_dtc_s": 136.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.0,
+          "lead_s": 4.0,
+          "seed": 20759327
+        }
+      ],
+      "title": "Positive contactor welded"
+    },
+    {
+      "ahead_of_dtc_runs": 0,
+      "ambient_c": 22.0,
+      "fault": "low_12v_battery",
+      "first_detectors": {
+        "lv_sag": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 143.5,
+      "median_first_anomaly_s": 136.0,
+      "median_first_dtc_s": 133.5,
+      "median_lead_expected_s": 7.5,
+      "median_lead_s": -2.5,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 144.5,
+          "first_anomaly_s": 137.0,
+          "first_detector": "lv_sag",
+          "first_dtc": "GW:U1101",
+          "first_dtc_s": 134.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 7.5,
+          "lead_s": -2.5,
+          "seed": 20348330
+        },
+        {
+          "expected_dtc_s": 143.5,
+          "first_anomaly_s": 136.0,
+          "first_detector": "lv_sag",
+          "first_dtc": "GW:U1102",
+          "first_dtc_s": 133.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 7.5,
+          "lead_s": -2.5,
+          "seed": 20453059
+        },
+        {
+          "expected_dtc_s": 136.5,
+          "first_anomaly_s": 129.0,
+          "first_detector": "lv_sag",
+          "first_dtc": "GW:U1100",
+          "first_dtc_s": 126.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 7.5,
+          "lead_s": -2.5,
+          "seed": 20557788
+        },
+        {
+          "expected_dtc_s": 145.5,
+          "first_anomaly_s": 138.0,
+          "first_detector": "lv_sag",
+          "first_dtc": "GW:U1101",
+          "first_dtc_s": 135.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 7.5,
+          "lead_s": -2.5,
+          "seed": 20662517
+        },
+        {
+          "expected_dtc_s": 136.5,
+          "first_anomaly_s": 129.0,
+          "first_detector": "lv_sag",
+          "first_dtc": "GW:U1101",
+          "first_dtc_s": 126.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 7.5,
+          "lead_s": -2.5,
+          "seed": 20767246
+        }
+      ],
+      "title": "Weak 12 V battery"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "can_wiring_intermittent",
+      "first_detectors": {
+        "e2e_error_rate": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 181.7,
+      "median_first_anomaly_s": 154.0,
+      "median_first_dtc_s": 181.7,
+      "median_lead_expected_s": 5.0,
+      "median_lead_s": 5.0,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 159.0,
+          "first_anomaly_s": 154.0,
+          "first_detector": "e2e_error_rate",
+          "first_dtc": "GW:U1200",
+          "first_dtc_s": 159.0,
+          "flags_before_injection": 0,
+          "lead_expected_s": 5.0,
+          "lead_s": 5.0,
+          "seed": 20356249
+        },
+        {
+          "expected_dtc_s": 398.6,
+          "first_anomaly_s": 281.0,
+          "first_detector": "e2e_error_rate",
+          "first_dtc": "GW:U1200",
+          "first_dtc_s": 398.6,
+          "flags_before_injection": 0,
+          "lead_expected_s": 117.60000000000002,
+          "lead_s": 117.60000000000002,
+          "seed": 20460978
+        },
+        {
+          "expected_dtc_s": 181.7,
+          "first_anomaly_s": 178.0,
+          "first_detector": "e2e_error_rate",
+          "first_dtc": "GW:U1200",
+          "first_dtc_s": 181.7,
+          "flags_before_injection": 0,
+          "lead_expected_s": 3.6999999999999886,
+          "lead_s": 3.6999999999999886,
+          "seed": 20565707
+        },
+        {
+          "expected_dtc_s": 430.9,
+          "first_anomaly_s": 45.0,
+          "first_detector": "e2e_error_rate",
+          "first_dtc": "GW:U1200",
+          "first_dtc_s": 430.9,
+          "flags_before_injection": 0,
+          "lead_expected_s": 385.9,
+          "lead_s": 385.9,
+          "seed": 20670436
+        },
+        {
+          "expected_dtc_s": 124.5,
+          "first_anomaly_s": 120.0,
+          "first_detector": "e2e_error_rate",
+          "first_dtc": "GW:U1200",
+          "first_dtc_s": 124.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 4.5,
+          "lead_s": 4.5,
+          "seed": 20775165
+        }
+      ],
+      "title": "Intermittent CAN wiring"
+    },
+    {
+      "ahead_of_dtc_runs": 0,
+      "ambient_c": 22.0,
+      "fault": "ecu_bus_off",
+      "first_detectors": {},
+      "flagged_runs": 0,
+      "median_expected_dtc_s": 30.1,
+      "median_first_anomaly_s": null,
+      "median_first_dtc_s": 30.1,
+      "median_lead_expected_s": null,
+      "median_lead_s": null,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 30.099999999999994,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "THM:U1300",
+          "first_dtc_s": 30.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20364168
+        },
+        {
+          "expected_dtc_s": 30.099999999999994,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "THM:U1300",
+          "first_dtc_s": 30.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20468897
+        },
+        {
+          "expected_dtc_s": 30.099999999999994,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "THM:U1300",
+          "first_dtc_s": 30.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20573626
+        },
+        {
+          "expected_dtc_s": 30.099999999999994,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "THM:U1300",
+          "first_dtc_s": 30.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20678355
+        },
+        {
+          "expected_dtc_s": 30.099999999999994,
+          "first_anomaly_s": null,
+          "first_detector": null,
+          "first_dtc": "THM:U1300",
+          "first_dtc_s": 30.099999999999994,
+          "flags_before_injection": 0,
+          "lead_expected_s": null,
+          "lead_s": null,
+          "seed": 20783084
+        }
+      ],
+      "title": "ECU bus-off"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 32.0,
+      "fault": "inverter_degradation",
+      "first_detectors": {
+        "inverter_thermal_gain": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 80.5,
+      "median_first_anomaly_s": 40.0,
+      "median_first_dtc_s": 80.5,
+      "median_lead_expected_s": 40.5,
+      "median_lead_s": 40.5,
+      "road_test_kph": 120.0,
+      "runs": [
+        {
+          "expected_dtc_s": 80.5,
+          "first_anomaly_s": 40.0,
+          "first_detector": "inverter_thermal_gain",
+          "first_dtc": "DU:P1D20",
+          "first_dtc_s": 80.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 40.5,
+          "lead_s": 40.5,
+          "seed": 20372087
+        },
+        {
+          "expected_dtc_s": 80.5,
+          "first_anomaly_s": 40.0,
+          "first_detector": "inverter_thermal_gain",
+          "first_dtc": "DU:P1D20",
+          "first_dtc_s": 80.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 40.5,
+          "lead_s": 40.5,
+          "seed": 20476816
+        },
+        {
+          "expected_dtc_s": 80.5,
+          "first_anomaly_s": 40.0,
+          "first_detector": "inverter_thermal_gain",
+          "first_dtc": "DU:P1D20",
+          "first_dtc_s": 80.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 40.5,
+          "lead_s": 40.5,
+          "seed": 20581545
+        },
+        {
+          "expected_dtc_s": 80.5,
+          "first_anomaly_s": 40.0,
+          "first_detector": "inverter_thermal_gain",
+          "first_dtc": "DU:P1D20",
+          "first_dtc_s": 80.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 40.5,
+          "lead_s": 40.5,
+          "seed": 20686274
+        },
+        {
+          "expected_dtc_s": 80.5,
+          "first_anomaly_s": 40.0,
+          "first_detector": "inverter_thermal_gain",
+          "first_dtc": "DU:P1D20",
+          "first_dtc_s": 80.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 40.5,
+          "lead_s": 40.5,
+          "seed": 20791003
+        }
+      ],
+      "title": "Inverter degradation"
+    },
+    {
+      "ahead_of_dtc_runs": 5,
+      "ambient_c": 22.0,
+      "fault": "motor_temp_sensor_open",
+      "first_detectors": {
+        "motor_temp_implausible": 5
+      },
+      "flagged_runs": 5,
+      "median_expected_dtc_s": 6.5,
+      "median_first_anomaly_s": 6.0,
+      "median_first_dtc_s": 6.5,
+      "median_lead_expected_s": 0.5,
+      "median_lead_s": 0.5,
+      "road_test_kph": null,
+      "runs": [
+        {
+          "expected_dtc_s": 6.5,
+          "first_anomaly_s": 6.0,
+          "first_detector": "motor_temp_implausible",
+          "first_dtc": "DU:P1D11",
+          "first_dtc_s": 6.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 0.5,
+          "lead_s": 0.5,
+          "seed": 20380006
+        },
+        {
+          "expected_dtc_s": 6.5,
+          "first_anomaly_s": 6.0,
+          "first_detector": "motor_temp_implausible",
+          "first_dtc": "DU:P1D11",
+          "first_dtc_s": 6.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 0.5,
+          "lead_s": 0.5,
+          "seed": 20484735
+        },
+        {
+          "expected_dtc_s": 6.5,
+          "first_anomaly_s": 6.0,
+          "first_detector": "motor_temp_implausible",
+          "first_dtc": "DU:P1D11",
+          "first_dtc_s": 6.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 0.5,
+          "lead_s": 0.5,
+          "seed": 20589464
+        },
+        {
+          "expected_dtc_s": 6.5,
+          "first_anomaly_s": 6.0,
+          "first_detector": "motor_temp_implausible",
+          "first_dtc": "DU:P1D11",
+          "first_dtc_s": 6.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 0.5,
+          "lead_s": 0.5,
+          "seed": 20694193
+        },
+        {
+          "expected_dtc_s": 6.5,
+          "first_anomaly_s": 6.0,
+          "first_detector": "motor_temp_implausible",
+          "first_dtc": "DU:P1D11",
+          "first_dtc_s": 6.5,
+          "flags_before_injection": 0,
+          "lead_expected_s": 0.5,
+          "lead_s": 0.5,
+          "seed": 20798922
+        }
+      ],
+      "title": "Motor temperature sensor open"
+    }
+  ],
+  "generated_by": "pitwall-sil anomaly_eval (native, deterministic for the seed)",
+  "healthy": {
+    "flags": 0,
+    "flags_by_detector": {},
+    "flags_per_vehicle_hour": 0.0,
+    "share_charging": 0.10099881796690308,
+    "share_driving": 0.5465868794326241,
+    "share_parked": 0.3524143026004728,
+    "vehicle_hours": 94.0,
+    "vehicles": 136,
+    "vehicles_flagged": 0,
+    "vehicles_full_lod": 16,
+    "vehicles_with_dtc": 0
+  },
+  "healthy_calibration": [
+    {
+      "healthy_max": 0.9992980916250745,
+      "healthy_min": 0.790662941591352,
+      "healthy_p50": 0.9698594567146056,
+      "id": "pump_rpm_residual",
+      "n": 134,
+      "threshold": 0.5
+    },
+    {
+      "healthy_max": 0.20933705840864797,
+      "healthy_min": 0.0006410639654030561,
+      "healthy_p50": 0.036598953959096875,
+      "id": "pump_flow_residual",
+      "n": 134,
+      "threshold": 0.25
+    },
+    {
+      "healthy_max": 0.1501964579940136,
+      "healthy_min": 0.005566289957807817,
+      "healthy_p50": 0.029579903901038818,
+      "id": "pump_current_residual",
+      "n": 134,
+      "threshold": 0.18
+    },
+    {
+      "healthy_max": 3.879479546199853,
+      "healthy_min": 0.039643147377147886,
+      "healthy_p50": 1.7308350465419071,
+      "id": "coolant_sensor_rationality",
+      "n": 134,
+      "threshold": 5.0
+    },
+    {
+      "healthy_max": 5.7310927014292465,
+      "healthy_min": -0.0020562263800313783,
+      "healthy_p50": 1.42838959706503,
+      "id": "pack_thermal_residual",
+      "n": 136,
+      "threshold": 6.0
+    },
+    {
+      "healthy_max": 0.07790015065222225,
+      "healthy_min": -0.1598672663103013,
+      "healthy_p50": -0.04758141070159133,
+      "id": "radiator_effectiveness",
+      "n": 20,
+      "threshold": 0.0
+    },
+    {
+      "healthy_max": 14.952786497887095,
+      "healthy_min": 0.23608649551062136,
+      "healthy_p50": 2.0023863066448544,
+      "id": "cell_delta_load",
+      "n": 136,
+      "threshold": 40.0
+    },
+    {
+      "healthy_max": 14.91450888952528,
+      "healthy_min": 1.5729776354984908,
+      "healthy_p50": 1.976429493835268,
+      "id": "cell_delta_rest",
+      "n": 117,
+      "threshold": 30.0
+    },
+    {
+      "healthy_max": 5000.000000000004,
+      "healthy_min": 5000.000000000004,
+      "healthy_p50": 5000.000000000004,
+      "id": "isolation_trend",
+      "n": 136,
+      "threshold": 1000.0
+    },
+    {
+      "healthy_max": 2.0,
+      "healthy_min": 0.0,
+      "healthy_p50": 2.0,
+      "id": "contactor_feedback",
+      "n": 136,
+      "threshold": 2.5
+    },
+    {
+      "healthy_max": 14.1,
+      "healthy_min": 11.99013703041438,
+      "healthy_p50": 12.300917691303331,
+      "id": "lv_sag",
+      "n": 136,
+      "threshold": 11.85
+    },
+    {
+      "healthy_max": 0.0,
+      "healthy_min": 0.0,
+      "healthy_p50": 0.0,
+      "id": "e2e_error_rate",
+      "n": 136,
+      "threshold": 3.0
+    },
+    {
+      "healthy_max": 1.308322569875288,
+      "healthy_min": 0.9829044016790528,
+      "healthy_p50": 1.0151056940628829,
+      "id": "inverter_thermal_gain",
+      "n": 119,
+      "threshold": 1.4
+    },
+    {
+      "healthy_max": 82.0,
+      "healthy_min": 16.0,
+      "healthy_p50": 51.0,
+      "id": "motor_temp_implausible",
+      "n": 136,
+      "threshold": 180.0
+    }
+  ],
+  "method": "Each of the 16 SIL fault scenarios is run on 5 seeds with the same drive → inject (10 s ramp) flow as the SIL suite; the monitor is evaluated once per simulated second. Lead = first DTC FAILED time − first anomaly time (positive = anomaly first); reported against the first DTC of any kind (conservative headline) and against the scenario's expected DTC. Healthy: 120 vehicles with random start states (driving / parked / charging) at ambients 14–42 °C on the Palo Alto road graph for 45 simulated minutes each at the background level of detail, plus 16 vehicles for 15 minutes at the full level of detail (every periodic CAN frame encoded and arbitrated on the virtual bus).",
+  "seed": 20261221,
+  "summary": {
+    "faults_ahead_of_dtc": 13,
+    "faults_ahead_of_expected_dtc": 14,
+    "faults_with_median_lead": 14,
+    "median_lead_s": 8.4,
+    "median_lead_vs_expected_dtc_s": 9.1,
+    "runs": 80,
+    "runs_ahead_of_dtc": 65,
+    "runs_flagged": 70,
+    "runs_with_both": 70
+  },
+  "version": 1,
+  "wall_s": 4.2
+}

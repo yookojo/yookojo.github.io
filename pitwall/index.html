@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pitwall — remote diagnostics for a simulated EV fleet</title>
+    <meta name="description" content="A simulated EV fleet running in your browser (Rust → WebAssembly): break a car, watch the anomaly flag before the DTC, then diagnose it with real UDS over ISO-TP and a guided repair procedure." />
+    <meta name="theme-color" content="#0a0c0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)" />
+    <meta property="og:title" content="Pitwall — remote diagnostics for a simulated EV fleet" />
+    <meta property="og:description" content="400 simulated EVs in your browser. Break one, watch the anomaly flag before the DTC, diagnose it over UDS/ISO-TP, then stop a bad firmware rollout." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nesu.dev/pitwall/" />
+    <meta property="og:image" content="https://nesu.dev/pitwall/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://nesu.dev/pitwall/og.png" />
+    <link rel="icon" type="image/svg+xml" href="/pitwall/favicon.svg" />
+    <script>
+      try {
+        var t = localStorage.getItem('pw.theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/pitwall/assets/index-Dz6Sx5E6.js"></script>
+    <link rel="stylesheet" crossorigin href="/pitwall/assets/index-BeXTtk48.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Pitwall runs its vehicle simulator in your browser and needs JavaScript and WebAssembly.</noscript>
+  </body>
+</html>
