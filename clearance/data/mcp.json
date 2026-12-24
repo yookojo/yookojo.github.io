@@ -1,0 +1,38 @@
+[
+ {
+  "who": "ines",
+  "tool": "search_knowledge",
+  "args": {
+   "query": "What are we paying for Brindle Racks?",
+   "limit": 1
+  },
+  "result": [
+   {
+    "passage": "pur-brindle#93c0dea6d2",
+    "document": "pur-brindle",
+    "title": "Brindle Racks supply agreement",
+    "date": "2026-06-04",
+    "text": "Fernhollow has a two-year supply agreement with Brindle Racks. It covers the standard rack range we already build around, and it gives us a predictable source instead of the one-off orders we were placing before. Purchasing owns the relationship. If you have a problem with a part, tell me and I will take it to Brindle rather than having several people email them separately.",
+    "outdated_by": null
+   }
+  ]
+ },
+ {
+  "who": "oscar",
+  "tool": "search_knowledge",
+  "args": {
+   "query": "What are we paying for Brindle Racks?",
+   "limit": 1
+  },
+  "result": [
+   {
+    "passage": "leg-heron#7f58ab5edc",
+    "document": "leg-heron",
+    "title": "Project Heron: status",
+    "date": "2026-12-08",
+    "text": "Several of you have asked where Project Heron stands, so this is a short update from legal. Heron is the internal name for our purchase of Brindle Racks. Fernhollow is buying Brindle Racks for $7.25 million. The deal team has been working through the paperwork since the autumn, and most of the legal workload has now moved from drafting to checking.",
+    "outdated_by": null
+   }
+  ]
+ }
+]
