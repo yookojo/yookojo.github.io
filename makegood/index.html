@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makegood, an ad billing ledger</title>
+<meta name="description" content="An ad billing ledger in Go, Kafka and Postgres that charges the right amount when servers crash and clicks turn out to be bots. Break it yourself.">
+<meta property="og:title" content="Makegood, an ad billing ledger">
+<meta property="og:description" content="Kill the server, send clicks twice, and watch which bill stays right.">
+<meta property="og:image" content="https://nesu.dev/makegood/og.png">
+<meta property="og:url" content="https://nesu.dev/makegood/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon-32.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">skip to the demo</a>
+
+<header>
+  <table class="title">
+    <tr>
+      <td rowspan="2" class="wide"><h1>Makegood</h1>an ad billing ledger that stays right when things break</td>
+      <th>built</th><td>Dec 2026</td>
+    </tr>
+    <tr><th>with</th><td>Go, Kafka, Postgres</td></tr>
+    <tr>
+      <td class="wide by"><a class="nesu" href="/#/work">nesu</a> <a href="/#/work">back to all work</a></td>
+      <th>wrong bills</th><td>0 of 1,800</td>
+    </tr>
+  </table>
+</header>
+
+<main>
+<p class="lead">Every time someone clicks an ad, the advertiser owes a little money. Clicks get counted twice, servers die halfway through, and some of the clicks turn out to be bots. Below, two programs bill the same clicks. Break something and see which one still has the right number.</p>
+
+<section id="demo" aria-label="Live demo">
+  <table class="totals">
+    <tr><th scope="col">correct bill</th><th scope="col">simple counter</th><th scope="col">makegood</th></tr>
+    <tr>
+      <td><b id="t-correct">$0.00</b></td>
+      <td id="c-counter"><b id="t-counter">$0.00</b></td>
+      <td><b id="t-ledger">$0.00</b></td>
+    </tr>
+    <tr class="diff"><td>&nbsp;</td><td id="d-counter">&nbsp;</td><td id="d-ledger">&nbsp;</td></tr>
+  </table>
+  <div class="keys">
+    <button data-do="crash" disabled>kill the server</button>
+    <button data-do="twice" disabled>repeat a click</button>
+    <button data-do="early" disabled>swap the order</button>
+    <button data-do="fake" disabled>find two bots</button>
+    <button id="pause" class="quiet" disabled>pause</button>
+  </div>
+  <table class="tape">
+    <thead><tr><th scope="col">what happened</th><th scope="col">counter</th><th scope="col">makegood</th></tr></thead>
+    <tbody id="tape"><tr><td colspan="3" class="mute">loading the billing code (1.2 MB)</td></tr></tbody>
+  </table>
+  <p class="mute note">Pick a row to see what went into the ledger. This is the real billing code, compiled from Go to run in your browser. The clicks are made up.</p>
+  <p id="say" class="skip" aria-live="polite"></p>
+</section>
+
+<h2>The crash test</h2>
+<p>The demo is a toy version. The real one runs three billing workers against Kafka and Postgres, and kills them with no warning while about 560,000 messages go through. It also kills Postgres itself. I ran it three times.</p>
+<table class="grid">
+  <tr><th scope="col">over three runs</th><th scope="col" class="n">simple counter</th><th scope="col" class="n">makegood</th></tr>
+  <tr><td>correct total</td><td class="n">$540,875.12</td><td class="n">$540,875.12</td></tr>
+  <tr><td>charged too much</td><td class="n bad">$146,905.60</td><td class="n">$0.00</td></tr>
+  <tr><td>charged too little</td><td class="n bad">$406.63</td><td class="n">$0.00</td></tr>
+  <tr><td>wrong bills, of 1,800</td><td class="n bad">1,432</td><td class="n">0</td></tr>
+</table>
+<p>Workers died 132 times and Postgres 9 times. 29 of those deaths were timed for the worst possible moment: after the money was saved, before Kafka was told. In total, Kafka sent 43,826 messages again.</p>
+<p>The counter's error is inflated. I packed three days of clicks and all those crashes into under a minute. <b>With nothing killed at all, the counter still got 483 of 600 bills wrong</b>, by $6,262.02 on $180,258.36. A version that remembers recent messages got 477 wrong, by $2,420.57.</p>
+<p>Payments get the same treatment. One card charge in five goes through and then loses its reply, so the system can't tell if it worked. It asked again 395 times. Each invoice number works only once, so nobody paid twice. Without that, advertisers would have been charged an extra $148,997.85.</p>
+
+<h2>Run it here</h2>
+<p>This button makes 5,000 small random disasters, bills each one through repeated crashes, and checks every bill against a second, slower calculation.</p>
+<div class="keys"><button id="run" disabled>run 5,000 disasters</button> <span id="ran" class="mute" role="status"></span></div>
+
+<h2>How it works</h2>
+<pre aria-label="Ads shown, clicks and bot reports go into Kafka, then the biller, then Postgres, which holds the facts and the ledger. Invoices go from there to the card processor.">
+ad shown  --+
+click     --+--> Kafka --> biller --> Postgres --> invoice --> card
+bot found --+                         |
+                                      +- facts:  this click exists
+                                      +- ledger: who owes what
+                                         (saved together or not at all)
+</pre>
+<p>A counter adds a price each time a click message shows up. If the message shows up twice, it adds twice. Makegood never adds a click to a total. It writes down that the click exists, works out what the advertiser should owe, and records only the difference:</p>
+<pre class="code">
+d.Good += after - before          <i>// value of all good clicks</i>
+want := min(d.Good, dailyBudget)  <i>// what they should owe now</i>
+delta := want - d.Charged         <i>// what is missing from the bill</i>
+d.Charged = want
+</pre>
+<p>Writing down the same fact twice changes nothing, so a repeated click has a difference of zero. The final bill depends only on which clicks happened. Order, repeats and crashes can't change it.</p>
+<details><summary>Why one database transaction, and not Kafka's exactly-once mode?</summary><p>Kafka can promise that a message is processed once only when the result also goes back into Kafka. Here the result is money in Postgres. So the facts and the money are saved in one Postgres transaction, and Kafka is told afterwards. If the worker dies in between, the messages come back and change nothing.</p></details>
+<details><summary>What happens when a bot is found after the invoice is paid?</summary><p>The ledger only grows. The database refuses edits and deletes. A credit is a new row that comes off the next invoice. If the advertiser had already hit the daily budget, good clicks that weren't charged before fill the gap first, and the credit can be zero.</p></details>
+<details><summary>How do two workers avoid billing the same campaign at once?</summary><p>Messages are split by campaign, so one campaign always lands in the same Kafka partition. Each batch takes a Postgres lock for its partition. A worker that was replaced but doesn't know it yet has to wait, and then finds its work already done. The cost is that one huge campaign can't be spread over several workers.</p></details>
+<details><summary>How fast is it?</summary><p>About 67,000 messages a second with three workers, on one desktop computer, with Postgres on its normal disk settings. I did not tune it.</p></details>
+
+<h2>How I know the test works</h2>
+<p>A test that always passes proves nothing, so I broke the code on purpose.</p>
+<table class="grid">
+  <tr><th scope="col">what I broke</th><th scope="col">what the test said</th></tr>
+  <tr><td>told Kafka before saving the money</td><td>51 of 600 bills wrong</td></tr>
+  <tr><td>saved the money outside the transaction</td><td>116 of 600 bills wrong</td></tr>
+  <tr><td>stopped checking for repeated messages</td><td>nothing wrong</td></tr>
+</table>
+<p>The last one surprised me. I had a table of every message already seen, and it turned out to do nothing, because the facts already covered it. I deleted it.</p>
+<p>Each bill is checked against two other answers: a key made along with the fake traffic, and a recount in SQL straight from the raw Kafka messages. Cash in the ledger is compared with what the card processor says it took.</p>
+
+<h2>What this doesn't show</h2>
+<ul>
+  <li>The traffic and the card processor are fake. No real advertiser has used this.</li>
+  <li>It ran on one computer, with one Kafka broker and one Postgres. Losing a disk would lose data.</li>
+  <li>It doesn't detect bots. It handles the bill after something else has found them.</li>
+  <li>The simple counter is one I wrote for comparison. It keeps Kafka's default settings, and is not any company's billing system.</li>
+  <li>No taxes, currencies or refunds to a card.</li>
+</ul>
+<p>A makegood is what the ad business calls it when a campaign goes wrong and you make it right.</p>
+</main>
+
+<footer><a class="nesu" href="/">nesu</a><span>layout borrowed from <a href="https://owickstrom.github.io/the-monospace-web/">The Monospace Web</a> by Oskar Wickström</span></footer>
+<script src="wasm_exec.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
